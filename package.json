@@ -1,0 +1,14 @@
+{
+  "name": "harness-mgr-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fast-updating declarative knowledge pack for Harness Manager (hm)",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  }
+}

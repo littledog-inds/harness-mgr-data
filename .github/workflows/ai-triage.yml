@@ -1,0 +1,63 @@
+name: AI Issue Triage (GitHub Models)
+
+on:
+  issues:
+    types: [opened]
+  issue_comment: # zizmor: ignore[dangerous-triggers] only trusted issue commenters can request triage; no PR code runs
+    types: [created]
+  schedule:
+    - cron: '11 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Number of the open issue to triage (leave empty to sweep triage:needed issues)
+        type: string
+        required: false
+        default: ''
+
+permissions: {}
+
+concurrency:
+  group: ai-triage-${{ github.repository }}-${{ github.event.issue.number || inputs.issue_number || 'sweep' }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    permissions:
+      contents: read
+      issues: write
+      models: read
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.issue_number != '') ||
+      (github.event.issue.pull_request == null &&
+       ((github.event_name == 'issues' &&
+         (github.event.issue.author_association == 'OWNER' || github.event.issue.author_association == 'MEMBER')) ||
+        (github.event_name == 'issue_comment' &&
+         (github.event.comment.author_association == 'OWNER' || github.event.comment.author_association == 'MEMBER') &&
+         (github.event.comment.body == '/triage' || startsWith(github.event.comment.body, '/triage ')))))
+    uses: littledog-inds/.github/.github/workflows/ai-triage-reusable.yml@a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f # main
+    with:
+      issue_number: ${{ format('{0}', github.event.issue.number || inputs.issue_number) }}
+      helper_ref: 'a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f'
+      model: 'openai/gpt-4.1-mini'
+      trigger_mode: ${{ github.event_name == 'issues' && 'opened' || 'command' }}
+      comment_id: ${{ format('{0}', github.event.comment.id || '') }}
+    secrets:
+      typesafe_api_key: ${{ secrets.TYPESAFE_API_KEY }}
+
+  sweep:
+    permissions:
+      contents: read
+      issues: write
+      models: read
+    if: >-
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && inputs.issue_number == '')
+    uses: littledog-inds/.github/.github/workflows/ai-triage-reusable.yml@a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f # main
+    with:
+      helper_ref: 'a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f'
+      model: 'openai/gpt-4.1-mini'
+      trigger_mode: 'sweep'
+      max_sweep_issues: '5'
+    secrets:
+      typesafe_api_key: ${{ secrets.TYPESAFE_API_KEY }}

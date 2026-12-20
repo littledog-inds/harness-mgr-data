@@ -1,0 +1,29 @@
+name: PR Lifecycle & AC Gate
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize, labeled, unlabeled]
+
+permissions: {}
+
+concurrency:
+  group: pr-ac-gate-${{ github.repository }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  pr-ac-gate:
+    permissions:
+      checks: read
+      contents: read
+      issues: read
+      pull-requests: write
+      statuses: read
+      models: read
+    uses: littledog-inds/.github/.github/workflows/pr-ac-gate-reusable.yml@a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f # main
+    with:
+      pr_number: ${{ format('{0}', github.event.pull_request.number) }}
+      helper_ref: 'a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f'
+      enforce_lifecycle: true
+      enforce_ac: false
+    secrets:
+      typesafe_api_key: ${{ secrets.TYPESAFE_API_KEY }}

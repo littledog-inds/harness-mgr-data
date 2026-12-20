@@ -1,0 +1,23 @@
+name: Issue Hygiene
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment: # zizmor: ignore[dangerous-triggers] SHA-pinned helper with issues: write only; no PR code runs
+    types: [created, edited]
+
+permissions:
+  issues: write
+
+concurrency:
+  group: issue-hygiene-${{ github.repository }}-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  hygiene:
+    if: github.event.issue.pull_request == null
+    uses: littledog-inds/.github/.github/workflows/issue-hygiene-reusable.yml@a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f # main
+    with:
+      issue_number: ${{ format('{0}', github.event.issue.number) }}
+      comment_id: ${{ format('{0}', github.event.comment.id || '') }}
+      helper_ref: 'a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f'

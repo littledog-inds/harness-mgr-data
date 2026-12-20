@@ -1,0 +1,22 @@
+name: PR Milestone Sync
+
+on:
+  pull_request_target: # zizmor: ignore[dangerous-triggers] needs a write token; never checks out PR code
+    types: [opened, edited, reopened]
+
+permissions: {}
+
+concurrency:
+  group: pr-milestone-sync-${{ github.repository }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  sync-pr-milestone:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    permissions:
+      issues: read
+      pull-requests: write
+    uses: littledog-inds/.github/.github/workflows/pr-milestone-sync-reusable.yml@a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f # main
+    with:
+      pr_number: ${{ format('{0}', github.event.pull_request.number) }}
+      helper_ref: 'a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f'

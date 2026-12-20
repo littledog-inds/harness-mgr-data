@@ -1,0 +1,21 @@
+name: Triage
+
+on:
+  issues:
+    types: [opened, reopened, closed, labeled, unlabeled, milestoned, demilestoned]
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: triage-${{ github.repository }}-${{ github.event.issue.number || github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    uses: littledog-inds/.github/.github/workflows/triage-reusable.yml@a5f29e7260aec6c11c5e598e0774c9f6d20d9e6f # main
+    with:
+      issue_number: ${{ format('{0}', github.event.issue.number || '') }}
