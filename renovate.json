@@ -1,0 +1,31 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>littledog-inds/.github"],
+  "rebaseWhen": "conflicted",
+  "vulnerabilityAlerts": { "enabled": false },
+  "packageRules": [
+    {
+      "description": "Wait 7 days before proposing a new action release",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "minimumReleaseAge": "7 days"
+    },
+    {
+      "description": "ghcr.io returns no release timestamps, so an age rule would hold zizmor forever",
+      "matchDepNames": ["ghcr.io/zizmorcore/zizmor"],
+      "minimumReleaseAge": null
+    },
+    {
+      "description": "A new commit without a new version needs a person to review it",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["digest"],
+      "groupName": "github-actions digests (review)"
+    },
+    {
+      "description": "Node major bumps are deliberate support-matrix decisions",
+      "matchDepNames": ["node"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    }
+  ]
+}
