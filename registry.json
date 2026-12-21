@@ -1,0 +1,6614 @@
+{
+  "schemaVersion": 2,
+  "dataVersion": "2026.12.21.1",
+  "updatedAt": "2026-12-14",
+  "apps": [
+    {
+      "id": "app-claude-desktop",
+      "desktopId": "claude-desktop",
+      "name": "Claude Desktop",
+      "vendor": "Anthropic",
+      "category": "Desktop App",
+      "subCategory": "desktop",
+      "popularRank": 1,
+      "stars": null,
+      "addedAt": "2026-06-01",
+      "homepage": "https://claude.ai/download",
+      "platforms": [
+        "win32",
+        "darwin"
+      ],
+      "worksWith": [
+        "claude"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude"
+      ],
+      "description": "Official Anthropic desktop app with native MCP server support, Cowork, and Artifacts.",
+      "installWin": {
+        "label": "winget install Anthropic.Claude",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Anthropic.Claude",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask claude",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "claude"
+        ]
+      }
+    },
+    {
+      "id": "app-cursor",
+      "desktopId": "cursor-ide",
+      "name": "Cursor IDE",
+      "vendor": "Cursor",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 2,
+      "stars": null,
+      "addedAt": "2026-06-01",
+      "homepage": "https://cursor.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "cursor"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "cursor"
+      ],
+      "description": "AI-first code editor with Tab completion, Composer agents, and background agents.",
+      "installWin": {
+        "label": "winget install Anysphere.Cursor",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Anysphere.Cursor",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask cursor",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "cursor"
+        ]
+      },
+      "manualPlatforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "app-vscode",
+      "desktopId": "vscode",
+      "name": "VS Code",
+      "vendor": "Microsoft",
+      "category": "Editor",
+      "subCategory": "terminal-editor",
+      "popularRank": 3,
+      "stars": 170000,
+      "addedAt": "2026-06-01",
+      "homepage": "https://code.visualstudio.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "copilot",
+        "cline",
+        "kilocode"
+      ],
+      "description": "Extensible code editor with Copilot agent mode, LSP support, and native MCP integrations.",
+      "installWin": {
+        "label": "winget install Microsoft.VisualStudioCode",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Microsoft.VisualStudioCode",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask visual-studio-code",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "visual-studio-code"
+        ]
+      },
+      "installLinux": {
+        "label": "flatpak install --user -y flathub com.visualstudio.code",
+        "cmd": "flatpak",
+        "args": [
+          "install",
+          "--user",
+          "-y",
+          "flathub",
+          "com.visualstudio.code"
+        ]
+      }
+    },
+    {
+      "id": "app-windsurf",
+      "desktopId": "windsurf-ide",
+      "name": "Windsurf IDE",
+      "vendor": "Codeium",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 4,
+      "stars": null,
+      "addedAt": "2026-06-01",
+      "homepage": "https://windsurf.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "description": "Agentic IDE powered by Cascade multi-file edits and live codebase indexing.",
+      "installWin": {
+        "label": "winget install Codeium.Windsurf",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Codeium.Windsurf",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask windsurf",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "windsurf"
+        ]
+      },
+      "manualPlatforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "app-zed",
+      "desktopId": "zed-editor",
+      "name": "Zed Editor",
+      "vendor": "Zed Industries",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 5,
+      "stars": 62000,
+      "addedAt": "2026-11-28",
+      "homepage": "https://zed.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "description": "High-performance Rust code editor with native Agent Panel, ACP harness integration, and built-in LSPs.",
+      "installWin": {
+        "label": "winget install ZedIndustries.Zed",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "ZedIndustries.Zed",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask zed",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "zed"
+        ]
+      },
+      "installLinux": {
+        "label": "flatpak install --user -y flathub dev.zed.Zed",
+        "cmd": "flatpak",
+        "args": [
+          "install",
+          "--user",
+          "-y",
+          "flathub",
+          "dev.zed.Zed"
+        ]
+      }
+    },
+    {
+      "id": "app-warp",
+      "desktopId": "warp-terminal",
+      "name": "Warp Terminal",
+      "vendor": "Warp",
+      "category": "AI Terminal",
+      "subCategory": "terminal-editor",
+      "popularRank": 6,
+      "stars": 24000,
+      "addedAt": "2026-08-15",
+      "homepage": "https://warp.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Modern Rust terminal with built-in agent mode, blocks, and command workflows.",
+      "installWin": {
+        "label": "winget install Warp.Warp",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Warp.Warp",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask warp",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "warp"
+        ]
+      },
+      "manualPlatforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "app-opencode-desktop",
+      "desktopId": "opencode-desktop",
+      "name": "OpenCode Desktop",
+      "vendor": "Anomaly",
+      "category": "Desktop App",
+      "subCategory": "desktop",
+      "popularRank": 7,
+      "stars": null,
+      "addedAt": "2026-11-20",
+      "homepage": "https://opencode.ai",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "opencode"
+      ],
+      "pairsWith": [
+        "opencode"
+      ],
+      "description": "Companion desktop GUI for the open-source multi-model OpenCode coding agent.",
+      "manualPlatforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ]
+    },
+    {
+      "id": "app-goose-desktop",
+      "desktopId": "goose-desktop",
+      "name": "Goose Desktop",
+      "vendor": "Block",
+      "category": "Desktop App",
+      "subCategory": "desktop",
+      "popularRank": 8,
+      "stars": null,
+      "addedAt": "2026-09-01",
+      "homepage": "https://goose-docs.ai/",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "goose"
+      ],
+      "pairsWith": [
+        "goose"
+      ],
+      "description": "Desktop GUI for Block's open-source local-first Goose developer agent.",
+      "manualPlatforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ]
+    },
+    {
+      "id": "app-antigravity",
+      "desktopId": "antigravity-ide",
+      "name": "Antigravity IDE",
+      "vendor": "Google",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 9,
+      "stars": null,
+      "addedAt": "2026-11-12",
+      "homepage": "https://antigravity.google",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "agy"
+      ],
+      "pairsWith": [
+        "agy"
+      ],
+      "description": "Google agent-first IDE paired with the Antigravity CLI (`agy`) and multi-agent workflows.",
+      "manualPlatforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ]
+    },
+    {
+      "id": "app-lm-studio",
+      "desktopId": "lm-studio",
+      "name": "LM Studio",
+      "vendor": "LM Studio",
+      "category": "Local LLM",
+      "subCategory": "local-llm",
+      "popularRank": 10,
+      "stars": null,
+      "addedAt": "2026-11-15",
+      "homepage": "https://lmstudio.ai",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Run local open-weight coding models with an OpenAI-compatible server for local harnesses.",
+      "installWin": {
+        "label": "winget install ElementLabs.LMStudio",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "ElementLabs.LMStudio",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask lm-studio",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "lm-studio"
+        ]
+      },
+      "manualPlatforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "app-kiro",
+      "desktopId": "kiro",
+      "name": "Kiro",
+      "vendor": "AWS",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 11,
+      "stars": null,
+      "addedAt": "2026-12-06",
+      "homepage": "https://kiro.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "description": "AWS agentic IDE built around spec-driven development, agent hooks, and steering files.",
+      "installWin": {
+        "label": "winget install Amazon.Kiro",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Amazon.Kiro",
+          "-e"
+        ]
+      },
+      "manualPlatforms": [
+        "darwin",
+        "linux"
+      ]
+    },
+    {
+      "id": "app-trae",
+      "desktopId": "trae",
+      "name": "Trae IDE",
+      "vendor": "ByteDance",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 13,
+      "stars": null,
+      "addedAt": "2026-12-06",
+      "homepage": "https://www.trae.ai",
+      "platforms": [
+        "win32",
+        "darwin"
+      ],
+      "description": "Adaptive AI-native IDE with Builder autonomous multi-file workflows and native MCP integration.",
+      "installWin": {
+        "label": "winget install ByteDance.Trae",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "ByteDance.Trae",
+          "-e"
+        ]
+      },
+      "manualPlatforms": [
+        "darwin"
+      ]
+    },
+    {
+      "id": "app-pearai",
+      "desktopId": "pearai",
+      "name": "PearAI",
+      "vendor": "PearAI",
+      "category": "AI IDE",
+      "subCategory": "ai-ide",
+      "popularRank": 14,
+      "stars": 712,
+      "addedAt": "2026-12-06",
+      "githubRepo": "trypear/pearai-app",
+      "homepage": "https://trypear.ai",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "description": "Open-source AI code editor integrating chat, inline diffs, and curated developer AI tools.",
+      "installWin": {
+        "label": "winget install PearAI.PearAI",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "PearAI.PearAI",
+          "-e"
+        ]
+      },
+      "lastPushedAt": "2025-05-20",
+      "manualPlatforms": [
+        "darwin",
+        "linux"
+      ]
+    },
+    {
+      "id": "app-ollama",
+      "desktopId": "ollama",
+      "name": "Ollama",
+      "vendor": "Ollama",
+      "category": "Local LLM",
+      "subCategory": "local-llm",
+      "popularRank": 15,
+      "stars": 189481,
+      "addedAt": "2026-12-06",
+      "githubRepo": "ollama/ollama",
+      "homepage": "https://ollama.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Local open-weight LLM runtime and desktop app powering offline coding harnesses and agents.",
+      "installWin": {
+        "label": "winget install Ollama.Ollama",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Ollama.Ollama",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask ollama",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "ollama"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install ollama",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "ollama"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "app-jan",
+      "desktopId": "jan",
+      "name": "Jan",
+      "vendor": "Jan",
+      "category": "Local LLM",
+      "subCategory": "local-llm",
+      "popularRank": 16,
+      "stars": 46502,
+      "addedAt": "2026-12-06",
+      "githubRepo": "janhq/jan",
+      "homepage": "https://jan.ai",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Open-source offline-first desktop AI client with local model downloads, MCP support, and OpenAI-compatible API.",
+      "installMac": {
+        "label": "brew install --cask jan",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "jan"
+        ]
+      },
+      "installLinux": {
+        "label": "flatpak install --user -y flathub ai.jan.Jan",
+        "cmd": "flatpak",
+        "args": [
+          "install",
+          "--user",
+          "-y",
+          "flathub",
+          "ai.jan.Jan"
+        ]
+      },
+      "lastPushedAt": "2026-11-23",
+      "manualPlatforms": [
+        "win32"
+      ]
+    },
+    {
+      "id": "app-anythingllm",
+      "desktopId": "anythingllm",
+      "name": "AnythingLLM",
+      "vendor": "Mintplex Labs",
+      "category": "Local LLM",
+      "subCategory": "local-llm",
+      "popularRank": 17,
+      "stars": 68983,
+      "addedAt": "2026-12-06",
+      "githubRepo": "Mintplex-Labs/anything-llm",
+      "homepage": "https://anythingllm.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "description": "All-in-one desktop AI workspace with built-in RAG, custom agents, MCP compatibility, and local LLM support.",
+      "installWin": {
+        "label": "winget install MintplexLabs.AnythingLLM",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "MintplexLabs.AnythingLLM",
+          "-e"
+        ]
+      },
+      "lastPushedAt": "2026-12-06",
+      "manualPlatforms": [
+        "darwin",
+        "linux"
+      ]
+    },
+    {
+      "id": "app-cherry-studio",
+      "desktopId": "cherry-studio",
+      "name": "Cherry Studio",
+      "vendor": "CherryHQ",
+      "category": "Desktop App",
+      "subCategory": "desktop",
+      "popularRank": 18,
+      "stars": 54213,
+      "addedAt": "2026-12-06",
+      "githubRepo": "CherryHQ/cherry-studio",
+      "homepage": "https://cherry-ai.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "description": "Open-source multi-provider desktop AI client with native MCP servers, knowledge bases, and coding assistants.",
+      "installWin": {
+        "label": "winget install kangfenmao.CherryStudio",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "kangfenmao.CherryStudio",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask cherry-studio",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "cherry-studio"
+        ]
+      },
+      "installLinux": {
+        "label": "flatpak install --user -y flathub com.cherry_ai.CherryStudio",
+        "cmd": "flatpak",
+        "args": [
+          "install",
+          "--user",
+          "-y",
+          "flathub",
+          "com.cherry_ai.CherryStudio"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "app-chatgpt-desktop",
+      "desktopId": "chatgpt-desktop",
+      "name": "ChatGPT Desktop",
+      "vendor": "OpenAI",
+      "category": "Desktop App",
+      "subCategory": "desktop",
+      "popularRank": 19,
+      "stars": null,
+      "addedAt": "2026-12-08",
+      "homepage": "https://openai.com/chatgpt/download",
+      "platforms": [
+        "win32",
+        "darwin"
+      ],
+      "worksWith": [
+        "codex"
+      ],
+      "pairsWith": [
+        "codex"
+      ],
+      "description": "Official OpenAI ChatGPT desktop app with voice, screenshots, and Codex companion workflows.",
+      "installWin": {
+        "label": "winget install --id OpenAI.ChatGPT -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "OpenAI.ChatGPT",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install --cask chatgpt",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "chatgpt"
+        ]
+      }
+    },
+    {
+      "id": "app-ghostty",
+      "desktopId": "ghostty",
+      "name": "Ghostty",
+      "vendor": "Ghostty",
+      "category": "Terminal",
+      "subCategory": "terminal-editor",
+      "popularRank": 20,
+      "stars": null,
+      "addedAt": "2026-12-08",
+      "githubRepo": "ghostty-org/ghostty",
+      "homepage": "https://ghostty.org",
+      "platforms": [
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Fast, native, feature-rich GPU-accelerated terminal emulator with platform-native UI.",
+      "installMac": {
+        "label": "brew install --cask ghostty",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "ghostty"
+        ]
+      },
+      "manualPlatforms": [
+        "linux"
+      ]
+    },
+    {
+      "id": "app-superlogical-rex",
+      "desktopId": "superlogical-rex",
+      "name": "Superlogical Rex",
+      "vendor": "Superlogical",
+      "category": "Terminal",
+      "subCategory": "terminal-editor",
+      "popularRank": 21,
+      "stars": null,
+      "addedAt": "2026-12-08",
+      "homepage": "https://superlogical.com/rex",
+      "docsUrl": "https://www.superlogical.com/rex/docs/installation",
+      "platforms": [
+        "win32",
+        "darwin"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Persistent terminal and session multiplexer desktop client built on libghostty for long-running shells and AI coding agents (macOS DMG; Windows alpha).",
+      "manualPlatforms": [
+        "win32",
+        "darwin"
+      ]
+    }
+  ],
+  "utilities": [
+    {
+      "id": "util-tokenade",
+      "name": "Tokenade",
+      "vendor": "pi-infected",
+      "category": "Token Optimizer",
+      "subCategory": "ai-context",
+      "popularRank": 1,
+      "stars": 66,
+      "addedAt": "2026-12-01",
+      "checkCmd": "tokenade",
+      "npmPkg": "@tokenade/cli",
+      "homepage": "https://github.com/pi-infected/tokenade",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "gemini",
+        "agy",
+        "cursor"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "gemini",
+        "agy",
+        "cursor",
+        "util-ast-grep",
+        "util-repomix",
+        "util-rtk"
+      ],
+      "description": "Local Rust token-optimization proxy that compacts noisy CLI/MCP output & file re-reads to cut token bills.",
+      "install": {
+        "label": "npm install -g @tokenade/cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@tokenade/cli"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-ccusage",
+      "name": "ccusage",
+      "vendor": "ryoppippi",
+      "category": "Usage Analytics",
+      "subCategory": "observability",
+      "popularRank": 2,
+      "stars": 19775,
+      "addedAt": "2026-11-18",
+      "checkCmd": "ccusage",
+      "npmPkg": "ccusage",
+      "homepage": "https://github.com/ryoppippi/ccusage",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "opencode"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "util-ccstatusline",
+        "util-claude-trace",
+        "util-cxstatusline"
+      ],
+      "description": "Local token usage & cost analytics CLI for Claude Code, Codex, and OpenCode session logs.",
+      "install": {
+        "label": "npm install -g ccusage",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "ccusage"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-ccstatusline",
+      "name": "ccstatusline",
+      "vendor": "sirmalloc",
+      "category": "Statusline",
+      "subCategory": "observability",
+      "popularRank": 3,
+      "stars": 13749,
+      "addedAt": "2026-11-22",
+      "checkCmd": "ccstatusline",
+      "npmPkg": "ccstatusline",
+      "homepage": "https://github.com/sirmalloc/ccstatusline",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "util-ccusage",
+        "util-starship"
+      ],
+      "description": "Customizable Powerline statusline with token usage, cost, model, and git branch widgets.",
+      "install": {
+        "label": "npm install -g ccstatusline",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "ccstatusline"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-rtk",
+      "name": "rtk (Rust Token Killer)",
+      "vendor": "rtk-ai",
+      "category": "Token Optimizer",
+      "subCategory": "ai-context",
+      "popularRank": 4,
+      "stars": 89028,
+      "addedAt": "2026-11-28",
+      "checkCmd": "rtk",
+      "homepage": "https://github.com/rtk-ai/rtk",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "gemini"
+      ],
+      "description": "Fast Rust CLI wrapper that trims noisy git, cargo, pytest, and docker output before agents read it.",
+      "install": {
+        "label": "cargo install rtk",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "rtk"
+        ]
+      },
+      "lastPushedAt": "2026-12-06"
+    },
+    {
+      "id": "util-skills-cli",
+      "name": "skills CLI (skills.sh)",
+      "vendor": "Vercel Labs",
+      "category": "Skill Manager",
+      "subCategory": "ai-context",
+      "popularRank": 5,
+      "stars": 8000,
+      "addedAt": "2026-11-25",
+      "checkCmd": "skills",
+      "npmPkg": "skills",
+      "hmCore": true,
+      "homepage": "https://skills.sh",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "cursor",
+        "agy"
+      ],
+      "description": "Cross-harness package manager for discovering and installing reusable SKILL.md agent skills.",
+      "install": {
+        "label": "npm install -g skills",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "skills"
+        ]
+      }
+    },
+    {
+      "id": "util-repomix",
+      "name": "Repomix",
+      "vendor": "yamadashy",
+      "category": "Context Packer",
+      "subCategory": "ai-context",
+      "popularRank": 6,
+      "stars": 29709,
+      "addedAt": "2026-07-10",
+      "checkCmd": "repomix",
+      "npmPkg": "repomix",
+      "homepage": "https://github.com/yamadashy/repomix",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Pack an entire codebase into a clean, token-counted AI-friendly XML or Markdown file.",
+      "install": {
+        "label": "npm install -g repomix",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "repomix"
+        ]
+      },
+      "lastPushedAt": "2026-12-06",
+      "pairsWith": [
+        "util-tokenade",
+        "util-gitingest"
+      ]
+    },
+    {
+      "id": "util-mcp-inspector",
+      "name": "MCP Inspector",
+      "vendor": "Model Context Protocol",
+      "category": "MCP Debugger",
+      "subCategory": "ai-context",
+      "popularRank": 7,
+      "stars": 11442,
+      "addedAt": "2026-08-01",
+      "checkCmd": "mcp-inspector",
+      "npmPkg": "@modelcontextprotocol/inspector",
+      "homepage": "https://github.com/modelcontextprotocol/inspector",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "cursor",
+        "vscode"
+      ],
+      "description": "Official visual debugger & test harness for inspecting local and remote MCP servers.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/inspector",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/inspector"
+        ]
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "util-gitingest",
+      "name": "GitIngest",
+      "vendor": "cyclotruc",
+      "category": "Context Packer",
+      "subCategory": "ai-context",
+      "popularRank": 8,
+      "stars": 16224,
+      "addedAt": "2026-08-12",
+      "checkCmd": "gitingest",
+      "homepage": "https://github.com/cyclotruc/gitingest",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Turn any local or remote Git repository into a concise prompt-ready text digest.",
+      "install": {
+        "label": "uv tool install gitingest",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "gitingest"
+        ]
+      },
+      "lastPushedAt": "2026-12-03"
+    },
+    {
+      "id": "util-ast-grep",
+      "name": "ast-grep (sg)",
+      "vendor": "ast-grep",
+      "category": "Code Search",
+      "subCategory": "code-intel",
+      "popularRank": 9,
+      "stars": 9800,
+      "addedAt": "2026-10-05",
+      "checkCmd": "ast-grep",
+      "npmPkg": "@ast-grep/cli",
+      "homepage": "https://ast-grep.github.io",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "tsconfig.json",
+        "Cargo.toml",
+        "pyproject.toml",
+        "go.mod"
+      ],
+      "description": "Fast structural AST search and rewrite CLI that helps coding agents refactor accurately.",
+      "install": {
+        "label": "npm install -g @ast-grep/cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@ast-grep/cli"
+        ]
+      },
+      "pairsWith": [
+        "util-ripgrep",
+        "util-tree-sitter",
+        "util-tokenade"
+      ]
+    },
+    {
+      "id": "util-lazygit",
+      "name": "Lazygit",
+      "vendor": "jesseduffield",
+      "category": "Git TUI",
+      "subCategory": "git-diff",
+      "popularRank": 10,
+      "stars": 84392,
+      "addedAt": "2026-06-15",
+      "checkCmd": "lazygit",
+      "homepage": "https://github.com/jesseduffield/lazygit",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "util-git"
+      ],
+      "description": "Interactive terminal UI for staging hunks, reviewing agent diffs, and managing git worktrees.",
+      "installWin": {
+        "label": "winget install JesseDuffield.lazygit",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "JesseDuffield.lazygit",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install lazygit",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "lazygit"
+        ]
+      },
+      "install": {
+        "label": "go install github.com/jesseduffield/lazygit@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "github.com/jesseduffield/lazygit@latest"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-ripgrep",
+      "name": "ripgrep (rg)",
+      "vendor": "BurntSushi",
+      "category": "Code Search",
+      "subCategory": "search-files",
+      "popularRank": 11,
+      "stars": 70892,
+      "addedAt": "2026-12-05",
+      "checkCmd": "rg",
+      "homepage": "https://github.com/BurntSushi/ripgrep",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "description": "Blazingly fast recursive regex search CLI respecting .gitignore, used by almost every coding agent.",
+      "installWin": {
+        "label": "winget install BurntSushi.ripgrep.MSVC",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "BurntSushi.ripgrep.MSVC",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install ripgrep",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "ripgrep"
+        ]
+      },
+      "install": {
+        "label": "cargo install ripgrep",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "ripgrep"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "ripgrep",
+        "dnf": "ripgrep",
+        "yum": "ripgrep",
+        "zypper": "ripgrep",
+        "pacman": "ripgrep",
+        "apk": "ripgrep"
+      },
+      "lastPushedAt": "2026-11-24"
+    },
+    {
+      "id": "util-fd",
+      "name": "fd (fd-find)",
+      "vendor": "sharkdp",
+      "category": "File Finder",
+      "subCategory": "search-files",
+      "popularRank": 12,
+      "stars": 45459,
+      "addedAt": "2026-12-05",
+      "checkCmd": "fd",
+      "homepage": "https://github.com/sharkdp/fd",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "description": "Fast, user-friendly alternative to find with smart defaults and .gitignore awareness for repo traversal.",
+      "installWin": {
+        "label": "winget install sharkdp.fd",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "sharkdp.fd",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install fd",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "fd"
+        ]
+      },
+      "install": {
+        "label": "cargo install fd-find",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "fd-find"
+        ]
+      },
+      "linuxPackages": {
+        "dnf": "fd-find",
+        "yum": "fd-find",
+        "zypper": "fd",
+        "pacman": "fd",
+        "apk": "fd"
+      },
+      "lastPushedAt": "2026-12-06"
+    },
+    {
+      "id": "util-fzf",
+      "name": "fzf",
+      "vendor": "junegunn",
+      "category": "Fuzzy Finder",
+      "subCategory": "search-files",
+      "popularRank": 13,
+      "stars": 84943,
+      "addedAt": "2026-12-05",
+      "checkCmd": "fzf",
+      "homepage": "https://github.com/junegunn/fzf",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "description": "General-purpose command-line fuzzy finder for interactively filtering files, history, branches, and logs.",
+      "installWin": {
+        "label": "winget install junegunn.fzf",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "junegunn.fzf",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install fzf",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "fzf"
+        ]
+      },
+      "install": {
+        "label": "go install github.com/junegunn/fzf@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "github.com/junegunn/fzf@latest"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "fzf",
+        "dnf": "fzf",
+        "yum": "fzf",
+        "zypper": "fzf",
+        "pacman": "fzf",
+        "apk": "fzf"
+      },
+      "lastPushedAt": "2026-12-01"
+    },
+    {
+      "id": "util-jq",
+      "name": "jq",
+      "vendor": "jqlang",
+      "category": "JSON Processor",
+      "subCategory": "data-format",
+      "popularRank": 14,
+      "stars": 36688,
+      "addedAt": "2026-12-05",
+      "checkCmd": "jq",
+      "homepage": "https://github.com/jqlang/jq",
+      "githubRepo": "jqlang/jq",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "description": "Lightweight command-line JSON processor for slicing, filtering, and transforming API payloads and configs.",
+      "installWin": {
+        "label": "winget install jqlang.jq",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "jqlang.jq",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install jq",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "jq"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "jq",
+        "dnf": "jq",
+        "yum": "jq",
+        "zypper": "jq",
+        "pacman": "jq",
+        "apk": "jq"
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-yq",
+      "name": "yq",
+      "vendor": "mikefarah",
+      "category": "YAML Processor",
+      "subCategory": "data-format",
+      "popularRank": 15,
+      "stars": 16478,
+      "addedAt": "2026-12-05",
+      "checkCmd": "yq",
+      "homepage": "https://github.com/mikefarah/yq",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "docker-compose.yml",
+        "docker-compose.yaml",
+        ".github/workflows/"
+      ],
+      "description": "Portable YAML, JSON, TOML, and XML processor for querying and patching CI workflows and manifests.",
+      "installWin": {
+        "label": "winget install MikeFarah.yq",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "MikeFarah.yq",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install yq",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "yq"
+        ]
+      },
+      "install": {
+        "label": "go install github.com/mikefarah/yq/v4@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "github.com/mikefarah/yq/v4@latest"
+        ]
+      },
+      "lastPushedAt": "2026-12-03"
+    },
+    {
+      "id": "util-bat",
+      "name": "bat",
+      "vendor": "sharkdp",
+      "category": "Code Viewer",
+      "subCategory": "search-files",
+      "popularRank": 16,
+      "stars": 61872,
+      "addedAt": "2026-12-05",
+      "checkCmd": "bat",
+      "homepage": "https://github.com/sharkdp/bat",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "description": "Syntax-highlighted cat clone with Git diff gutters and automatic paging for reviewing code in terminals.",
+      "installWin": {
+        "label": "winget install sharkdp.bat",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "sharkdp.bat",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install bat",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "bat"
+        ]
+      },
+      "install": {
+        "label": "cargo install bat --locked",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "bat",
+          "--locked"
+        ]
+      },
+      "lastPushedAt": "2026-12-06"
+    },
+    {
+      "id": "util-delta",
+      "name": "git-delta (delta)",
+      "vendor": "dandavison",
+      "category": "Diff Viewer",
+      "subCategory": "git-diff",
+      "popularRank": 17,
+      "stars": 33127,
+      "addedAt": "2026-12-05",
+      "checkCmd": "delta",
+      "homepage": "https://github.com/dandavison/delta",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "util-git"
+      ],
+      "description": "Syntax-highlighting pager for git diff, grep, and blame output that makes reviewing agent patches effortless.",
+      "installWin": {
+        "label": "winget install dandavison.delta",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "dandavison.delta",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install git-delta",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "git-delta"
+        ]
+      },
+      "install": {
+        "label": "cargo install git-delta",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "git-delta"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "git-delta",
+        "dnf": "git-delta",
+        "yum": "git-delta",
+        "zypper": "git-delta",
+        "pacman": "git-delta",
+        "apk": "delta"
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-gh",
+      "name": "GitHub CLI (gh)",
+      "vendor": "GitHub",
+      "category": "Git CLI",
+      "subCategory": "git-diff",
+      "popularRank": 18,
+      "stars": 47574,
+      "addedAt": "2026-12-05",
+      "checkCmd": "gh",
+      "hmCore": true,
+      "homepage": "https://github.com/cli/cli",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "repoSignals": [
+        ".github/",
+        ".github/workflows/"
+      ],
+      "description": "Official GitHub command-line tool for managing pull requests, issues, releases, and Actions from terminals.",
+      "installWin": {
+        "label": "winget install --id GitHub.cli -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "GitHub.cli",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install gh",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "gh"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install gh",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "gh"
+        ]
+      },
+      "install": {
+        "label": "go install github.com/cli/cli/v2/cmd/gh@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "github.com/cli/cli/v2/cmd/gh@latest"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "gh",
+        "dnf": "gh",
+        "yum": "gh",
+        "zypper": "gh",
+        "pacman": "github-cli",
+        "apk": "github-cli"
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-uv",
+      "name": "uv",
+      "vendor": "Astral",
+      "category": "Python Toolchain",
+      "subCategory": "dev-security",
+      "popularRank": 19,
+      "stars": 93105,
+      "addedAt": "2026-12-05",
+      "checkCmd": "uv",
+      "hmCore": true,
+      "homepage": "https://github.com/astral-sh/uv",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "pyproject.toml",
+        "uv.lock",
+        "requirements.txt"
+      ],
+      "description": "Extremely fast Rust Python package, virtualenv, and CLI tool manager (uvx / uv tool) for Python MCPs.",
+      "installWin": {
+        "label": "winget install --id astral-sh.uv -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "astral-sh.uv",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install uv",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "uv"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install uv",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "uv"
+        ]
+      },
+      "install": {
+        "label": "cargo install uv --locked",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "uv",
+          "--locked"
+        ]
+      },
+      "linuxPackages": {
+        "dnf": "uv",
+        "yum": "uv",
+        "zypper": "uv",
+        "pacman": "uv",
+        "apk": "uv"
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "util-gitleaks",
+      "name": "Gitleaks",
+      "vendor": "gitleaks",
+      "category": "Secret Scanner",
+      "subCategory": "guardrails",
+      "popularRank": 20,
+      "stars": 31626,
+      "addedAt": "2026-12-05",
+      "checkCmd": "gitleaks",
+      "homepage": "https://github.com/gitleaks/gitleaks",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "description": "Fast secret scanner for detecting hardcoded API keys, tokens, and credentials in git repos and diffs.",
+      "installWin": {
+        "label": "winget install Gitleaks.Gitleaks",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Gitleaks.Gitleaks",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install gitleaks",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "gitleaks"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "gitleaks",
+        "dnf": "gitleaks",
+        "yum": "gitleaks",
+        "zypper": "gitleaks",
+        "pacman": "gitleaks"
+      },
+      "lastPushedAt": "2026-11-25",
+      "pairsWith": [
+        "util-lefthook",
+        "util-semgrep",
+        "util-zizmor"
+      ]
+    },
+    {
+      "id": "util-eza",
+      "name": "eza",
+      "vendor": "eza-community",
+      "category": "File Listing",
+      "subCategory": "search-files",
+      "popularRank": 21,
+      "stars": 24351,
+      "addedAt": "2026-12-05",
+      "checkCmd": "eza",
+      "homepage": "https://github.com/eza-community/eza",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Modern, maintained Rust replacement for ls with Git status, tree views, icons, and rich metadata.",
+      "installWin": {
+        "label": "winget install eza-community.eza",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "eza-community.eza",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install eza",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "eza"
+        ]
+      },
+      "install": {
+        "label": "cargo install eza",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "eza"
+        ]
+      },
+      "lastPushedAt": "2026-08-06"
+    },
+    {
+      "id": "util-git",
+      "name": "Git",
+      "vendor": "Git",
+      "category": "Version Control",
+      "subCategory": "git-diff",
+      "popularRank": 22,
+      "stars": null,
+      "addedAt": "2026-12-09",
+      "checkCmd": "git",
+      "hmCore": true,
+      "homepage": "https://git-scm.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "description": "Distributed version control system used by hm update, skill installs, and every coding harness.",
+      "installWin": {
+        "label": "winget install --id Git.Git -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Git.Git",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install git",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "git"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install git",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "git"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "git",
+        "dnf": "git",
+        "yum": "git",
+        "zypper": "git",
+        "pacman": "git",
+        "apk": "git"
+      }
+    },
+    {
+      "id": "util-go",
+      "name": "Go",
+      "vendor": "Go",
+      "category": "Language Toolchain",
+      "subCategory": "dev-security",
+      "popularRank": 23,
+      "stars": null,
+      "addedAt": "2026-12-09",
+      "checkCmd": "go",
+      "hmCore": true,
+      "homepage": "https://go.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "go.mod"
+      ],
+      "description": "Go language toolchain required to install Go-based utilities, LSPs (gopls), and CLI tools via go install.",
+      "installWin": {
+        "label": "winget install --id GoLang.Go -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "GoLang.Go",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install go",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "go"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install go",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "go"
+        ]
+      },
+      "linuxPackages": {
+        "apt": "golang-go",
+        "dnf": "golang",
+        "yum": "golang",
+        "zypper": "go",
+        "pacman": "go",
+        "apk": "go"
+      }
+    },
+    {
+      "id": "util-rustup",
+      "name": "Rustup (cargo)",
+      "vendor": "Rust",
+      "category": "Language Toolchain",
+      "subCategory": "dev-security",
+      "popularRank": 24,
+      "stars": null,
+      "addedAt": "2026-12-09",
+      "checkCmd": "rustup",
+      "altCmds": [
+        "cargo"
+      ],
+      "hmCore": true,
+      "homepage": "https://rustup.rs",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "Cargo.toml"
+      ],
+      "description": "Rust toolchain installer providing rustup, cargo, and rustc for Rust utilities, harnesses, and rust-analyzer.",
+      "installWin": {
+        "label": "winget install --id Rustlang.Rustup -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Rustlang.Rustup",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install rustup",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "rustup"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install rustup",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "rustup"
+        ]
+      }
+    },
+    {
+      "id": "util-node",
+      "name": "Node.js (node / npm / npx)",
+      "vendor": "OpenJS",
+      "category": "Language Toolchain",
+      "subCategory": "dev-security",
+      "popularRank": 25,
+      "stars": null,
+      "addedAt": "2026-12-09",
+      "checkCmd": "node",
+      "hmCore": true,
+      "homepage": "https://nodejs.org",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "tier": "essential",
+      "repoSignals": [
+        "package.json"
+      ],
+      "description": "Node.js LTS runtime providing node, npm, and npx required to run hm and install npm-based harnesses and MCPs.",
+      "installWin": {
+        "label": "winget install --id OpenJS.NodeJS.LTS -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "OpenJS.NodeJS.LTS",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install node",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "node"
+        ]
+      },
+      "installLinux": {
+        "label": "brew install node",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "node"
+        ]
+      },
+      "linuxPackages": {
+        "apt": [
+          "nodejs",
+          "npm"
+        ],
+        "dnf": [
+          "nodejs",
+          "npm"
+        ],
+        "yum": [
+          "nodejs",
+          "npm"
+        ],
+        "zypper": [
+          "nodejs",
+          "npm"
+        ],
+        "pacman": [
+          "nodejs",
+          "npm"
+        ],
+        "apk": [
+          "nodejs",
+          "npm"
+        ]
+      }
+    },
+    {
+      "id": "util-rex-server",
+      "name": "Superlogical Rex Server",
+      "vendor": "Superlogical",
+      "category": "Session Server",
+      "subCategory": "dev-security",
+      "popularRank": 26,
+      "stars": null,
+      "addedAt": "2026-12-14",
+      "checkCmd": "rex",
+      "altCmds": [
+        "rex-server"
+      ],
+      "homepage": "https://superlogical.com/rex",
+      "docsUrl": "https://www.superlogical.com/rex/docs/installation",
+      "platforms": [
+        "win32",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "description": "Persistent terminal multiplexer server and CLI (rex) for long-running shells and AI coding agents across Windows, Linux, and WSL.",
+      "manualPlatforms": [
+        "win32",
+        "linux",
+        "wsl"
+      ]
+    },
+    {
+      "id": "util-claude-squad",
+      "name": "Claude Squad",
+      "vendor": "smtg-ai",
+      "category": "Agent Orchestrator",
+      "subCategory": "orchestrators",
+      "popularRank": 27,
+      "stars": 8700,
+      "addedAt": "2026-12-14",
+      "checkCmd": "cs",
+      "altCmds": [
+        "claude-squad"
+      ],
+      "githubRepo": "smtg-ai/claude-squad",
+      "homepage": "https://github.com/smtg-ai/claude-squad",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "gemini",
+        "opencode",
+        "aider"
+      ],
+      "pairsWith": [
+        "util-tmux",
+        "util-gh",
+        "util-git"
+      ],
+      "description": "Terminal orchestrator running multiple coding agents in isolated tmux sessions and git worktrees.",
+      "installMac": {
+        "label": "brew install claude-squad",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "claude-squad"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install claude-squad",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "claude-squad"
+        ]
+      }
+    },
+    {
+      "id": "util-worktrunk",
+      "name": "Worktrunk",
+      "vendor": "max-sixty",
+      "category": "Worktree Manager",
+      "subCategory": "orchestrators",
+      "popularRank": 28,
+      "stars": 2400,
+      "addedAt": "2026-12-14",
+      "checkCmd": "wt",
+      "githubRepo": "max-sixty/worktrunk",
+      "homepage": "https://github.com/max-sixty/worktrunk",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-git",
+        "util-lazygit",
+        "util-claude-squad"
+      ],
+      "description": "CLI for fast Git worktree creation, switching, and cleanup designed for parallel AI agent sessions.",
+      "installMac": {
+        "label": "brew install worktrunk",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "worktrunk"
+        ]
+      },
+      "install": {
+        "label": "cargo install worktrunk",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "worktrunk"
+        ]
+      }
+    },
+    {
+      "id": "util-vibe-kanban",
+      "name": "Vibe Kanban",
+      "vendor": "BloopAI",
+      "category": "Agent Orchestrator",
+      "subCategory": "orchestrators",
+      "popularRank": 29,
+      "stars": 6200,
+      "addedAt": "2026-12-14",
+      "checkCmd": "vibe-kanban",
+      "npmPkg": "vibe-kanban",
+      "githubRepo": "BloopAI/vibe-kanban",
+      "homepage": "https://github.com/BloopAI/vibe-kanban",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "gemini",
+        "opencode",
+        "cursor",
+        "copilot"
+      ],
+      "pairsWith": [
+        "util-git",
+        "util-worktrunk"
+      ],
+      "description": "Local Kanban board that orchestrates parallel coding agents in isolated git worktrees with diff review.",
+      "install": {
+        "label": "npm install -g vibe-kanban",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "vibe-kanban"
+        ]
+      }
+    },
+    {
+      "id": "util-agent-deck",
+      "name": "Agent Deck",
+      "vendor": "asheshgoplani",
+      "category": "Session Manager",
+      "subCategory": "orchestrators",
+      "popularRank": 30,
+      "stars": 1300,
+      "addedAt": "2026-12-14",
+      "checkCmd": "agent-deck",
+      "githubRepo": "asheshgoplani/agent-deck",
+      "homepage": "https://github.com/asheshgoplani/agent-deck",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "gemini",
+        "opencode",
+        "agy"
+      ],
+      "pairsWith": [
+        "util-tmux",
+        "util-git"
+      ],
+      "description": "TUI command center monitoring parallel AI coding agent sessions across worktrees and tmux panes.",
+      "installMac": {
+        "label": "brew install agent-deck",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "agent-deck"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install agent-deck",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "agent-deck"
+        ]
+      }
+    },
+    {
+      "id": "util-devcontainer",
+      "name": "Dev Containers CLI",
+      "vendor": "Dev Containers",
+      "category": "Container Sandbox",
+      "subCategory": "sandboxes",
+      "popularRank": 31,
+      "stars": 1900,
+      "addedAt": "2026-12-14",
+      "checkCmd": "devcontainer",
+      "npmPkg": "@devcontainers/cli",
+      "githubRepo": "devcontainers/cli",
+      "homepage": "https://containers.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "app-vscode",
+        "util-orbstack",
+        "util-colima"
+      ],
+      "description": "Reference CLI for building and running reproducible Dev Container sandboxes for autonomous coding agents.",
+      "install": {
+        "label": "npm install -g @devcontainers/cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@devcontainers/cli"
+        ]
+      }
+    },
+    {
+      "id": "util-e2b",
+      "name": "E2B CLI",
+      "vendor": "E2B",
+      "category": "Cloud Sandbox",
+      "subCategory": "sandboxes",
+      "popularRank": 32,
+      "stars": 9500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "e2b",
+      "npmPkg": "@e2b/cli",
+      "githubRepo": "e2b-dev/E2B",
+      "homepage": "https://e2b.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode"
+      ],
+      "description": "CLI for managing isolated Firecracker microVM cloud sandboxes for AI code execution and agents.",
+      "installMac": {
+        "label": "brew install e2b",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "e2b"
+        ]
+      },
+      "install": {
+        "label": "npm install -g @e2b/cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@e2b/cli"
+        ]
+      }
+    },
+    {
+      "id": "util-srt",
+      "name": "Sandbox Runtime (srt)",
+      "vendor": "Anthropic",
+      "category": "OS Sandbox",
+      "subCategory": "sandboxes",
+      "popularRank": 33,
+      "stars": 3400,
+      "addedAt": "2026-12-14",
+      "checkCmd": "srt",
+      "npmPkg": "@anthropic-ai/sandbox-runtime",
+      "githubRepo": "anthropics/sandbox-runtime",
+      "homepage": "https://github.com/anthropics/sandbox-runtime",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "any"
+      ],
+      "pairsWith": [
+        "util-bubblewrap",
+        "claude"
+      ],
+      "description": "Lightweight OS-level filesystem and network sandbox wrapper for isolating shell commands and MCP servers.",
+      "install": {
+        "label": "npm install -g @anthropic-ai/sandbox-runtime",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@anthropic-ai/sandbox-runtime"
+        ]
+      }
+    },
+    {
+      "id": "util-lima",
+      "name": "Lima",
+      "vendor": "Lima VM",
+      "category": "Linux VM",
+      "subCategory": "sandboxes",
+      "popularRank": 34,
+      "stars": 17500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "limactl",
+      "githubRepo": "lima-vm/lima",
+      "homepage": "https://lima-vm.io",
+      "platforms": [
+        "darwin",
+        "linux"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-colima",
+        "util-devcontainer"
+      ],
+      "description": "Lightweight Linux virtual machines with automatic file sharing and port forwarding for safe agent runs.",
+      "installMac": {
+        "label": "brew install lima",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "lima"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install lima",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "lima"
+        ]
+      }
+    },
+    {
+      "id": "util-colima",
+      "name": "Colima",
+      "vendor": "abiosoft",
+      "category": "Container Runtime",
+      "subCategory": "sandboxes",
+      "popularRank": 35,
+      "stars": 22500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "colima",
+      "githubRepo": "abiosoft/colima",
+      "homepage": "https://github.com/abiosoft/colima",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-lima",
+        "util-devcontainer"
+      ],
+      "description": "Minimal-setup open-source Docker and containerd runtime powered by Lima VMs on macOS and Linux.",
+      "installMac": {
+        "label": "brew install colima",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "colima"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install colima",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "colima"
+        ]
+      }
+    },
+    {
+      "id": "util-bubblewrap",
+      "name": "Bubblewrap",
+      "vendor": "Containers",
+      "category": "Linux Sandbox",
+      "subCategory": "sandboxes",
+      "popularRank": 36,
+      "stars": 4600,
+      "addedAt": "2026-12-14",
+      "checkCmd": "bwrap",
+      "githubRepo": "containers/bubblewrap",
+      "homepage": "https://github.com/containers/bubblewrap",
+      "platforms": [
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-srt",
+        "claude",
+        "codex"
+      ],
+      "description": "Unprivileged Linux namespace sandboxing utility used by coding agents to confine shell execution.",
+      "linuxPackages": {
+        "apt": "bubblewrap",
+        "dnf": "bubblewrap",
+        "pacman": "bubblewrap",
+        "apk": "bubblewrap"
+      }
+    },
+    {
+      "id": "util-direnv",
+      "name": "direnv",
+      "vendor": "direnv",
+      "category": "Env Isolation",
+      "subCategory": "sandboxes",
+      "popularRank": 37,
+      "stars": 13800,
+      "addedAt": "2026-12-14",
+      "checkCmd": "direnv",
+      "githubRepo": "direnv/direnv",
+      "homepage": "https://direnv.net",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-mise",
+        "util-starship"
+      ],
+      "description": "Shell extension that loads and unloads per-directory environment variables and Nix shells automatically.",
+      "linuxPackages": {
+        "apt": "direnv",
+        "dnf": "direnv",
+        "pacman": "direnv",
+        "apk": "direnv"
+      },
+      "installMac": {
+        "label": "brew install direnv",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "direnv"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install direnv",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "direnv"
+        ]
+      }
+    },
+    {
+      "id": "util-claude-trace",
+      "name": "Claude Trace",
+      "vendor": "Mario Zechner",
+      "category": "Trace Viewer",
+      "subCategory": "observability",
+      "popularRank": 38,
+      "stars": 2100,
+      "addedAt": "2026-12-14",
+      "checkCmd": "claude-trace",
+      "npmPkg": "@mariozechner/claude-trace",
+      "githubRepo": "badlogic/lemmy",
+      "homepage": "https://github.com/badlogic/lemmy",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude"
+      ],
+      "pairsWith": [
+        "util-ccusage",
+        "util-ccstatusline",
+        "claude"
+      ],
+      "description": "Intercepts and visualizes Claude Code API requests, system prompts, and tool calls as HTML traces.",
+      "install": {
+        "label": "npm install -g @mariozechner/claude-trace",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@mariozechner/claude-trace"
+        ]
+      }
+    },
+    {
+      "id": "util-cxstatusline",
+      "name": "Codex Statusline",
+      "vendor": "adrijshikhar",
+      "category": "Statusline",
+      "subCategory": "observability",
+      "popularRank": 39,
+      "stars": 320,
+      "addedAt": "2026-12-14",
+      "checkCmd": "cxstatusline",
+      "npmPkg": "cxstatusline",
+      "githubRepo": "adrijshikhar/cxstatusline",
+      "homepage": "https://github.com/adrijshikhar/cxstatusline",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "codex"
+      ],
+      "pairsWith": [
+        "codex",
+        "util-ccusage"
+      ],
+      "description": "Configurable statusline for OpenAI Codex CLI showing model telemetry, rate limits, and git branch.",
+      "install": {
+        "label": "npm install -g cxstatusline",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "cxstatusline"
+        ]
+      }
+    },
+    {
+      "id": "util-langfuse-cli",
+      "name": "Langfuse CLI",
+      "vendor": "Langfuse",
+      "category": "LLM Observability",
+      "subCategory": "observability",
+      "popularRank": 40,
+      "stars": 11200,
+      "addedAt": "2026-12-14",
+      "checkCmd": "langfuse",
+      "npmPkg": "@langfuse/cli",
+      "githubRepo": "langfuse/langfuse-cli",
+      "homepage": "https://langfuse.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-litellm",
+        "util-ccusage"
+      ],
+      "description": "CLI for inspecting LLM traces, prompts, evaluations, and cost metrics from Langfuse projects.",
+      "install": {
+        "label": "npm install -g @langfuse/cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@langfuse/cli"
+        ]
+      }
+    },
+    {
+      "id": "util-llama-cpp",
+      "name": "llama.cpp",
+      "vendor": "ggml-org",
+      "category": "Local Inference",
+      "subCategory": "routers",
+      "popularRank": 41,
+      "stars": 78000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "llama-cli",
+      "altCmds": [
+        "llama-server"
+      ],
+      "githubRepo": "ggml-org/llama.cpp",
+      "homepage": "https://github.com/ggml-org/llama.cpp",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "app-ollama",
+        "util-litellm"
+      ],
+      "description": "High-performance C/C++ local GGUF LLM inference CLI and OpenAI-compatible HTTP server.",
+      "installWin": {
+        "label": "winget install --id ggml.llamacpp -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "ggml.llamacpp",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install llama.cpp",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "llama.cpp"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install llama.cpp",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "llama.cpp"
+        ]
+      }
+    },
+    {
+      "id": "util-litellm",
+      "name": "LiteLLM Proxy",
+      "vendor": "BerriAI",
+      "category": "LLM Gateway",
+      "subCategory": "routers",
+      "popularRank": 42,
+      "stars": 21000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "litellm",
+      "githubRepo": "BerriAI/litellm",
+      "homepage": "https://docs.litellm.ai",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-langfuse-cli",
+        "app-ollama",
+        "util-llama-cpp"
+      ],
+      "description": "OpenAI-compatible proxy and gateway routing 100+ cloud and local LLM providers with spend tracking.",
+      "install": {
+        "label": "uv tool install litellm",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "litellm"
+        ]
+      }
+    },
+    {
+      "id": "util-claude-code-router",
+      "name": "Claude Code Router",
+      "vendor": "musistudio",
+      "category": "Model Router",
+      "subCategory": "routers",
+      "popularRank": 43,
+      "stars": 14500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "ccr",
+      "npmPkg": "@musistudio/claude-code-router",
+      "githubRepo": "musistudio/claude-code-router",
+      "homepage": "https://github.com/musistudio/claude-code-router",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex"
+      ],
+      "pairsWith": [
+        "claude",
+        "util-litellm",
+        "app-ollama"
+      ],
+      "description": "Local model routing gateway letting Claude Code dynamically switch between cloud and local LLM providers.",
+      "install": {
+        "label": "npm install -g @musistudio/claude-code-router",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@musistudio/claude-code-router"
+        ]
+      }
+    },
+    {
+      "id": "util-mlx-lm",
+      "name": "MLX LM",
+      "vendor": "Apple ML Explore",
+      "category": "Local Inference",
+      "subCategory": "routers",
+      "popularRank": 44,
+      "stars": 3500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "mlx_lm.generate",
+      "altCmds": [
+        "mlx_lm.server"
+      ],
+      "githubRepo": "ml-explore/mlx-lm",
+      "homepage": "https://github.com/ml-explore/mlx-lm",
+      "platforms": [
+        "darwin"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-litellm",
+        "util-claude-code-router"
+      ],
+      "description": "Apple Silicon native LLM inference CLI and OpenAI-compatible local server built on MLX.",
+      "installMac": {
+        "label": "uv tool install mlx-lm",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "mlx-lm"
+        ]
+      }
+    },
+    {
+      "id": "util-vllm",
+      "name": "vLLM",
+      "vendor": "vLLM Project",
+      "category": "Inference Server",
+      "subCategory": "routers",
+      "popularRank": 45,
+      "stars": 46000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "vllm",
+      "githubRepo": "vllm-project/vllm",
+      "homepage": "https://docs.vllm.ai",
+      "platforms": [
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-litellm",
+        "util-langfuse-cli"
+      ],
+      "description": "High-throughput GPU inference engine serving OpenAI-compatible local model endpoints for coding agents.",
+      "installLinux": {
+        "label": "uv tool install vllm",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "vllm"
+        ]
+      }
+    },
+    {
+      "id": "util-tree-sitter",
+      "name": "Tree-sitter CLI",
+      "vendor": "Tree-sitter",
+      "category": "AST Parser",
+      "subCategory": "code-intel",
+      "popularRank": 46,
+      "stars": 21000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "tree-sitter",
+      "npmPkg": "tree-sitter-cli",
+      "githubRepo": "tree-sitter/tree-sitter",
+      "homepage": "https://tree-sitter.github.io",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-ast-grep",
+        "util-tokenade"
+      ],
+      "description": "Incremental syntax parser CLI for building grammars, querying ASTs, and extracting code symbols.",
+      "installMac": {
+        "label": "brew install tree-sitter",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "tree-sitter"
+        ]
+      },
+      "install": {
+        "label": "npm install -g tree-sitter-cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "tree-sitter-cli"
+        ]
+      }
+    },
+    {
+      "id": "util-serena",
+      "name": "Serena",
+      "vendor": "Oraios",
+      "category": "Semantic Code Intel",
+      "subCategory": "code-intel",
+      "popularRank": 47,
+      "stars": 31000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "serena",
+      "githubRepo": "oraios/serena",
+      "homepage": "https://github.com/oraios/serena",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "pairsWith": [
+        "util-ast-grep",
+        "util-tokenade",
+        "util-repomix"
+      ],
+      "description": "LSP-backed semantic code retrieval, symbol navigation, and surgical editing toolkit for coding agents.",
+      "install": {
+        "label": "uv tool install serena-agent",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "serena-agent"
+        ]
+      }
+    },
+    {
+      "id": "util-zoekt",
+      "name": "Zoekt",
+      "vendor": "Sourcegraph",
+      "category": "Trigram Search",
+      "subCategory": "code-intel",
+      "popularRank": 48,
+      "stars": 2400,
+      "addedAt": "2026-12-14",
+      "checkCmd": "zoekt",
+      "githubRepo": "sourcegraph/zoekt",
+      "homepage": "https://github.com/sourcegraph/zoekt",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-ripgrep",
+        "util-ast-grep"
+      ],
+      "description": "Fast trigram-indexed code search engine for instant regex and symbol queries across large repositories.",
+      "install": {
+        "label": "go install github.com/sourcegraph/zoekt/cmd/zoekt@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "github.com/sourcegraph/zoekt/cmd/zoekt@latest"
+        ]
+      }
+    },
+    {
+      "id": "util-semgrep",
+      "name": "Semgrep",
+      "vendor": "Semgrep",
+      "category": "SAST Scanner",
+      "subCategory": "guardrails",
+      "popularRank": 49,
+      "stars": 11800,
+      "addedAt": "2026-12-14",
+      "checkCmd": "semgrep",
+      "githubRepo": "semgrep/semgrep",
+      "homepage": "https://semgrep.dev",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-gitleaks",
+        "util-lefthook",
+        "skill-semgrep"
+      ],
+      "description": "Fast static analysis scanner catching security bugs and anti-patterns in agent-authored code.",
+      "installMac": {
+        "label": "brew install semgrep",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "semgrep"
+        ]
+      },
+      "installUnix": {
+        "label": "uv tool install semgrep",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "semgrep"
+        ]
+      }
+    },
+    {
+      "id": "util-zizmor",
+      "name": "zizmor",
+      "vendor": "zizmorcore",
+      "category": "CI Security Scanner",
+      "subCategory": "guardrails",
+      "popularRank": 50,
+      "stars": 6600,
+      "addedAt": "2026-12-14",
+      "checkCmd": "zizmor",
+      "githubRepo": "zizmorcore/zizmor",
+      "homepage": "https://docs.zizmor.sh",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-gitleaks",
+        "util-lefthook"
+      ],
+      "description": "Rust static security analyzer for GitHub Actions workflows, catching injection and supply-chain risks.",
+      "installMac": {
+        "label": "brew install zizmor",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "zizmor"
+        ]
+      },
+      "install": {
+        "label": "uv tool install zizmor",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "zizmor"
+        ]
+      }
+    },
+    {
+      "id": "util-oxlint",
+      "name": "Oxlint",
+      "vendor": "Oxc",
+      "category": "Fast Linter",
+      "subCategory": "guardrails",
+      "popularRank": 51,
+      "stars": 15200,
+      "addedAt": "2026-12-14",
+      "checkCmd": "oxlint",
+      "npmPkg": "oxlint",
+      "githubRepo": "oxc-project/oxc",
+      "homepage": "https://oxc.rs",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-lefthook",
+        "util-ast-grep"
+      ],
+      "description": "Blazing-fast Rust JavaScript/TypeScript linter ideal for pre-commit guardrails and agent edit loops.",
+      "installMac": {
+        "label": "brew install oxlint",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "oxlint"
+        ]
+      },
+      "install": {
+        "label": "npm install -g oxlint",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "oxlint"
+        ]
+      }
+    },
+    {
+      "id": "util-lefthook",
+      "name": "Lefthook",
+      "vendor": "Evil Martians",
+      "category": "Git Hooks Manager",
+      "subCategory": "guardrails",
+      "popularRank": 52,
+      "stars": 5900,
+      "addedAt": "2026-12-14",
+      "checkCmd": "lefthook",
+      "npmPkg": "lefthook",
+      "githubRepo": "evilmartians/lefthook",
+      "homepage": "https://lefthook.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-gitleaks",
+        "util-oxlint",
+        "util-zizmor"
+      ],
+      "description": "Fast polyglot Git hooks manager for enforcing secret scans, lint checks, and tests on agent commits.",
+      "installWin": {
+        "label": "winget install --id evilmartians.lefthook -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "evilmartians.lefthook",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install lefthook",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "lefthook"
+        ]
+      },
+      "install": {
+        "label": "npm install -g lefthook",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "lefthook"
+        ]
+      }
+    },
+    {
+      "id": "util-beads",
+      "name": "Beads",
+      "vendor": "Gastown Hall",
+      "category": "Agent Memory",
+      "subCategory": "memory",
+      "popularRank": 53,
+      "stars": 9200,
+      "addedAt": "2026-12-14",
+      "checkCmd": "bd",
+      "npmPkg": "@beads/bd",
+      "githubRepo": "gastownhall/beads",
+      "homepage": "https://github.com/gastownhall/beads",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "gemini",
+        "agy"
+      ],
+      "pairsWith": [
+        "skill-superpowers",
+        "util-openspec",
+        "util-git"
+      ],
+      "description": "Git-backed dependency-graph issue tracker and persistent cross-session memory system for coding agents.",
+      "installMac": {
+        "label": "brew install beads",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "beads"
+        ]
+      },
+      "install": {
+        "label": "npm install -g @beads/bd",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@beads/bd"
+        ]
+      }
+    },
+    {
+      "id": "util-openspec",
+      "name": "OpenSpec",
+      "vendor": "Fission AI",
+      "category": "Spec Workflow",
+      "subCategory": "memory",
+      "popularRank": 54,
+      "stars": 6800,
+      "addedAt": "2026-12-14",
+      "checkCmd": "openspec",
+      "npmPkg": "@fission-ai/openspec",
+      "githubRepo": "Fission-AI/OpenSpec",
+      "homepage": "https://openspec.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "cursor",
+        "opencode",
+        "gemini"
+      ],
+      "pairsWith": [
+        "skill-superpowers",
+        "util-beads"
+      ],
+      "description": "Spec-driven development CLI that structures proposals, tasks, and deltas across AI coding agents.",
+      "install": {
+        "label": "npm install -g @fission-ai/openspec",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@fission-ai/openspec"
+        ]
+      }
+    },
+    {
+      "id": "util-basic-memory",
+      "name": "Basic Memory",
+      "vendor": "Basic Machines",
+      "category": "Knowledge Memory",
+      "subCategory": "memory",
+      "popularRank": 55,
+      "stars": 4100,
+      "addedAt": "2026-12-14",
+      "checkCmd": "basic-memory",
+      "githubRepo": "basicmachines-co/basic-memory",
+      "homepage": "https://www.basicmemory.com",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "pairsWith": [
+        "mcp-memory",
+        "claude",
+        "cursor"
+      ],
+      "description": "Local-first Markdown knowledge graph and MCP memory server shared across AI agent conversations.",
+      "install": {
+        "label": "uv tool install basic-memory",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "basic-memory"
+        ]
+      }
+    },
+    {
+      "id": "util-playwright-cli",
+      "name": "Playwright CLI",
+      "vendor": "Microsoft",
+      "category": "Browser QA Driver",
+      "subCategory": "browser-qa",
+      "popularRank": 56,
+      "stars": 74000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "playwright-cli",
+      "npmPkg": "@playwright/cli",
+      "githubRepo": "microsoft/playwright-cli",
+      "homepage": "https://github.com/microsoft/playwright-cli",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "copilot",
+        "opencode",
+        "cursor"
+      ],
+      "pairsWith": [
+        "mcp-playwright",
+        "skill-playwright-cli"
+      ],
+      "description": "Token-efficient command-line browser automation driver built by Microsoft for coding agents.",
+      "install": {
+        "label": "npm install -g @playwright/cli",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@playwright/cli"
+        ]
+      }
+    },
+    {
+      "id": "util-agent-browser",
+      "name": "Agent Browser",
+      "vendor": "Vercel Labs",
+      "category": "Browser QA Driver",
+      "subCategory": "browser-qa",
+      "popularRank": 57,
+      "stars": 8500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "agent-browser",
+      "npmPkg": "agent-browser",
+      "githubRepo": "vercel-labs/agent-browser",
+      "homepage": "https://github.com/vercel-labs/agent-browser",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "gemini",
+        "cursor"
+      ],
+      "pairsWith": [
+        "util-playwright-cli",
+        "mcp-playwright"
+      ],
+      "description": "Headless browser automation CLI with compact accessibility snapshots built for AI coding agents.",
+      "install": {
+        "label": "npm install -g agent-browser",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "agent-browser"
+        ]
+      }
+    },
+    {
+      "id": "util-stagehand",
+      "name": "Stagehand",
+      "vendor": "Browserbase",
+      "category": "AI Browser Driver",
+      "subCategory": "browser-qa",
+      "popularRank": 58,
+      "stars": 13000,
+      "addedAt": "2026-12-14",
+      "checkCmd": null,
+      "npmPkg": "@browserbasehq/stagehand",
+      "githubRepo": "browserbase/stagehand",
+      "homepage": "https://stagehand.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-playwright-cli",
+        "util-agent-browser"
+      ],
+      "description": "Self-healing AI browser automation toolkit built on Playwright with natural-language act and extract APIs.",
+      "install": {
+        "label": "npm install -g @browserbasehq/stagehand",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@browserbasehq/stagehand"
+        ]
+      }
+    },
+    {
+      "id": "util-tmux",
+      "name": "tmux",
+      "vendor": "tmux",
+      "category": "Terminal Mux",
+      "subCategory": "mux-shell",
+      "popularRank": 59,
+      "stars": 37500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "tmux",
+      "githubRepo": "tmux/tmux",
+      "homepage": "https://github.com/tmux/tmux",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-claude-squad",
+        "util-agent-deck",
+        "util-starship"
+      ],
+      "description": "Classic terminal multiplexer for detached multi-pane agent workspaces and remote sessions.",
+      "linuxPackages": {
+        "apt": "tmux",
+        "dnf": "tmux",
+        "pacman": "tmux",
+        "apk": "tmux"
+      },
+      "installMac": {
+        "label": "brew install tmux",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "tmux"
+        ]
+      },
+      "installUnix": {
+        "label": "brew install tmux",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "tmux"
+        ]
+      }
+    },
+    {
+      "id": "util-zellij",
+      "name": "Zellij",
+      "vendor": "Zellij",
+      "category": "Terminal Mux",
+      "subCategory": "mux-shell",
+      "popularRank": 60,
+      "stars": 24500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "zellij",
+      "githubRepo": "zellij-org/zellij",
+      "homepage": "https://zellij.dev",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-starship",
+        "util-atuin",
+        "util-zoxide"
+      ],
+      "description": "Modern Rust terminal workspace and multiplexer with declarative layouts and WebAssembly plugins.",
+      "linuxPackages": {
+        "pacman": "zellij",
+        "apk": "zellij"
+      },
+      "installMac": {
+        "label": "brew install zellij",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "zellij"
+        ]
+      },
+      "installUnix": {
+        "label": "cargo install zellij",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "zellij"
+        ]
+      }
+    },
+    {
+      "id": "util-starship",
+      "name": "Starship",
+      "vendor": "Starship",
+      "category": "Shell Prompt",
+      "subCategory": "mux-shell",
+      "popularRank": 61,
+      "stars": 49000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "starship",
+      "githubRepo": "starship/starship",
+      "homepage": "https://starship.rs",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-zoxide",
+        "util-atuin",
+        "util-mise"
+      ],
+      "description": "Minimal, blazing-fast cross-shell prompt displaying git branch, runtime versions, and command duration.",
+      "linuxPackages": {
+        "apt": "starship",
+        "pacman": "starship",
+        "apk": "starship"
+      },
+      "installWin": {
+        "label": "winget install --id Starship.Starship -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Starship.Starship",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install starship",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "starship"
+        ]
+      },
+      "install": {
+        "label": "cargo install starship",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "starship"
+        ]
+      }
+    },
+    {
+      "id": "util-atuin",
+      "name": "Atuin",
+      "vendor": "Atuin",
+      "category": "Shell History",
+      "subCategory": "mux-shell",
+      "popularRank": 62,
+      "stars": 25000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "atuin",
+      "githubRepo": "atuinsh/atuin",
+      "homepage": "https://atuin.sh",
+      "platforms": [
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-starship",
+        "util-zoxide",
+        "util-fzf"
+      ],
+      "description": "SQLite-backed searchable shell history with encrypted sync and per-directory context.",
+      "installMac": {
+        "label": "brew install atuin",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "atuin"
+        ]
+      },
+      "installUnix": {
+        "label": "cargo install atuin",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "atuin"
+        ]
+      }
+    },
+    {
+      "id": "util-zoxide",
+      "name": "zoxide",
+      "vendor": "ajeetdsouza",
+      "category": "Directory Jumper",
+      "subCategory": "mux-shell",
+      "popularRank": 63,
+      "stars": 27000,
+      "addedAt": "2026-12-14",
+      "checkCmd": "zoxide",
+      "githubRepo": "ajeetdsouza/zoxide",
+      "homepage": "https://github.com/ajeetdsouza/zoxide",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-fzf",
+        "util-starship",
+        "util-atuin"
+      ],
+      "description": "Smarter Rust cd command that learns frequently visited repos and worktrees across every shell.",
+      "linuxPackages": {
+        "apt": "zoxide",
+        "dnf": "zoxide",
+        "pacman": "zoxide",
+        "apk": "zoxide"
+      },
+      "installWin": {
+        "label": "winget install --id ajeetdsouza.zoxide -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "ajeetdsouza.zoxide",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install zoxide",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "zoxide"
+        ]
+      },
+      "install": {
+        "label": "cargo install zoxide",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "zoxide"
+        ]
+      }
+    },
+    {
+      "id": "util-mise",
+      "name": "mise",
+      "vendor": "jdx",
+      "category": "Runtime Manager",
+      "subCategory": "mux-shell",
+      "popularRank": 64,
+      "stars": 16500,
+      "addedAt": "2026-12-14",
+      "checkCmd": "mise",
+      "githubRepo": "jdx/mise",
+      "homepage": "https://mise.jdx.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-direnv",
+        "util-starship",
+        "util-uv"
+      ],
+      "description": "Polyglot dev tool version manager, env loader, and task runner replacing nvm, pyenv, and asdf.",
+      "installWin": {
+        "label": "winget install --id jdx.mise -e",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "jdx.mise",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install mise",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "mise"
+        ]
+      },
+      "install": {
+        "label": "cargo install mise",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "mise"
+        ]
+      }
+    },
+    {
+      "id": "util-orbstack",
+      "name": "OrbStack",
+      "vendor": "Orbital Labs",
+      "category": "Sandbox VM",
+      "subCategory": "sandboxes",
+      "popularRank": 65,
+      "stars": null,
+      "addedAt": "2026-12-14",
+      "checkCmd": "orb",
+      "altCmds": [
+        "orbctl"
+      ],
+      "homepage": "https://orbstack.dev",
+      "platforms": [
+        "darwin"
+      ],
+      "worksWith": [
+        "any"
+      ],
+      "pairsWith": [
+        "util-devcontainer",
+        "util-colima",
+        "util-lima"
+      ],
+      "description": "Fast, lightweight macOS Docker containers and Linux machines with orb CLI for isolated agent execution.",
+      "installMac": {
+        "label": "brew install --cask orbstack",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "--cask",
+          "orbstack"
+        ]
+      }
+    }
+  ],
+  "mcps": [
+    {
+      "id": "mcp-context7",
+      "name": "Context7 MCP",
+      "vendor": "Upstash",
+      "category": "Docs MCP",
+      "subCategory": "docs-search",
+      "popularRank": 1,
+      "stars": 66039,
+      "addedAt": "2026-11-15",
+      "mcpNames": [
+        "context7",
+        "context7-mcp"
+      ],
+      "npmPkg": "@upstash/context7-mcp",
+      "homepage": "https://github.com/upstash/context7",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "tier": "essential",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "cursor",
+        "vscode",
+        "agy",
+        "gemini"
+      ],
+      "description": "Pulls live, version-specific library & framework documentation straight into agent context.",
+      "install": {
+        "label": "npm install -g @upstash/context7-mcp",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@upstash/context7-mcp"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "context7",
+        "transport": "stdio",
+        "command": "context7-mcp",
+        "args": [],
+        "envVars": [
+          {
+            "name": "CONTEXT7_API_KEY",
+            "required": false,
+            "description": "Optional Context7 API key for higher rate limits."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "mcp-playwright",
+      "name": "Playwright MCP",
+      "vendor": "Microsoft",
+      "category": "Browser MCP",
+      "subCategory": "browser-web",
+      "popularRank": 2,
+      "stars": 40675,
+      "addedAt": "2026-11-10",
+      "mcpNames": [
+        "playwright",
+        "playwright-mcp"
+      ],
+      "npmPkg": "@playwright/mcp",
+      "homepage": "https://github.com/microsoft/playwright-mcp",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "playwright.config.*",
+        "tests/e2e/"
+      ],
+      "description": "Official browser automation MCP server using fast structured accessibility trees.",
+      "install": {
+        "label": "npm install -g @playwright/mcp",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@playwright/mcp"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "playwright",
+        "transport": "stdio",
+        "command": "playwright-mcp",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-07",
+      "pairsWith": [
+        "util-playwright-cli",
+        "util-agent-browser"
+      ]
+    },
+    {
+      "id": "mcp-github",
+      "name": "GitHub MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Git MCP",
+      "subCategory": "git-code",
+      "popularRank": 3,
+      "stars": 92625,
+      "addedAt": "2026-07-01",
+      "mcpNames": [
+        "github",
+        "github-mcp"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-github",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "util-gh",
+        "claude",
+        "codex",
+        "cursor"
+      ],
+      "repoSignals": [
+        ".github/",
+        ".github/workflows/"
+      ],
+      "description": "Interact with GitHub repositories, pull requests, issues, and code search via MCP.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-github",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-github"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "github",
+        "transport": "stdio",
+        "command": "mcp-server-github",
+        "args": [],
+        "envVars": [
+          {
+            "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+            "required": true,
+            "description": "GitHub personal access token."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-sequential-thinking",
+      "name": "Sequential Thinking MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Reasoning MCP",
+      "subCategory": "db-memory",
+      "popularRank": 4,
+      "stars": 92625,
+      "addedAt": "2026-07-01",
+      "mcpNames": [
+        "sequential-thinking",
+        "sequentialthinking"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-sequential-thinking",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode"
+      ],
+      "description": "Dynamic structured reasoning & reflection scratchpad server for multi-step problems.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-sequential-thinking",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-sequential-thinking"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "sequential-thinking",
+        "transport": "stdio",
+        "command": "mcp-server-sequential-thinking",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-filesystem",
+      "name": "Filesystem MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Local MCP",
+      "subCategory": "git-code",
+      "popularRank": 5,
+      "stars": 92625,
+      "addedAt": "2026-06-01",
+      "mcpNames": [
+        "filesystem"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-filesystem",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Scoped local filesystem read, search, and edit server with explicit directory allowlists.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-filesystem",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-filesystem"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "filesystem",
+        "transport": "stdio",
+        "command": "mcp-server-filesystem",
+        "args": [
+          "."
+        ]
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-memory",
+      "name": "Memory Graph MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Memory MCP",
+      "subCategory": "db-memory",
+      "popularRank": 6,
+      "stars": 92625,
+      "addedAt": "2026-06-01",
+      "mcpNames": [
+        "memory"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-memory",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Persistent local knowledge-graph memory server across coding sessions.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-memory",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-memory"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "memory",
+        "transport": "stdio",
+        "command": "mcp-server-memory",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-05",
+      "pairsWith": [
+        "util-basic-memory",
+        "util-beads"
+      ]
+    },
+    {
+      "id": "mcp-fetch",
+      "name": "Fetch MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Web MCP",
+      "subCategory": "browser-web",
+      "popularRank": 7,
+      "stars": 92625,
+      "addedAt": "2026-06-01",
+      "mcpNames": [
+        "fetch"
+      ],
+      "checkCmd": "mcp-server-fetch",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Fetch web pages and convert HTML to clean Markdown for AI agents.",
+      "install": {
+        "label": "uv tool install mcp-server-fetch",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "mcp-server-fetch"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "fetch",
+        "transport": "stdio",
+        "command": "mcp-server-fetch",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-chrome-devtools",
+      "name": "Chrome DevTools MCP",
+      "vendor": "ChromeDevTools",
+      "category": "Browser MCP",
+      "subCategory": "browser-web",
+      "popularRank": 8,
+      "stars": 61679,
+      "addedAt": "2026-11-27",
+      "mcpNames": [
+        "chrome-devtools",
+        "chrome-devtools-mcp"
+      ],
+      "npmPkg": "chrome-devtools-mcp",
+      "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "repoSignals": [
+        "vite.config.*",
+        "next.config.*",
+        "playwright.config.*"
+      ],
+      "description": "Official Chrome DevTools MCP server for live DOM inspection, network traces, and performance profiling.",
+      "install": {
+        "label": "npm install -g chrome-devtools-mcp",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "chrome-devtools-mcp"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "chrome-devtools",
+        "transport": "stdio",
+        "command": "chrome-devtools-mcp",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "mcp-postgres",
+      "name": "PostgreSQL MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Database MCP",
+      "subCategory": "db-memory",
+      "popularRank": 9,
+      "stars": 92625,
+      "addedAt": "2026-08-01",
+      "mcpNames": [
+        "postgres",
+        "postgresql"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-postgres",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "repoSignals": [
+        "prisma/",
+        "drizzle.config.*",
+        "docker-compose.yml",
+        "docker-compose.yaml"
+      ],
+      "description": "Read-only schema inspection and SQL query MCP server for PostgreSQL databases.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-postgres",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-postgres"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "postgres",
+        "transport": "stdio",
+        "command": "mcp-server-postgres",
+        "args": [
+          "postgresql://localhost/postgres"
+        ]
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-brave-search",
+      "name": "Brave Search MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Search MCP",
+      "subCategory": "docs-search",
+      "popularRank": 10,
+      "stars": 92625,
+      "addedAt": "2026-07-20",
+      "mcpNames": [
+        "brave-search",
+        "brave"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-brave-search",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Fast web and local search MCP server powered by the Brave Search API.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-brave-search",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-brave-search"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "brave-search",
+        "transport": "stdio",
+        "command": "mcp-server-brave-search",
+        "args": [],
+        "envVars": [
+          {
+            "name": "BRAVE_API_KEY",
+            "required": true,
+            "description": "Brave Search API key."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-supabase",
+      "name": "Supabase MCP",
+      "vendor": "Supabase",
+      "category": "Database MCP",
+      "subCategory": "db-memory",
+      "popularRank": 11,
+      "stars": 3038,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "supabase",
+        "supabase-mcp"
+      ],
+      "npmPkg": "@supabase/mcp-server-supabase",
+      "githubRepo": "supabase/mcp",
+      "homepage": "https://github.com/supabase/mcp",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "repoSignals": [
+        "supabase/",
+        "supabase/config.toml"
+      ],
+      "description": "Official Supabase MCP server for inspecting Postgres schemas, running SQL, applying migrations, and managing projects.",
+      "install": {
+        "label": "npm install -g @supabase/mcp-server-supabase",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@supabase/mcp-server-supabase"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "supabase",
+        "transport": "stdio",
+        "command": "mcp-server-supabase",
+        "args": [
+          "--read-only"
+        ],
+        "envVars": [
+          {
+            "name": "SUPABASE_ACCESS_TOKEN",
+            "required": true,
+            "description": "Supabase personal access token."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-06"
+    },
+    {
+      "id": "mcp-cloudflare",
+      "name": "Cloudflare MCP",
+      "vendor": "Cloudflare",
+      "category": "Cloud MCP",
+      "subCategory": "cloud-ops",
+      "popularRank": 12,
+      "stars": 4521,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "cloudflare",
+        "cloudflare-mcp"
+      ],
+      "npmPkg": "@cloudflare/mcp-server-cloudflare",
+      "githubRepo": "cloudflare/mcp-server-cloudflare",
+      "homepage": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "repoSignals": [
+        "wrangler.toml",
+        "wrangler.json",
+        "wrangler.jsonc"
+      ],
+      "description": "Manage Cloudflare Workers, KV, R2, D1 databases, and deployment logs directly from coding agents.",
+      "install": {
+        "label": "npm install -g @cloudflare/mcp-server-cloudflare",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@cloudflare/mcp-server-cloudflare"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "cloudflare",
+        "transport": "stdio",
+        "command": "mcp-server-cloudflare",
+        "args": [
+          "run"
+        ],
+        "envVars": [
+          {
+            "name": "CLOUDFLARE_ACCOUNT_ID",
+            "required": true,
+            "description": "Cloudflare account ID."
+          },
+          {
+            "name": "CLOUDFLARE_API_TOKEN",
+            "required": true,
+            "description": "Cloudflare API token."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-10-22"
+    },
+    {
+      "id": "mcp-sentry",
+      "name": "Sentry MCP",
+      "vendor": "Sentry",
+      "category": "Monitoring MCP",
+      "subCategory": "cloud-ops",
+      "popularRank": 13,
+      "stars": 989,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "sentry",
+        "sentry-mcp"
+      ],
+      "npmPkg": "@sentry/mcp-server",
+      "githubRepo": "getsentry/toolkit",
+      "homepage": "https://github.com/getsentry/toolkit",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "repoSignals": [
+        "sentry.client.config.*",
+        "sentry.server.config.*",
+        ".sentryclirc"
+      ],
+      "description": "Official Sentry MCP server for querying production errors, stack traces, issues, and release health.",
+      "install": {
+        "label": "npm install -g @sentry/mcp-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@sentry/mcp-server"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "sentry",
+        "transport": "stdio",
+        "command": "sentry-mcp",
+        "args": [],
+        "envVars": [
+          {
+            "name": "SENTRY_ACCESS_TOKEN",
+            "required": true,
+            "description": "Sentry user auth token."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "mcp-firecrawl",
+      "name": "Firecrawl MCP",
+      "vendor": "Firecrawl",
+      "category": "Web MCP",
+      "subCategory": "browser-web",
+      "popularRank": 14,
+      "stars": 8014,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "firecrawl",
+        "firecrawl-mcp"
+      ],
+      "npmPkg": "firecrawl-mcp",
+      "githubRepo": "firecrawl/firecrawl-mcp-server",
+      "homepage": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Official Firecrawl MCP server for JS-rendered web scraping, site crawling, and clean Markdown extraction.",
+      "install": {
+        "label": "npm install -g firecrawl-mcp",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "firecrawl-mcp"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "firecrawl",
+        "transport": "stdio",
+        "command": "firecrawl-mcp",
+        "args": [],
+        "envVars": [
+          {
+            "name": "FIRECRAWL_API_KEY",
+            "required": true,
+            "description": "Firecrawl API key."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "mcp-tavily",
+      "name": "Tavily MCP",
+      "vendor": "Tavily",
+      "category": "Search MCP",
+      "subCategory": "docs-search",
+      "popularRank": 15,
+      "stars": 2513,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "tavily",
+        "tavily-mcp"
+      ],
+      "npmPkg": "tavily-mcp",
+      "githubRepo": "tavily-ai/tavily-mcp",
+      "homepage": "https://github.com/tavily-ai/tavily-mcp",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Official Tavily AI search, URL content extraction, and site mapping MCP server built for agent research.",
+      "install": {
+        "label": "npm install -g tavily-mcp",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "tavily-mcp"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "tavily",
+        "transport": "stdio",
+        "command": "tavily-mcp",
+        "args": [],
+        "envVars": [
+          {
+            "name": "TAVILY_API_KEY",
+            "required": true,
+            "description": "Tavily API key."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-11-18"
+    },
+    {
+      "id": "mcp-exa",
+      "name": "Exa Search MCP",
+      "vendor": "Exa",
+      "category": "Search MCP",
+      "subCategory": "docs-search",
+      "popularRank": 16,
+      "stars": 5307,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "exa",
+        "exa-mcp"
+      ],
+      "npmPkg": "exa-mcp-server",
+      "githubRepo": "exa-labs/exa-mcp-server",
+      "homepage": "https://github.com/exa-labs/exa-mcp-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Neural web search, code context lookup, and research MCP server powered by the Exa API.",
+      "install": {
+        "label": "npm install -g exa-mcp-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "exa-mcp-server"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "exa",
+        "transport": "stdio",
+        "command": "exa-mcp-server",
+        "args": [],
+        "envVars": [
+          {
+            "name": "EXA_API_KEY",
+            "required": true,
+            "description": "Exa API key."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-02"
+    },
+    {
+      "id": "mcp-git",
+      "name": "Git MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Git MCP",
+      "subCategory": "git-code",
+      "popularRank": 17,
+      "stars": 92625,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "git",
+        "mcp-server-git"
+      ],
+      "checkCmd": "mcp-server-git",
+      "githubRepo": "modelcontextprotocol/servers",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "pairsWith": [
+        "util-git"
+      ],
+      "description": "Official MCP reference server for inspecting git status, diffs, commits, branches, and repository history.",
+      "install": {
+        "label": "uv tool install mcp-server-git",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "mcp-server-git"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "git",
+        "transport": "stdio",
+        "command": "mcp-server-git",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-sqlite",
+      "name": "SQLite MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Database MCP",
+      "subCategory": "db-memory",
+      "popularRank": 18,
+      "stars": 92625,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "sqlite",
+        "mcp-server-sqlite"
+      ],
+      "checkCmd": "mcp-server-sqlite",
+      "githubRepo": "modelcontextprotocol/servers",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "repoSignals": [
+        "*.sqlite",
+        "*.sqlite3",
+        "*.db"
+      ],
+      "description": "Official MCP server for SQLite schema inspection, SQL querying, and local database analysis.",
+      "install": {
+        "label": "uv tool install mcp-server-sqlite",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "mcp-server-sqlite"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "sqlite",
+        "transport": "stdio",
+        "command": "mcp-server-sqlite",
+        "args": []
+      },
+      "lastPushedAt": "2026-12-05"
+    },
+    {
+      "id": "mcp-figma",
+      "name": "Figma Context MCP",
+      "vendor": "Framelink",
+      "category": "Design MCP",
+      "subCategory": "design-team",
+      "popularRank": 19,
+      "stars": 16404,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "figma",
+        "figma-developer-mcp"
+      ],
+      "npmPkg": "figma-developer-mcp",
+      "githubRepo": "GLips/Figma-Context-MCP",
+      "homepage": "https://github.com/GLips/Figma-Context-MCP",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "Streams Figma layout, styles, and component metadata directly into coding agents for accurate UI builds.",
+      "install": {
+        "label": "npm install -g figma-developer-mcp",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "figma-developer-mcp"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "figma",
+        "transport": "stdio",
+        "command": "figma-developer-mcp",
+        "args": [
+          "--stdio"
+        ],
+        "envVars": [
+          {
+            "name": "FIGMA_API_KEY",
+            "required": true,
+            "description": "Figma personal access token."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-11-15"
+    },
+    {
+      "id": "mcp-slack",
+      "name": "Slack MCP",
+      "vendor": "Model Context Protocol",
+      "category": "Team MCP",
+      "subCategory": "design-team",
+      "popularRank": 20,
+      "stars": 92625,
+      "addedAt": "2026-12-06",
+      "mcpNames": [
+        "slack",
+        "slack-mcp"
+      ],
+      "npmPkg": "@modelcontextprotocol/server-slack",
+      "githubRepo": "modelcontextprotocol/servers",
+      "homepage": "https://github.com/modelcontextprotocol/servers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "mcp-clients"
+      ],
+      "description": "MCP server for listing Slack channels, reading thread history, searching workspaces, and posting updates.",
+      "install": {
+        "label": "npm install -g @modelcontextprotocol/server-slack",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@modelcontextprotocol/server-slack"
+        ]
+      },
+      "mcpConfig": {
+        "serverName": "slack",
+        "transport": "stdio",
+        "command": "mcp-server-slack",
+        "args": [],
+        "envVars": [
+          {
+            "name": "SLACK_BOT_TOKEN",
+            "required": true,
+            "description": "Slack bot token (xoxb-)."
+          },
+          {
+            "name": "SLACK_TEAM_ID",
+            "required": true,
+            "description": "Slack workspace (team) ID."
+          }
+        ]
+      },
+      "lastPushedAt": "2026-12-05"
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-superpowers",
+      "name": "Superpowers (15 skills)",
+      "vendor": "obra",
+      "category": "Workflow Pack",
+      "subCategory": "workflow",
+      "skillCategory": "workflow",
+      "popularRank": 1,
+      "stars": 334322,
+      "addedAt": "2026-11-20",
+      "skillIds": [
+        "brainstorming",
+        "test-driven-development",
+        "systematic-debugging"
+      ],
+      "skillRepo": "obra/superpowers",
+      "homepage": "https://github.com/obra/superpowers",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude",
+        "codex",
+        "opencode",
+        "cursor",
+        "util-beads",
+        "util-openspec"
+      ],
+      "description": "Complete agentic engineering workflow: brainstorming, TDD, systematic debugging, code review, subagents.",
+      "lastPushedAt": "2026-11-28"
+    },
+    {
+      "id": "skill-anthropic-official",
+      "name": "Anthropic Official Skills",
+      "vendor": "Anthropic",
+      "category": "Skill Pack",
+      "subCategory": "ai",
+      "skillCategory": "ai",
+      "popularRank": 2,
+      "stars": 205441,
+      "addedAt": "2026-11-18",
+      "skillIds": [
+        "frontend-design",
+        "mcp-builder"
+      ],
+      "skillRepo": "anthropics/skills",
+      "homepage": "https://github.com/anthropics/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "claude"
+      ],
+      "description": "Official Anthropic agent skills: frontend-design, mcp-builder, PDF/DOCX/XLSX document tools.",
+      "lastPushedAt": "2026-12-04"
+    },
+    {
+      "id": "skill-context7",
+      "name": "Context7 Docs Skill",
+      "vendor": "Upstash",
+      "category": "Docs Skill",
+      "subCategory": "writing",
+      "skillCategory": "writing",
+      "popularRank": 3,
+      "stars": 66039,
+      "addedAt": "2026-11-29",
+      "skillIds": [
+        "find-docs"
+      ],
+      "skillRepo": "upstash/context7",
+      "skillSelector": "find-docs",
+      "homepage": "https://github.com/upstash/context7",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "pairsWith": [
+        "mcp-context7"
+      ],
+      "description": "Agent skill for querying up-to-date framework & SDK documentation via Context7.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-vercel-labs",
+      "name": "Vercel Agent Skills",
+      "vendor": "Vercel Labs",
+      "category": "Frontend Pack",
+      "subCategory": "frontend",
+      "skillCategory": "frontend",
+      "popularRank": 4,
+      "stars": 35610,
+      "addedAt": "2026-11-21",
+      "skillIds": [
+        "vercel-react-best-practices",
+        "web-design-guidelines"
+      ],
+      "skillRepo": "vercel-labs/agent-skills",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "next.config.*",
+        "vercel.json"
+      ],
+      "description": "React, Next.js performance best practices, and web UI design guidelines for coding agents.",
+      "lastPushedAt": "2026-11-20"
+    },
+    {
+      "id": "skill-humanizer",
+      "name": "Humanizer",
+      "vendor": "blader",
+      "category": "Writing Skill",
+      "subCategory": "writing",
+      "skillCategory": "writing",
+      "popularRank": 5,
+      "stars": 77968,
+      "addedAt": "2026-11-24",
+      "skillIds": [
+        "humanizer"
+      ],
+      "skillRepo": "blader/humanizer",
+      "skillSelector": "humanizer",
+      "homepage": "https://github.com/blader/humanizer",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Rewrites AI-sounding prose into natural human voice without altering meaning.",
+      "lastPushedAt": "2026-11-19"
+    },
+    {
+      "id": "skill-avoid-ai-writing",
+      "name": "Avoid AI Writing",
+      "vendor": "conorbronsdon",
+      "category": "Writing Skill",
+      "subCategory": "writing",
+      "skillCategory": "writing",
+      "popularRank": 6,
+      "stars": 6578,
+      "addedAt": "2026-11-26",
+      "skillIds": [
+        "avoid-ai-writing"
+      ],
+      "skillRepo": "conorbronsdon/avoid-ai-writing",
+      "skillSelector": "avoid-ai-writing",
+      "homepage": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Audits and rewrites docs, posts, and READMEs to strip AI writing tells.",
+      "lastPushedAt": "2026-12-04"
+    },
+    {
+      "id": "skill-find-skills",
+      "name": "Find Skills",
+      "vendor": "Vercel Labs",
+      "category": "Discovery Skill",
+      "subCategory": "ai",
+      "skillCategory": "ai",
+      "popularRank": 7,
+      "stars": 42696,
+      "addedAt": "2026-11-19",
+      "skillIds": [
+        "find-skills"
+      ],
+      "skillRepo": "vercel-labs/skills",
+      "skillSelector": "find-skills",
+      "homepage": "https://skills.sh",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Lets agents search the skills.sh registry and recommend installable skills on demand.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-supabase",
+      "name": "Supabase Agent Skills",
+      "vendor": "Supabase",
+      "category": "Database Pack",
+      "subCategory": "backend",
+      "skillCategory": "backend",
+      "popularRank": 8,
+      "stars": 3202,
+      "addedAt": "2026-11-23",
+      "skillIds": [
+        "supabase-postgres-best-practices"
+      ],
+      "skillRepo": "supabase/agent-skills",
+      "homepage": "https://github.com/supabase/agent-skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "supabase/",
+        "supabase/config.toml"
+      ],
+      "description": "Postgres indexing, RLS policies, schema design, and query performance best practices.",
+      "lastPushedAt": "2026-12-02"
+    },
+    {
+      "id": "skill-cloudflare",
+      "name": "Cloudflare Skills",
+      "vendor": "Cloudflare",
+      "category": "Cloud Pack",
+      "subCategory": "cloud",
+      "skillCategory": "cloud",
+      "popularRank": 9,
+      "stars": 3611,
+      "addedAt": "2026-11-27",
+      "skillIds": [
+        "wrangler",
+        "cloudflare-workers"
+      ],
+      "skillRepo": "cloudflare/skills",
+      "homepage": "https://github.com/cloudflare/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "wrangler.toml",
+        "wrangler.json",
+        "wrangler.jsonc"
+      ],
+      "description": "Official Cloudflare Workers, Durable Objects, D1, R2, and Wrangler deployment skills.",
+      "lastPushedAt": "2026-12-02"
+    },
+    {
+      "id": "skill-trailofbits",
+      "name": "Trail of Bits Security",
+      "vendor": "Trail of Bits",
+      "category": "Security Pack",
+      "subCategory": "security",
+      "skillCategory": "security",
+      "popularRank": 10,
+      "stars": 8700,
+      "addedAt": "2026-12-02",
+      "skillIds": [
+        "static-analysis",
+        "insecure-defaults"
+      ],
+      "skillRepo": "trailofbits/skills",
+      "homepage": "https://github.com/trailofbits/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Security auditing, static analysis, and vulnerability-hunting skills from Trail of Bits.",
+      "lastPushedAt": "2026-12-02"
+    },
+    {
+      "id": "skill-openai-official",
+      "name": "OpenAI Official Skills",
+      "vendor": "OpenAI",
+      "category": "Skill Pack",
+      "subCategory": "ai",
+      "skillCategory": "ai",
+      "popularRank": 11,
+      "stars": 29366,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "skill-creator",
+        "skill-installer"
+      ],
+      "skillRepo": "openai/skills",
+      "homepage": "https://github.com/openai/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "tier": "recommended",
+      "pairsWith": [
+        "codex"
+      ],
+      "description": "Official OpenAI agent skill catalog with reusable engineering workflows and skill-authoring templates.",
+      "lastPushedAt": "2026-10-28"
+    },
+    {
+      "id": "skill-expo",
+      "name": "Expo Agent Skills",
+      "vendor": "Expo",
+      "category": "Mobile Pack",
+      "subCategory": "frontend",
+      "skillCategory": "frontend",
+      "popularRank": 12,
+      "stars": 4340,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "building-native-ui",
+        "upgrading-expo",
+        "expo-deployment"
+      ],
+      "skillRepo": "expo/skills",
+      "homepage": "https://github.com/expo/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "app.json",
+        "expo.json",
+        "eas.json"
+      ],
+      "description": "Official Expo & React Native agent skills for native UI, EAS builds, SDK upgrades, and app store releases.",
+      "lastPushedAt": "2026-12-04"
+    },
+    {
+      "id": "skill-huggingface",
+      "name": "Hugging Face Skills",
+      "vendor": "Hugging Face",
+      "category": "ML / AI Pack",
+      "subCategory": "ai",
+      "skillCategory": "ai",
+      "popularRank": 13,
+      "stars": 11483,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "hugging-face-cli",
+        "hugging-face-model-trainer"
+      ],
+      "skillRepo": "huggingface/skills",
+      "homepage": "https://github.com/huggingface/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Official Hugging Face skills for Hub CLI operations, dataset creation, TRL fine-tuning, and model evaluations.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-ui-ux-pro-max",
+      "name": "UI/UX Pro Max Skill",
+      "vendor": "nextlevelbuilder",
+      "category": "Design Skill",
+      "subCategory": "frontend",
+      "skillCategory": "frontend",
+      "popularRank": 14,
+      "stars": 160370,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "ui-ux-pro-max"
+      ],
+      "skillRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Design intelligence skill with curated typography, color systems, and layout rules for Tailwind, React, and Next.js.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-remotion",
+      "name": "Remotion Skills",
+      "vendor": "Remotion",
+      "category": "Video Skill",
+      "subCategory": "frontend",
+      "skillCategory": "frontend",
+      "popularRank": 15,
+      "stars": 8936,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "remotion-best-practices"
+      ],
+      "skillRepo": "remotion-dev/skills",
+      "homepage": "https://github.com/remotion-dev/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Official Remotion best-practice skills for building programmatic React motion graphics and video renders.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-better-auth",
+      "name": "Better Auth Skills",
+      "vendor": "Better Auth",
+      "category": "Auth Skill",
+      "subCategory": "backend",
+      "skillCategory": "backend",
+      "popularRank": 16,
+      "stars": 234,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "better-auth-best-practices"
+      ],
+      "skillRepo": "better-auth/skills",
+      "homepage": "https://github.com/better-auth/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Official Better Auth TypeScript authentication skills covering adapters, sessions, OAuth, and security plugins.",
+      "lastPushedAt": "2026-10-19"
+    },
+    {
+      "id": "skill-awesome-copilot",
+      "name": "GitHub Awesome Copilot",
+      "vendor": "GitHub",
+      "category": "Prompt Pack",
+      "subCategory": "workflow",
+      "skillCategory": "workflow",
+      "popularRank": 17,
+      "stars": 41905,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "awesome-copilot"
+      ],
+      "skillRepo": "github/awesome-copilot",
+      "homepage": "https://github.com/github/awesome-copilot",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "copilot",
+        "vscode"
+      ],
+      "pairsWith": [
+        "copilot",
+        "vscode"
+      ],
+      "description": "Official GitHub collection of community-curated custom instructions, prompts, agent modes, and skills.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-mattpocock",
+      "name": "Matt Pocock Skills",
+      "vendor": "mattpocock",
+      "category": "Workflow Pack",
+      "subCategory": "workflow",
+      "skillCategory": "workflow",
+      "popularRank": 18,
+      "stars": 341826,
+      "addedAt": "2026-12-06",
+      "skillIds": [
+        "tdd",
+        "write-a-prd",
+        "grill-me"
+      ],
+      "skillRepo": "mattpocock/skills",
+      "homepage": "https://github.com/mattpocock/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Practical engineering workflow skills for TDD, PRD writing, architecture grilling, and clean TypeScript refactors.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-elements-of-style",
+      "name": "The Elements of Style",
+      "vendor": "obra",
+      "category": "Writing Skill",
+      "subCategory": "writing",
+      "skillCategory": "writing",
+      "popularRank": 19,
+      "stars": 648,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "writing-clearly-and-concisely"
+      ],
+      "skillRepo": "obra/the-elements-of-style",
+      "skillSelector": "writing-clearly-and-concisely",
+      "homepage": "https://github.com/obra/the-elements-of-style",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Strunk's Elements of Style rules for clear, concise prose in docs, commit messages, error messages, and reports.",
+      "lastPushedAt": "2026-08-12"
+    },
+    {
+      "id": "skill-crafting-readmes",
+      "name": "Crafting Effective READMEs",
+      "vendor": "softaworks",
+      "category": "Docs Skill",
+      "subCategory": "writing",
+      "skillCategory": "writing",
+      "popularRank": 20,
+      "stars": 2756,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "crafting-effective-readmes"
+      ],
+      "skillRepo": "softaworks/agent-toolkit",
+      "skillSelector": "crafting-effective-readmes",
+      "homepage": "https://github.com/softaworks/agent-toolkit",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Audience-tailored README and documentation templates that verify install and usage commands against the codebase.",
+      "lastPushedAt": "2026-03-05"
+    },
+    {
+      "id": "skill-playwright-cli",
+      "name": "Playwright CLI Skills",
+      "vendor": "Microsoft",
+      "category": "Testing Skill",
+      "subCategory": "testing",
+      "skillCategory": "testing",
+      "popularRank": 21,
+      "stars": 15695,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "playwright-cli"
+      ],
+      "skillRepo": "microsoft/playwright-cli",
+      "homepage": "https://github.com/microsoft/playwright-cli",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "playwright.config.*"
+      ],
+      "description": "Official Microsoft Playwright CLI skills for browser automation, selector inspection, screenshots, and E2E tests.",
+      "lastPushedAt": "2026-12-07",
+      "pairsWith": [
+        "util-playwright-cli",
+        "mcp-playwright"
+      ]
+    },
+    {
+      "id": "skill-vitest",
+      "name": "Vitest Testing Skill",
+      "vendor": "Anthony Fu",
+      "category": "Testing Skill",
+      "subCategory": "testing",
+      "skillCategory": "testing",
+      "popularRank": 22,
+      "stars": 6144,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "vitest"
+      ],
+      "skillRepo": "antfu/skills",
+      "skillSelector": "vitest",
+      "homepage": "https://github.com/antfu/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "vitest.config.*"
+      ],
+      "description": "A guide to writing Vitest tests, mocking modules, checking snapshots, and measuring coverage.",
+      "lastPushedAt": "2026-12-09"
+    },
+    {
+      "id": "skill-playwright-qa",
+      "name": "Playwright QA Automation",
+      "vendor": "lackeyjb",
+      "category": "QA Skill",
+      "subCategory": "testing",
+      "skillCategory": "testing",
+      "popularRank": 23,
+      "stars": 3349,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "playwright-skill"
+      ],
+      "skillRepo": "lackeyjb/playwright-skill",
+      "homepage": "https://github.com/lackeyjb/playwright-skill",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "playwright.config.*"
+      ],
+      "description": "General-purpose Playwright QA skill that detects dev servers, tests user flows, checks layouts, and validates UX.",
+      "lastPushedAt": "2026-12-01"
+    },
+    {
+      "id": "skill-semgrep",
+      "name": "Semgrep Security Skills",
+      "vendor": "Semgrep",
+      "category": "Security Pack",
+      "subCategory": "security",
+      "skillCategory": "security",
+      "popularRank": 24,
+      "stars": 356,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "semgrep"
+      ],
+      "skillRepo": "semgrep/skills",
+      "homepage": "https://github.com/semgrep/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        ".semgrep.yml",
+        ".semgrep.yaml",
+        ".semgrepignore"
+      ],
+      "description": "Official Semgrep SAST and secure code-review skills generated from open-source vulnerability detection rules.",
+      "lastPushedAt": "2026-11-11",
+      "pairsWith": [
+        "util-semgrep",
+        "util-gitleaks"
+      ]
+    },
+    {
+      "id": "skill-owasp",
+      "name": "OWASP Security Skills",
+      "vendor": "JasonTheDeveloper",
+      "category": "Security Pack",
+      "subCategory": "security",
+      "skillCategory": "security",
+      "popularRank": 25,
+      "stars": 9,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "owasp-top-10",
+        "owasp-agentic-security"
+      ],
+      "skillRepo": "JasonTheDeveloper/owasp-skills",
+      "homepage": "https://github.com/JasonTheDeveloper/owasp-skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Modular OWASP Top 10 security review skills covering web apps, CI/CD pipelines, Docker, and agentic systems.",
+      "lastPushedAt": "2026-04-15"
+    },
+    {
+      "id": "skill-prisma",
+      "name": "Prisma ORM Skills",
+      "vendor": "Prisma",
+      "category": "Database Pack",
+      "subCategory": "backend",
+      "skillCategory": "backend",
+      "popularRank": 26,
+      "stars": 83,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "prisma-client-api",
+        "prisma-database-setup",
+        "prisma-postgres"
+      ],
+      "skillRepo": "prisma/skills",
+      "homepage": "https://github.com/prisma/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "prisma/",
+        "prisma/schema.prisma"
+      ],
+      "description": "Official Prisma skills for schema modeling, migrations, Prisma ORM queries, and Prisma Postgres deployments.",
+      "lastPushedAt": "2026-12-03"
+    },
+    {
+      "id": "skill-neon-postgres",
+      "name": "Neon Postgres Skills",
+      "vendor": "Neon",
+      "category": "Database Pack",
+      "subCategory": "backend",
+      "skillCategory": "backend",
+      "popularRank": 27,
+      "stars": 122,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "neon-postgres"
+      ],
+      "skillRepo": "neondatabase/agent-skills",
+      "homepage": "https://github.com/neondatabase/agent-skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "prisma/",
+        "drizzle.config.*"
+      ],
+      "description": "Official Neon serverless Postgres skills for database branching, migrations, connection pooling, and SQL APIs.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-hashicorp-terraform",
+      "name": "HashiCorp Terraform Skills",
+      "vendor": "HashiCorp",
+      "category": "IaC Pack",
+      "subCategory": "cloud",
+      "skillCategory": "cloud",
+      "popularRank": 28,
+      "stars": 951,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "terraform-style-guide",
+        "terraform-module-generation"
+      ],
+      "skillRepo": "hashicorp/agent-skills",
+      "homepage": "https://github.com/hashicorp/agent-skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "*.tf",
+        "terraform.tfvars",
+        ".terraform/"
+      ],
+      "description": "Official HashiCorp agent skills for Terraform modules, HCL style conventions, provider schemas, and Packer.",
+      "lastPushedAt": "2026-11-04"
+    },
+    {
+      "id": "skill-docker",
+      "name": "Docker Official Skills",
+      "vendor": "Docker",
+      "category": "DevOps Pack",
+      "subCategory": "cloud",
+      "skillCategory": "cloud",
+      "popularRank": 29,
+      "stars": 674,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "docker-docs",
+        "dockerfile-best-practices"
+      ],
+      "skillRepo": "docker/skills",
+      "homepage": "https://github.com/docker/skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "Dockerfile",
+        "Dockerfile.*",
+        "docker-compose.yml",
+        "docker-compose.yaml",
+        "compose.yml",
+        "compose.yaml"
+      ],
+      "description": "Official Docker agent skills covering container foundations, multi-stage builds, Compose patterns, and sandboxes.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-vercel-next",
+      "name": "Next.js Official Skills",
+      "vendor": "Vercel Labs",
+      "category": "Frontend Pack",
+      "subCategory": "frontend",
+      "skillCategory": "frontend",
+      "popularRank": 30,
+      "stars": 995,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "next-best-practices",
+        "next-cache-components"
+      ],
+      "skillRepo": "vercel-labs/next-skills",
+      "homepage": "https://github.com/vercel-labs/next-skills",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "repoSignals": [
+        "next.config.*"
+      ],
+      "description": "Official Vercel Next.js App Router skills for Server Components, caching, routing, and accessible UI patterns.",
+      "lastPushedAt": "2026-09-16"
+    },
+    {
+      "id": "skill-vercel-ai-sdk",
+      "name": "Vercel AI SDK Skills",
+      "vendor": "Vercel",
+      "category": "AI / SDK Skill",
+      "subCategory": "ai",
+      "skillCategory": "ai",
+      "popularRank": 31,
+      "stars": 28431,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "ai-sdk"
+      ],
+      "skillRepo": "vercel/ai",
+      "homepage": "https://github.com/vercel/ai",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Official Vercel AI SDK skills for building streaming LLM apps, structured outputs, tool calling, and agent evals.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-compound-engineering",
+      "name": "Compound Engineering",
+      "vendor": "Every",
+      "category": "Workflow Pack",
+      "subCategory": "workflow",
+      "skillCategory": "workflow",
+      "popularRank": 32,
+      "stars": 26357,
+      "addedAt": "2026-12-07",
+      "skillIds": [
+        "ce-plan",
+        "ce-work",
+        "ce-commit",
+        "ce-code-review"
+      ],
+      "skillRepo": "EveryInc/compound-engineering-plugin",
+      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Planning, atomic git commits, PR shipping, refactoring, and code-review engineering workflow skills.",
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "skill-hm",
+      "name": "Harness Manager (hm) MCP Skill",
+      "vendor": "LittleDog Inds",
+      "category": "Workflow Skill",
+      "subCategory": "workflow",
+      "skillCategory": "workflow",
+      "popularRank": 33,
+      "stars": 0,
+      "addedAt": "2026-12-17",
+      "skillIds": [
+        "hm"
+      ],
+      "skillRepo": "littledog-inds/harness-mgr",
+      "skillSelector": "hm",
+      "homepage": "https://github.com/littledog-inds/harness-mgr",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "skills-agents"
+      ],
+      "description": "Harness-agnostic companion skill teaching AI coding agents when and how to use the hm MCP server and CLI.",
+      "lastPushedAt": "2026-12-17"
+    }
+  ],
+  "lsps": [
+    {
+      "id": "lsp-typescript",
+      "name": "TypeScript LSP",
+      "vendor": "typescript-language-server",
+      "category": "TS / JS",
+      "subCategory": "web-js",
+      "language": "TypeScript / JavaScript",
+      "popularRank": 1,
+      "stars": 2613,
+      "addedAt": "2026-12-01",
+      "checkCmd": "typescript-language-server",
+      "npmPkg": "typescript-language-server",
+      "homepage": "https://github.com/typescript-language-server/typescript-language-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "tsconfig.json",
+        "jsconfig.json",
+        "package.json"
+      ],
+      "description": "TypeScript & JavaScript language server powering go-to-definition, hover types, and diagnostics.",
+      "install": {
+        "label": "npm install -g typescript typescript-language-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "typescript",
+          "typescript-language-server"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "lsp-basedpyright",
+      "name": "BasedPyright LSP",
+      "vendor": "DetachHead",
+      "category": "Python",
+      "subCategory": "python",
+      "language": "Python",
+      "popularRank": 2,
+      "stars": 3670,
+      "addedAt": "2026-12-02",
+      "checkCmd": "basedpyright-langserver",
+      "npmPkg": "basedpyright",
+      "homepage": "https://github.com/DetachHead/basedpyright",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "pyproject.toml",
+        "requirements.txt",
+        "pyrightconfig.json"
+      ],
+      "description": "Fast, strict community fork of Pyright with inlay hints and improved Python diagnostics.",
+      "install": {
+        "label": "uv tool install basedpyright",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "basedpyright"
+        ]
+      },
+      "lastPushedAt": "2026-11-25"
+    },
+    {
+      "id": "lsp-pyright",
+      "name": "Pyright LSP",
+      "vendor": "Microsoft",
+      "category": "Python",
+      "subCategory": "python",
+      "language": "Python",
+      "popularRank": 3,
+      "stars": 15772,
+      "addedAt": "2026-07-01",
+      "checkCmd": "pyright-langserver",
+      "npmPkg": "pyright",
+      "homepage": "https://github.com/microsoft/pyright",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "pyproject.toml",
+        "requirements.txt",
+        "pyrightconfig.json"
+      ],
+      "description": "Microsoft static type checker and language server for Python projects.",
+      "install": {
+        "label": "npm install -g pyright",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "pyright"
+        ]
+      },
+      "lastPushedAt": "2026-12-04"
+    },
+    {
+      "id": "lsp-ruff",
+      "name": "Ruff LSP",
+      "vendor": "Astral",
+      "category": "Python",
+      "subCategory": "python",
+      "language": "Python",
+      "popularRank": 4,
+      "stars": 39000,
+      "addedAt": "2026-11-25",
+      "checkCmd": "ruff",
+      "homepage": "https://docs.astral.sh/ruff/editors/setup/",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "pyproject.toml",
+        "ruff.toml",
+        ".ruff.toml"
+      ],
+      "description": "Blazing-fast Rust Python linter & formatter with built-in native language server (`ruff server`).",
+      "install": {
+        "label": "uv tool install ruff",
+        "cmd": "uv",
+        "args": [
+          "tool",
+          "install",
+          "ruff"
+        ]
+      }
+    },
+    {
+      "id": "lsp-rust-analyzer",
+      "name": "rust-analyzer",
+      "vendor": "rust-lang",
+      "category": "Rust",
+      "subCategory": "systems",
+      "language": "Rust",
+      "popularRank": 5,
+      "stars": 15000,
+      "addedAt": "2026-06-01",
+      "checkCmd": "rust-analyzer",
+      "homepage": "https://rust-analyzer.github.io",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "Cargo.toml"
+      ],
+      "description": "Official Rust language server for type inference, macro expansion, and borrow-checker hints.",
+      "install": {
+        "label": "rustup component add rust-analyzer",
+        "cmd": "rustup",
+        "args": [
+          "component",
+          "add",
+          "rust-analyzer"
+        ]
+      }
+    },
+    {
+      "id": "lsp-gopls",
+      "name": "gopls",
+      "vendor": "Go Team",
+      "category": "Go",
+      "subCategory": "systems",
+      "language": "Go",
+      "popularRank": 6,
+      "stars": 7600,
+      "addedAt": "2026-06-01",
+      "checkCmd": "gopls",
+      "versionArgs": [
+        "version"
+      ],
+      "homepage": "https://pkg.go.dev/golang.org/x/tools/gopls",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "tier": "recommended",
+      "repoSignals": [
+        "go.mod"
+      ],
+      "description": "Official Go language server providing fast workspace diagnostics, references, and refactoring.",
+      "install": {
+        "label": "go install golang.org/x/tools/gopls@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "golang.org/x/tools/gopls@latest"
+        ]
+      }
+    },
+    {
+      "id": "lsp-vscode-web",
+      "name": "VS Code JSON/HTML/CSS LSP",
+      "vendor": "Microsoft",
+      "category": "Web / JSON",
+      "subCategory": "web-js",
+      "language": "JSON / HTML / CSS",
+      "popularRank": 7,
+      "stars": 775,
+      "addedAt": "2026-08-01",
+      "checkCmd": "vscode-json-language-server",
+      "npmPkg": "vscode-langservers-extracted",
+      "homepage": "https://github.com/hrsh7th/vscode-langservers-extracted",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "package.json",
+        "index.html"
+      ],
+      "description": "Standalone JSON, HTML, CSS, and ESLint language servers extracted from VS Code.",
+      "install": {
+        "label": "npm install -g vscode-langservers-extracted",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "vscode-langservers-extracted"
+        ]
+      },
+      "lastPushedAt": "2024-06-04"
+    },
+    {
+      "id": "lsp-yaml",
+      "name": "YAML Language Server",
+      "vendor": "Red Hat",
+      "category": "YAML",
+      "subCategory": "config-shell",
+      "language": "YAML",
+      "popularRank": 8,
+      "stars": 1546,
+      "addedAt": "2026-08-10",
+      "checkCmd": "yaml-language-server",
+      "npmPkg": "yaml-language-server",
+      "homepage": "https://github.com/redhat-developer/yaml-language-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        ".github/workflows/",
+        "docker-compose.yml",
+        "docker-compose.yaml"
+      ],
+      "description": "YAML validation and JSON Schema auto-completion for CI workflows, Kubernetes, and configs.",
+      "install": {
+        "label": "npm install -g yaml-language-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "yaml-language-server"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "lsp-bash",
+      "name": "Bash Language Server",
+      "vendor": "bash-lsp",
+      "category": "Shell",
+      "subCategory": "config-shell",
+      "language": "Bash / Shell",
+      "popularRank": 9,
+      "stars": 2818,
+      "addedAt": "2026-08-15",
+      "checkCmd": "bash-language-server",
+      "npmPkg": "bash-language-server",
+      "homepage": "https://github.com/bash-lsp/bash-language-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "*.sh"
+      ],
+      "description": "Shell script diagnostics (with ShellCheck integration), hover docs, and symbol navigation.",
+      "install": {
+        "label": "npm install -g bash-language-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "bash-language-server"
+        ]
+      },
+      "lastPushedAt": "2026-12-06"
+    },
+    {
+      "id": "lsp-clangd",
+      "name": "clangd",
+      "vendor": "LLVM",
+      "category": "C / C++",
+      "subCategory": "systems",
+      "language": "C / C++",
+      "popularRank": 10,
+      "stars": 1600,
+      "addedAt": "2026-07-01",
+      "checkCmd": "clangd",
+      "homepage": "https://clangd.llvm.org",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "CMakeLists.txt",
+        "compile_commands.json",
+        "Makefile"
+      ],
+      "description": "Official LLVM C/C++/Objective-C language server with compile_commands.json support.",
+      "installWin": {
+        "label": "winget install LLVM.LLVM",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "LLVM.LLVM",
+          "-e"
+        ]
+      }
+    },
+    {
+      "id": "lsp-taplo",
+      "name": "Taplo (TOML LSP)",
+      "vendor": "tamasfe",
+      "category": "TOML",
+      "subCategory": "config-shell",
+      "language": "TOML",
+      "popularRank": 11,
+      "stars": 2100,
+      "addedAt": "2026-11-20",
+      "checkCmd": "taplo",
+      "homepage": "https://taplo.tamasfe.dev",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "Cargo.toml",
+        "pyproject.toml",
+        "*.toml"
+      ],
+      "description": "TOML toolkit, formatter, and language server for Cargo.toml, pyproject.toml, and Codex configs.",
+      "installMac": {
+        "label": "brew install taplo",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "taplo"
+        ]
+      },
+      "install": {
+        "label": "cargo install taplo-cli --locked",
+        "cmd": "cargo",
+        "args": [
+          "install",
+          "taplo-cli",
+          "--locked"
+        ]
+      }
+    },
+    {
+      "id": "lsp-tailwindcss",
+      "name": "Tailwind CSS LSP",
+      "vendor": "Tailwind Labs",
+      "category": "CSS",
+      "subCategory": "web-js",
+      "language": "Tailwind CSS",
+      "popularRank": 12,
+      "stars": 3482,
+      "addedAt": "2026-11-18",
+      "checkCmd": "tailwindcss-language-server",
+      "npmPkg": "@tailwindcss/language-server",
+      "homepage": "https://github.com/tailwindlabs/tailwindcss-intellisense",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "tailwind.config.*"
+      ],
+      "description": "Tailwind CSS class validation, hover previews, and linting language server.",
+      "install": {
+        "label": "npm install -g @tailwindcss/language-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@tailwindcss/language-server"
+        ]
+      },
+      "lastPushedAt": "2026-11-23"
+    },
+    {
+      "id": "lsp-dockerfile",
+      "name": "Dockerfile LSP",
+      "vendor": "rcjsuen",
+      "category": "Docker",
+      "subCategory": "config-shell",
+      "language": "Dockerfile",
+      "popularRank": 13,
+      "stars": 486,
+      "addedAt": "2026-12-06",
+      "checkCmd": "docker-langserver",
+      "npmPkg": "dockerfile-language-server-nodejs",
+      "githubRepo": "rcjsuen/dockerfile-language-server",
+      "homepage": "https://github.com/rcjsuen/dockerfile-language-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "Dockerfile",
+        "Dockerfile.*"
+      ],
+      "description": "Dockerfile language server with instruction hover docs, syntax diagnostics, and multi-stage build validation.",
+      "install": {
+        "label": "npm install -g dockerfile-language-server-nodejs",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "dockerfile-language-server-nodejs"
+        ]
+      },
+      "lastPushedAt": "2025-10-15"
+    },
+    {
+      "id": "lsp-terraform",
+      "name": "Terraform LS",
+      "vendor": "HashiCorp",
+      "category": "IaC",
+      "subCategory": "config-shell",
+      "language": "Terraform / HCL",
+      "popularRank": 14,
+      "stars": 1207,
+      "addedAt": "2026-12-06",
+      "checkCmd": "terraform-ls",
+      "versionArgs": [
+        "version"
+      ],
+      "githubRepo": "hashicorp/terraform-ls",
+      "homepage": "https://github.com/hashicorp/terraform-ls",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "*.tf",
+        ".terraform/"
+      ],
+      "description": "Official HashiCorp Terraform language server providing provider schema completion, validation, and references.",
+      "installWin": {
+        "label": "winget install Hashicorp.TerraformLanguageServer",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "Hashicorp.TerraformLanguageServer",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install terraform-ls",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "terraform-ls"
+        ]
+      },
+      "install": {
+        "label": "go install github.com/hashicorp/terraform-ls@latest",
+        "cmd": "go",
+        "args": [
+          "install",
+          "github.com/hashicorp/terraform-ls@latest"
+        ]
+      },
+      "lastPushedAt": "2026-12-03"
+    },
+    {
+      "id": "lsp-lua",
+      "name": "Lua Language Server",
+      "vendor": "LuaLS",
+      "category": "Lua",
+      "subCategory": "other",
+      "language": "Lua",
+      "popularRank": 15,
+      "stars": 4428,
+      "addedAt": "2026-12-06",
+      "checkCmd": "lua-language-server",
+      "githubRepo": "LuaLS/lua-language-server",
+      "homepage": "https://github.com/LuaLS/lua-language-server",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        ".luarc.json",
+        "*.lua"
+      ],
+      "description": "Feature-rich Lua language server with LuaCATS type annotations, diagnostics, and Neovim plugin intelligence.",
+      "installWin": {
+        "label": "winget install LuaLS.lua-language-server",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "LuaLS.lua-language-server",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install lua-language-server",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "lua-language-server"
+        ]
+      },
+      "lastPushedAt": "2026-12-06"
+    },
+    {
+      "id": "lsp-zls",
+      "name": "ZLS (Zig LSP)",
+      "vendor": "zigtools",
+      "category": "Zig",
+      "subCategory": "systems",
+      "language": "Zig",
+      "popularRank": 16,
+      "stars": 5476,
+      "addedAt": "2026-12-06",
+      "checkCmd": "zls",
+      "githubRepo": "zigtools/zls",
+      "homepage": "https://github.com/zigtools/zls",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "build.zig",
+        "build.zig.zon"
+      ],
+      "description": "Official Zig language server delivering comptime-aware completions, inlay hints, and formatting.",
+      "installWin": {
+        "label": "winget install zigtools.zls",
+        "cmd": "winget",
+        "args": [
+          "install",
+          "--id",
+          "zigtools.zls",
+          "-e"
+        ]
+      },
+      "installMac": {
+        "label": "brew install zls",
+        "cmd": "brew",
+        "args": [
+          "install",
+          "zls"
+        ]
+      },
+      "lastPushedAt": "2026-12-04"
+    },
+    {
+      "id": "lsp-svelte",
+      "name": "Svelte Language Server",
+      "vendor": "Svelte",
+      "category": "Svelte",
+      "subCategory": "web-js",
+      "language": "Svelte",
+      "popularRank": 17,
+      "stars": 1456,
+      "addedAt": "2026-12-06",
+      "checkCmd": "svelteserver",
+      "npmPkg": "svelte-language-server",
+      "githubRepo": "sveltejs/language-tools",
+      "homepage": "https://github.com/sveltejs/language-tools",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "svelte.config.*"
+      ],
+      "description": "Official Svelte language server for Svelte 5 runes, TypeScript diagnostics, and component auto-imports.",
+      "install": {
+        "label": "npm install -g svelte-language-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "svelte-language-server"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    },
+    {
+      "id": "lsp-vue",
+      "name": "Vue Language Server (Volar)",
+      "vendor": "Vue",
+      "category": "Vue",
+      "subCategory": "web-js",
+      "language": "Vue",
+      "popularRank": 18,
+      "stars": 6768,
+      "addedAt": "2026-12-06",
+      "checkCmd": "vue-language-server",
+      "npmPkg": "@vue/language-server",
+      "githubRepo": "vuejs/language-tools",
+      "homepage": "https://github.com/vuejs/language-tools",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "worksWith": [
+        "lsp-editors"
+      ],
+      "repoSignals": [
+        "nuxt.config.*",
+        "vite.config.*"
+      ],
+      "description": "Official Vue 3 / Volar language server powering template type checking, props inference, and diagnostics.",
+      "install": {
+        "label": "npm install -g @vue/language-server",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@vue/language-server"
+        ]
+      },
+      "lastPushedAt": "2026-12-07"
+    }
+  ],
+  "harnesses": [
+    {
+      "id": "grok",
+      "tier": 2,
+      "name": "Grok Build (CLI)",
+      "vendor": "xAI",
+      "category": "CLI Agent",
+      "subCategory": "cli-agent",
+      "popularRank": 11,
+      "stars": null,
+      "addedAt": "2026-12-03",
+      "commands": [
+        "grok"
+      ],
+      "npmPackages": [
+        "@xai-official/grok"
+      ],
+      "homepage": "https://x.ai/cli",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux",
+        "wsl"
+      ],
+      "description": "Official xAI interactive TUI & headless coding agent powered by Grok.",
+      "install": {
+        "label": "npm install -g @xai-official/grok",
+        "cmd": "npm",
+        "args": [
+          "install",
+          "-g",
+          "@xai-official/grok@latest"
+        ]
+      }
+    }
+  ]
+}

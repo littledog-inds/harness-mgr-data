@@ -1,0 +1,160 @@
+name: Refresh Registry
+
+on:
+  schedule:
+    - cron: '19 6 * * 1'
+    - cron: '27 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Refresh mode (all, feeds, catalog)'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - feeds
+          - catalog
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  refresh-registry:
+    name: Refresh catalog star counts & discovery feeds
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Restrict this environment to main in repository settings.
+    environment: refresh-registry
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Setup Node.js 26
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26'
+
+      - name: Refresh catalog stars, history, discovery feeds, and manifest
+        id: refresh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          DISPATCH_MODE: ${{ inputs.mode || 'all' }}
+        run: |
+          set -euo pipefail
+          SUMMARY_MD="${RUNNER_TEMP}/refresh-summary.md"
+          if { [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "27 */6 * * *" ]; } || { [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$DISPATCH_MODE" = "feeds" ]; }; then
+            {
+              echo "mode=feeds"
+              echo "branch=chore/refresh-feeds"
+              echo "pr_title=chore(feeds): refresh discovery feed snapshots"
+            } >> "$GITHUB_OUTPUT"
+            node scripts/refresh-registry.mjs --refresh-feeds --pr-summary "$SUMMARY_MD"
+          elif { [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "19 6 * * 1" ]; } || { [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$DISPATCH_MODE" = "catalog" ]; }; then
+            {
+              echo "mode=catalog"
+              echo "branch=chore/refresh-registry"
+              echo "pr_title=chore(registry): weekly star count & history refresh"
+            } >> "$GITHUB_OUTPUT"
+            node scripts/refresh-registry.mjs --refresh-stars --pr-summary "$SUMMARY_MD"
+          else
+            {
+              echo "mode=all"
+              echo "branch=chore/refresh-all"
+              echo "pr_title=chore(data): refresh catalog star counts & discovery feeds"
+            } >> "$GITHUB_OUTPUT"
+            node scripts/refresh-registry.mjs --refresh-stars --refresh-feeds --pr-summary "$SUMMARY_MD"
+          fi
+
+      - name: Run full schema, manifest, and unit test verification
+        run: npm test
+
+      - name: Install verified Gitleaks CLI and run secret scan
+        env:
+          GITLEAKS_VERSION: 8.30.1
+          GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+        run: |
+          set -euo pipefail
+          TMP_DIR="$(mktemp -d)"
+          trap 'rm -rf "$TMP_DIR"' EXIT
+          curl -fsSL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" -o "${TMP_DIR}/gitleaks.tar.gz"
+          echo "${GITLEAKS_SHA256}  ${TMP_DIR}/gitleaks.tar.gz" | sha256sum -c -
+          tar -xzf "${TMP_DIR}/gitleaks.tar.gz" -C "$TMP_DIR" gitleaks
+          "${TMP_DIR}/gitleaks" version
+          "${TMP_DIR}/gitleaks" dir --redact --no-banner --ignore-gitleaks-allow .
+
+      - name: Open or update pull request
+        env:
+          GH_TOKEN: ${{ secrets.REFRESH_PR_TOKEN || secrets.GITHUB_TOKEN }}
+          REFRESH_MODE: ${{ steps.refresh.outputs.mode }}
+          REFRESH_BRANCH: ${{ steps.refresh.outputs.branch }}
+          REFRESH_PR_TITLE: ${{ steps.refresh.outputs.pr_title }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ "$REFRESH_MODE" = "feeds" ]; then
+            TARGET_PATHS=(feeds manifest.json)
+          elif [ "$REFRESH_MODE" = "catalog" ]; then
+            TARGET_PATHS=(registry.json history.json manifest.json)
+          else
+            TARGET_PATHS=(registry.json history.json feeds manifest.json)
+          fi
+
+          if git diff --quiet -- "${TARGET_PATHS[@]}" && [ -z "$(git ls-files --others --exclude-standard -- "${TARGET_PATHS[@]}")" ]; then
+            echo "No changes detected in ${TARGET_PATHS[*]}; skipping PR."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git --hostname github.com --force
+
+          git checkout -B "$REFRESH_BRANCH"
+          for target_path in "${TARGET_PATHS[@]}"; do
+            if [ -e "$target_path" ]; then
+              git add -- "$target_path"
+            fi
+          done
+
+          if git diff --cached --quiet; then
+            echo "No staged changes; skipping PR."
+            exit 0
+          fi
+
+          git commit -m "$REFRESH_PR_TITLE"
+          git push --force origin "HEAD:refs/heads/${REFRESH_BRANCH}"
+
+          DATA_VER="$(node -p "JSON.parse(require('node:fs').readFileSync('manifest.json','utf8')).dataVersion")"
+          # shellcheck disable=SC2016 # backticks in Markdown text are intentional
+          PR_BODY="$(printf '%s\n' \
+            "Automated \`harness-mgr-data\` refresh (\`mode=${REFRESH_MODE}\`, \`dataVersion=${DATA_VER}\`)." \
+            '' \
+            '- Validated schemas, `manifest.json` SHA-256 digests, unit tests (`npm test`), and Gitleaks secret scan.')"
+
+          SUMMARY_MD="${RUNNER_TEMP}/refresh-summary.md"
+          if [ -f "$SUMMARY_MD" ] && [ -s "$SUMMARY_MD" ]; then
+            PR_BODY="${PR_BODY}"$'\n\n'"$(head -c 32768 "$SUMMARY_MD")"
+          fi
+
+          EXISTING_PR="$(gh pr list --repo "$GH_REPO" --base main --head "$REFRESH_BRANCH" --state open --json url --jq '.[0].url // empty')"
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --body "$PR_BODY"
+            echo "Updated refresh PR: ${EXISTING_PR}"
+          else
+            PR_URL="$(gh pr create --repo "$GH_REPO" --base main --head "$REFRESH_BRANCH" --title "$REFRESH_PR_TITLE" --body "$PR_BODY")"
+            echo "Created refresh PR: ${PR_URL}"
+          fi

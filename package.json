@@ -1,14 +1,19 @@
 {
   "name": "harness-mgr-data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Fast-updating declarative knowledge pack for Harness Manager (hm)",
+  "description": "Fast-updating declarative data repository (knowledge pack, Discover catalog, star history, and discovery feeds) for Harness Manager (hm)",
   "engines": {
     "node": ">=26.0.0"
   },
+  "dependencies": {},
   "scripts": {
     "validate": "node scripts/validate.mjs",
-    "test": "node scripts/validate.mjs"
+    "manifest": "node scripts/build-manifest.mjs",
+    "manifest:check": "node scripts/build-manifest.mjs --check",
+    "refresh:feeds": "node scripts/refresh-registry.mjs --refresh-feeds",
+    "refresh:stars": "node scripts/refresh-registry.mjs --refresh-stars",
+    "test": "node scripts/validate.mjs && node scripts/build-manifest.mjs --check && node --test"
   }
 }
