@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.21.1",
+  "updatedAt": "2026-12-21T12:44:49Z",
+  "minHmVersion": "3.0.0",
+  "files": {
+    "feeds/github-breakouts.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T12:18:14Z",
+      "bytes": 21409,
+      "sha256": "f9280d0c67eac9b7814136e35e4f3ea8de306dd57fdda5434cb848532c11c074"
+    },
+    "feeds/hackernews.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T12:18:14Z",
+      "bytes": 4688,
+      "sha256": "fc8e8df493aea0ec71c1b9de30ecb2962f1dde5769d0e933cec0b7305d5dd21b"
+    },
+    "feeds/lobsters.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T12:18:14Z",
+      "bytes": 5340,
+      "sha256": "ee9b44783037c238a728e17008c82b70041c2625510c4f6c9ed917504357c788"
+    },
+    "feeds/mcp-skills-registries.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T12:18:14Z",
+      "bytes": 19707,
+      "sha256": "f06640cfd37176e20bfed59abf6554f09e5474c5ee748dc79cf3fd89c7eea0f5"
+    },
+    "feeds/npm-brew-movers.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T12:18:14Z",
+      "bytes": 14442,
+      "sha256": "759ea5e2af409744cf1cd9beab00a8bb5f0b632ade05404e2f9efc444079cbd9"
+    },
+    "feeds/trusted-orgs.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T12:18:14Z",
+      "bytes": 17324,
+      "sha256": "a803bb2b8a301fd37c911738b283edbe2f68a49e9dfa87622d1aa4b5ff582b26"
+    },
+    "history.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-21T00:00:00Z",
+      "bytes": 3021,
+      "sha256": "9a35e1602f9d453afca9d162b4d400618764275cd3bd4c9bb56fa64b034013e0"
+    },
+    "knowledge.json": {
+      "schemaVersion": 1,
+      "dataVersion": "2026.12.20.1",
+      "updatedAt": "2026-12-20T21:20:00Z",
+      "bytes": 5723,
+      "sha256": "b19d943c7eaef405cb66210056a9278ed85a01027473fd8e5b5bae0eb2046caf"
+    },
+    "registry.json": {
+      "schemaVersion": 2,
+      "dataVersion": "2026.12.21.1",
+      "updatedAt": "2026-12-14",
+      "bytes": 166433,
+      "sha256": "905067cf2faaba477ee066cacf887e503fcf1f2b7c0fe377c6ff5faa706219bc"
+    }
+  }
+}
