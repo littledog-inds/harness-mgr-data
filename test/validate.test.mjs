@@ -274,7 +274,7 @@ test('refreshDiscoveryFeeds adapts fetchJson contract, writes successful feeds, 
 
     // 2. Adapter converts raw JSON + thrown errors into { ok, data } / { ok, error }
     const adapter = createCollectorFetchAdapter(async (url) => {
-      if (url.includes('hn.algolia.com')) {
+      if (new URL(url).hostname === 'hn.algolia.com') {
         return {
           hits: [{
             objectID: '12345',
@@ -298,7 +298,7 @@ test('refreshDiscoveryFeeds adapts fetchJson contract, writes successful feeds, 
     const feedRes = await refreshDiscoveryFeeds(tmpDir, {
       now: new Date('2026-12-21T14:00:00Z'),
       fetchJson: async (url) => {
-        if (url.includes('hn.algolia.com')) {
+        if (new URL(url).hostname === 'hn.algolia.com') {
           return {
             hits: [{
               objectID: '99999',
