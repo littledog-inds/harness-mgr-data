@@ -139,6 +139,7 @@ jobs:
           git push --force origin "HEAD:refs/heads/${REFRESH_BRANCH}"
 
           DATA_VER="$(node -p "JSON.parse(require('node:fs').readFileSync('manifest.json','utf8')).dataVersion")"
+          # shellcheck disable=SC2016 # backticks in Markdown text are intentional
           PR_BODY="$(printf '%s\n' \
             "Automated \`harness-mgr-data\` refresh (\`mode=${REFRESH_MODE}\`, \`dataVersion=${DATA_VER}\`)." \
             '' \
