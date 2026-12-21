@@ -6,8 +6,7 @@ on:
     paths:
       - '.github/workflows/**'
   pull_request:
-    paths:
-      - '.github/workflows/**'
+    branches: [main]
 
 permissions: {}
 
