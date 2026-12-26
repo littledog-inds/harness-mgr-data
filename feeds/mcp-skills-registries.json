@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "feedId": "mcp-skills-registries",
-  "updatedAt": "2026-12-21T12:18:14Z",
+  "updatedAt": "2026-12-26T13:30:38Z",
   "items": [
     {
       "id": "mcpreg-ac.inference.sh-mcp",
@@ -19,11 +19,11 @@
       "sourceBadge": "MCP Registry"
     },
     {
-      "id": "mcpreg-adgrowofficial-getlead-mcp-e1c7a35c",
-      "name": "Getlead",
+      "id": "mcpreg-ac.snag-snag",
+      "name": "ac.snag/snag",
       "category": "mcps",
-      "url": "https://github.com/Adgrowofficial/getlead-mcp",
-      "summary": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "summary": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.",
       "signals": {
         "registry": "mcp-registry",
         "score": 70,
@@ -49,11 +49,11 @@
       "sourceBadge": "MCP Registry"
     },
     {
-      "id": "mcpreg-apogeegit-apogee-mcp-0d598bce",
-      "name": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat",
+      "id": "mcpreg-founden-bot-ai-designed-drugs-clinical-evidence-20171668",
+      "name": "NewScience",
       "category": "mcps",
-      "url": "https://github.com/ApogeeGIT/apogee-mcp",
-      "summary": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
+      "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+      "summary": "What AI did for each drug in human trials, with source quotes, ClinicalTrials.gov and FDA records.",
       "signals": {
         "registry": "mcp-registry",
         "score": 70,

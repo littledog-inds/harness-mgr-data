@@ -1,8 +1,28 @@
 {
   "schemaVersion": 1,
   "feedId": "github-breakouts",
-  "updatedAt": "2026-12-21T12:18:14Z",
+  "updatedAt": "2026-12-26T13:30:38Z",
   "items": [
+    {
+      "id": "gh-payne-ramon-prompthub-ai-a922bdbe",
+      "name": "prompthub-ai",
+      "category": "utilities",
+      "url": "https://github.com/Payne-ramon/prompthub-ai",
+      "summary": "Prompthub AI; prompt management workspace for the Windows desktop; reusable prompt library, version history, tagged collections and export templates. AI product and engineering teams.",
+      "signals": {
+        "stars": 341,
+        "starDelta7d": 341,
+        "relativeVelocity": 1,
+        "ageDays": 4,
+        "pushedAgeDays": 2,
+        "releases90d": 0,
+        "contributors": 1,
+        "estimatedDelta": true,
+        "score": 247.2222
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +341/7d"
+    },
     {
       "id": "gh-cloudhub66-zed-2b8f144c",
       "name": "zed",
@@ -10,18 +30,18 @@
       "url": "https://github.com/cloudhub66/zed",
       "summary": "Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",
       "signals": {
-        "stars": 190,
-        "starDelta7d": 166,
-        "relativeVelocity": 0.8737,
-        "ageDays": 8,
-        "pushedAgeDays": 4,
+        "stars": 475,
+        "starDelta7d": 256,
+        "relativeVelocity": 0.5389,
+        "ageDays": 13,
+        "pushedAgeDays": 2,
         "releases90d": 0,
         "contributors": 1,
         "estimatedDelta": true,
-        "score": 213.5673
+        "score": 129.8713
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +166/7d"
+      "sourceBadge": "Breakout +256/7d"
     },
     {
       "id": "gh-doorlessai-explainer-video-af4ca8b2",
@@ -30,18 +50,38 @@
       "url": "https://github.com/doorlessai/explainer-video",
       "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
       "signals": {
-        "stars": 4751,
-        "starDelta7d": 2217,
-        "relativeVelocity": 0.4666,
-        "ageDays": 15,
-        "pushedAgeDays": 1,
+        "stars": 6611,
+        "starDelta7d": 2314,
+        "relativeVelocity": 0.35,
+        "ageDays": 20,
+        "pushedAgeDays": 0,
         "releases90d": 0,
-        "contributors": 3,
+        "contributors": 6,
         "estimatedDelta": true,
-        "score": 114.7706
+        "score": 87.4911
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +2.2k/7d"
+      "sourceBadge": "Breakout +2.3k/7d"
+    },
+    {
+      "id": "gh-clipy-recorder-clipy-e10f5f5a",
+      "name": "clipy",
+      "category": "harnesses",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "summary": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "signals": {
+        "stars": 5995,
+        "starDelta7d": 1234,
+        "relativeVelocity": 0.2058,
+        "ageDays": 34,
+        "pushedAgeDays": 0,
+        "releases90d": 7,
+        "contributors": 10,
+        "estimatedDelta": true,
+        "score": 60.3281
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +1.2k/7d"
     },
     {
       "id": "gh-gary23w-f-ck_data_brokers-45bd5f60",
@@ -50,18 +90,18 @@
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "signals": {
-        "stars": 11115,
-        "starDelta7d": 3112,
-        "relativeVelocity": 0.28,
-        "ageDays": 25,
+        "stars": 11960,
+        "starDelta7d": 2791,
+        "relativeVelocity": 0.2334,
+        "ageDays": 30,
         "pushedAgeDays": 0,
         "releases90d": 0,
         "contributors": 10,
         "estimatedDelta": true,
-        "score": 71.3633
+        "score": 59.7072
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +3.1k/7d"
+      "sourceBadge": "Breakout +2.8k/7d"
     },
     {
       "id": "gh-el4cteo-fast-anything-508c3f8c",
@@ -70,38 +110,38 @@
       "url": "https://github.com/EL4CTEO/fast-anything",
       "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "signals": {
-        "stars": 8121,
-        "starDelta7d": 1895,
-        "relativeVelocity": 0.2333,
-        "ageDays": 30,
-        "pushedAgeDays": 0,
+        "stars": 8309,
+        "starDelta7d": 1662,
+        "relativeVelocity": 0.2,
+        "ageDays": 35,
+        "pushedAgeDays": 2,
         "releases90d": 10,
         "contributors": 10,
         "estimatedDelta": true,
-        "score": 67.2037
+        "score": 58.8729
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +1.9k/7d"
+      "sourceBadge": "Breakout +1.7k/7d"
     },
     {
-      "id": "gh-clipy-recorder-clipy-e10f5f5a",
-      "name": "clipy",
+      "id": "gh-open-free-llm-api-openlapwing-e34988d0",
+      "name": "openlapwing",
       "category": "harnesses",
-      "url": "https://github.com/clipy-recorder/clipy",
-      "summary": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "url": "https://github.com/open-free-llm-api/openlapwing",
+      "summary": "Local multi-protocol AI gateway & native desktop console that aggregates all your official LLM APIs (Vertex AI, Gemini, Anthropic, OpenAI, DeepSeek, Ollama) for Claude Code, Codex & 5 more coding agents",
       "signals": {
-        "stars": 4724,
-        "starDelta7d": 1140,
-        "relativeVelocity": 0.2413,
-        "ageDays": 29,
-        "pushedAgeDays": 11,
-        "releases90d": 5,
-        "contributors": 10,
+        "stars": 63,
+        "starDelta7d": 21,
+        "relativeVelocity": 0.21,
+        "ageDays": 21,
+        "pushedAgeDays": 2,
+        "releases90d": 10,
+        "contributors": 1,
         "estimatedDelta": true,
-        "score": 63.663
+        "score": 56.9375
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +1.1k/7d"
+      "sourceBadge": "Breakout +21/7d"
     },
     {
       "id": "gh-ink-q-agy-fast-42f7b8a3",
@@ -110,18 +150,18 @@
       "url": "https://github.com/INK-Q/agy-fast",
       "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "signals": {
-        "stars": 6096,
-        "starDelta7d": 1334,
-        "relativeVelocity": 0.2188,
-        "ageDays": 32,
+        "stars": 6366,
+        "starDelta7d": 1204,
+        "relativeVelocity": 0.1891,
+        "ageDays": 37,
         "pushedAgeDays": 0,
         "releases90d": 10,
         "contributors": 10,
         "estimatedDelta": true,
-        "score": 63.5737
+        "score": 56.1515
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +1.3k/7d"
+      "sourceBadge": "Breakout +1.2k/7d"
     },
     {
       "id": "gh-microsoft-freehand-dbe08039",
@@ -130,18 +170,38 @@
       "url": "https://github.com/microsoft/FreeHand",
       "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for c",
       "signals": {
-        "stars": 13967,
-        "starDelta7d": 2876,
-        "relativeVelocity": 0.2059,
-        "ageDays": 34,
+        "stars": 14753,
+        "starDelta7d": 2648,
+        "relativeVelocity": 0.1795,
+        "ageDays": 39,
         "pushedAgeDays": 0,
         "releases90d": 7,
         "contributors": 10,
         "estimatedDelta": true,
-        "score": 60.3452
+        "score": 53.7397
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +2.9k/7d"
+      "sourceBadge": "Breakout +2.6k/7d"
+    },
+    {
+      "id": "gh-popostai-popost-a45d7a4d",
+      "name": "popost",
+      "category": "skills",
+      "url": "https://github.com/PopostAI/popost",
+      "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Co",
+      "signals": {
+        "stars": 11510,
+        "starDelta7d": 2178,
+        "relativeVelocity": 0.1892,
+        "ageDays": 37,
+        "pushedAgeDays": 2,
+        "releases90d": 1,
+        "contributors": 3,
+        "estimatedDelta": true,
+        "score": 47.2914
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +2.2k/7d"
     },
     {
       "id": "gh-erkamyaman-rust-anything-9b9f5a4b",
@@ -150,58 +210,18 @@
       "url": "https://github.com/erkamyaman/rust-anything",
       "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "signals": {
-        "stars": 17815,
-        "starDelta7d": 3563,
-        "relativeVelocity": 0.2,
-        "ageDays": 35,
-        "pushedAgeDays": 0,
-        "releases90d": 10,
-        "contributors": 10,
-        "estimatedDelta": true,
-        "score": 58.8675
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +3.6k/7d"
-    },
-    {
-      "id": "gh-woodfishhhh-obituary-488921bc",
-      "name": "obituary",
-      "category": "utilities",
-      "url": "https://github.com/woodfishhhh/obituary",
-      "summary": "FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
-      "signals": {
-        "stars": 168,
-        "starDelta7d": 29,
-        "relativeVelocity": 0.1726,
+        "stars": 18437,
+        "starDelta7d": 3226,
+        "relativeVelocity": 0.175,
         "ageDays": 40,
         "pushedAgeDays": 0,
-        "releases90d": 10,
-        "contributors": 3,
-        "estimatedDelta": true,
-        "score": 48.8316
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +29/7d"
-    },
-    {
-      "id": "gh-agivanttechnologies-slopsquatshield-ec8e4cfb",
-      "name": "SlopSquatShield",
-      "category": "harnesses",
-      "url": "https://github.com/agivanttechnologies/SlopSquatShield",
-      "summary": "SlopSquatShield checks the packages that you or your AI coding agent install, and blocks packages that don't exist or look like slopsquatting traps. It supports npm, PyPI and Maven, and it runs in your terminal, in AI ag",
-      "signals": {
-        "stars": 96,
-        "starDelta7d": 23,
-        "relativeVelocity": 0.23,
-        "ageDays": 29,
-        "pushedAgeDays": 28,
         "releases90d": 0,
-        "contributors": 1,
+        "contributors": 0,
         "estimatedDelta": true,
-        "score": 42.2944
+        "score": 38.8832
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +23/7d"
+      "sourceBadge": "Breakout +3.2k/7d"
     },
     {
       "id": "gh-b8mi-tidytrail-1eb54def",
@@ -211,17 +231,57 @@
       "summary": "Tidy Trail is a python tool for automatically organizing cluttered directories into subfolders based on file extension. With safe previews, duplicate protection and easy command line controls, Tidy Trail is a tool to hel",
       "signals": {
         "stars": 109,
-        "starDelta7d": 22,
-        "relativeVelocity": 0.2018,
-        "ageDays": 35,
-        "pushedAgeDays": 20,
+        "starDelta7d": 19,
+        "relativeVelocity": 0.1743,
+        "ageDays": 40,
+        "pushedAgeDays": 4,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 36.4424
+        "score": 38.736
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +22/7d"
+      "sourceBadge": "Breakout +19/7d"
+    },
+    {
+      "id": "gh-woodfishhhh-obituary-488921bc",
+      "name": "obituary",
+      "category": "utilities",
+      "url": "https://github.com/woodfishhhh/obituary",
+      "summary": "FileTomb (文件墓碑, formerly Obituary) — the trash bin & lifespan guard for AI coding agents. Files AI agents leave behind expire on their own; anything they delete stays restorable for 7 days.",
+      "signals": {
+        "stars": 155,
+        "starDelta7d": 24,
+        "relativeVelocity": 0.1548,
+        "ageDays": 45,
+        "pushedAgeDays": 3,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 33.871
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +24/7d"
+    },
+    {
+      "id": "gh-juneyaooo-rea-video-f684ef16",
+      "name": "rea-video",
+      "category": "skills",
+      "url": "https://github.com/JuneYaooo/rea-video",
+      "summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+      "signals": {
+        "stars": 21982,
+        "starDelta7d": 2653,
+        "relativeVelocity": 0.1207,
+        "ageDays": 58,
+        "pushedAgeDays": 1,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 25.3113
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +2.7k/7d"
     },
     {
       "id": "gh-jjba23-sift-beea61f4",
@@ -231,77 +291,17 @@
       "summary": "Lisp, Scheme, Racket and Emacs Lisp formatter, linter and LSP (language server)",
       "signals": {
         "stars": 113,
-        "starDelta7d": 16,
-        "relativeVelocity": 0.1416,
-        "ageDays": 51,
-        "pushedAgeDays": 6,
+        "starDelta7d": 14,
+        "relativeVelocity": 0.1239,
+        "ageDays": 56,
+        "pushedAgeDays": 11,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 30.3835
+        "score": 24.0629
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +16/7d"
-    },
-    {
-      "id": "gh-juneyaooo-rea-video-f684ef16",
-      "name": "rea-video",
-      "category": "skills",
-      "url": "https://github.com/JuneYaooo/rea-video",
-      "summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "signals": {
-        "stars": 20786,
-        "starDelta7d": 2745,
-        "relativeVelocity": 0.1321,
-        "ageDays": 53,
-        "pushedAgeDays": 2,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 28.1545
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +2.7k/7d"
-    },
-    {
-      "id": "gh-qybaihe-bla-8cd5cacf",
-      "name": "bla",
-      "category": "mcps",
-      "url": "https://github.com/qybaihe/bla",
-      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering ag",
-      "signals": {
-        "stars": 9059,
-        "starDelta7d": 1113,
-        "relativeVelocity": 0.1229,
-        "ageDays": 57,
-        "pushedAgeDays": 1,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 25.8521
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +1.1k/7d"
-    },
-    {
-      "id": "gh-ccch1mneyyy-dsh-go-b33ce9eb",
-      "name": "dsh-Go",
-      "category": "harnesses",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "summary": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "signals": {
-        "stars": 68192,
-        "starDelta7d": 8374,
-        "relativeVelocity": 0.1228,
-        "ageDays": 57,
-        "pushedAgeDays": 0,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 25.8392
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +8.4k/7d"
+      "sourceBadge": "Breakout +14/7d"
     },
     {
       "id": "gh-zichuanlan-agent-purge-46f36287",
@@ -310,78 +310,78 @@
       "url": "https://github.com/ZiChuanLan/agent-purge",
       "summary": "One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a local web console.",
       "signals": {
-        "stars": 2747,
-        "starDelta7d": 337,
-        "relativeVelocity": 0.1227,
+        "stars": 2869,
+        "starDelta7d": 324,
+        "relativeVelocity": 0.1129,
+        "ageDays": 62,
+        "pushedAgeDays": 5,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 23.3705
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +324/7d"
+    },
+    {
+      "id": "gh-ccch1mneyyy-dsh-go-b33ce9eb",
+      "name": "dsh-Go",
+      "category": "harnesses",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "signals": {
+        "stars": 79187,
+        "starDelta7d": 8940,
+        "relativeVelocity": 0.1129,
+        "ageDays": 62,
+        "pushedAgeDays": 2,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 23.3635
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +8.9k/7d"
+    },
+    {
+      "id": "gh-qybaihe-bla-8cd5cacf",
+      "name": "bla",
+      "category": "mcps",
+      "url": "https://github.com/qybaihe/bla",
+      "summary": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering ag",
+      "signals": {
+        "stars": 9292,
+        "starDelta7d": 1049,
+        "relativeVelocity": 0.1129,
+        "ageDays": 62,
+        "pushedAgeDays": 0,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 23.3625
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +1k/7d"
+    },
+    {
+      "id": "gh-formetaohy-grana-318e16c0",
+      "name": "Grana",
+      "category": "utilities",
+      "url": "https://github.com/formetaohy/Grana",
+      "summary": "Agent-friendly CLI for microscopy visualization and analysis.",
+      "signals": {
+        "stars": 92,
+        "starDelta7d": 11,
+        "relativeVelocity": 0.11,
         "ageDays": 57,
         "pushedAgeDays": 0,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 25.8138
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +337/7d"
-    },
-    {
-      "id": "gh-morganlinton-beautifulrust-f333d783",
-      "name": "BeautifulRust",
-      "category": "skills",
-      "url": "https://github.com/morganlinton/BeautifulRust",
-      "summary": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
-      "signals": {
-        "stars": 2378,
-        "starDelta7d": 282,
-        "relativeVelocity": 0.1186,
-        "ageDays": 59,
-        "pushedAgeDays": 10,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 22.8049
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +282/7d"
-    },
-    {
-      "id": "gh-cruelmarshal-gmgn-token-scanner-auto-trader-ad00c44c",
-      "name": "GMGN-Token-Scanner-Auto-Trader",
-      "category": "utilities",
-      "url": "https://github.com/CruelMarshal/GMGN-Token-Scanner-Auto-Trader",
-      "summary": "On-chain memecoin scanner filtering rug-pull contracts, bundle wallets, and insider holdings on Solana",
-      "signals": {
-        "stars": 100,
-        "starDelta7d": 11,
-        "relativeVelocity": 0.11,
-        "ageDays": 66,
-        "pushedAgeDays": 3,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 22.4583
+        "score": 23.1458
       },
       "vettedCatalogId": null,
       "sourceBadge": "Breakout +11/7d"
-    },
-    {
-      "id": "gh-microsoft-tokeneconomizer-7576f152",
-      "name": "TokenEconomizer",
-      "category": "harnesses",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "summary": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "signals": {
-        "stars": 9561,
-        "starDelta7d": 970,
-        "relativeVelocity": 0.1015,
-        "ageDays": 69,
-        "pushedAgeDays": 3,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 20.5021
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +970/7d"
     },
     {
       "id": "gh-onehumanbeing-esp32-iphone-agent-d912a47c",
@@ -390,18 +390,58 @@
       "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
       "summary": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
       "signals": {
-        "stars": 6336,
-        "starDelta7d": 625,
-        "relativeVelocity": 0.0986,
-        "ageDays": 71,
+        "stars": 6453,
+        "starDelta7d": 594,
+        "relativeVelocity": 0.0921,
+        "ageDays": 76,
         "pushedAgeDays": 0,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 19.797
+        "score": 18.1543
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +625/7d"
+      "sourceBadge": "Breakout +594/7d"
+    },
+    {
+      "id": "gh-morganlinton-beautifulrust-f333d783",
+      "name": "BeautifulRust",
+      "category": "skills",
+      "url": "https://github.com/morganlinton/BeautifulRust",
+      "summary": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
+      "signals": {
+        "stars": 2388,
+        "starDelta7d": 261,
+        "relativeVelocity": 0.1093,
+        "ageDays": 64,
+        "pushedAgeDays": 15,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 17.9732
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +261/7d"
+    },
+    {
+      "id": "gh-microsoft-tokeneconomizer-7576f152",
+      "name": "TokenEconomizer",
+      "category": "harnesses",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "summary": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "signals": {
+        "stars": 9716,
+        "starDelta7d": 919,
+        "relativeVelocity": 0.0946,
+        "ageDays": 74,
+        "pushedAgeDays": 8,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 17.283
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +919/7d"
     },
     {
       "id": "gh-alchaincyf-huashu-art-motion-65426dbb",
@@ -410,18 +450,38 @@
       "url": "https://github.com/alchaincyf/huashu-art-motion",
       "summary": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
       "signals": {
-        "stars": 8960,
-        "starDelta7d": 825,
-        "relativeVelocity": 0.0921,
-        "ageDays": 76,
-        "pushedAgeDays": 10,
+        "stars": 9126,
+        "starDelta7d": 789,
+        "relativeVelocity": 0.0865,
+        "ageDays": 81,
+        "pushedAgeDays": 4,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 16.7067
+        "score": 16.7509
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +825/7d"
+      "sourceBadge": "Breakout +789/7d"
+    },
+    {
+      "id": "gh-alex09x-rust-intelligence-4b521b6c",
+      "name": "rust-intelligence",
+      "category": "lsps",
+      "url": "https://github.com/alex09x/rust-intelligence",
+      "summary": "A Rust language server at a tenth of rust-analyzer's memory: answers from what rustc already worked out, read from an on-disk index.",
+      "signals": {
+        "stars": 197,
+        "starDelta7d": 17,
+        "relativeVelocity": 0.0863,
+        "ageDays": 83,
+        "pushedAgeDays": 0,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 16.5997
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +17/7d"
     },
     {
       "id": "gh-matteopolak-jacket-ff7fb28c",
@@ -430,18 +490,38 @@
       "url": "https://github.com/matteopolak/jacket",
       "summary": "Independent (unofficial) Jai toolchain: compiler, language server, formatter and linter",
       "signals": {
-        "stars": 151,
+        "stars": 161,
         "starDelta7d": 13,
-        "relativeVelocity": 0.0861,
-        "ageDays": 81,
+        "relativeVelocity": 0.0807,
+        "ageDays": 86,
         "pushedAgeDays": 0,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 16.6805
+        "score": 15.364
       },
       "vettedCatalogId": null,
       "sourceBadge": "Breakout +13/7d"
+    },
+    {
+      "id": "gh-mahdiweb3-tuntunnel-5efbe98c",
+      "name": "tuntunnel",
+      "category": "utilities",
+      "url": "https://github.com/mahdiweb3/tuntunnel",
+      "summary": "Linux CLI for setting up server-to-server tunnels, managing private networks, and benchmarking transports. Supports SMUX, TLS, WebSocket, QUIC, and GRE.",
+      "signals": {
+        "stars": 45,
+        "starDelta7d": 7,
+        "relativeVelocity": 0.07,
+        "ageDays": 44,
+        "pushedAgeDays": 2,
+        "releases90d": 0,
+        "contributors": 0,
+        "estimatedDelta": true,
+        "score": 15.3611
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Breakout +7/7d"
     },
     {
       "id": "gh-leonxlnx-cinetic-516e8e93",
@@ -450,18 +530,18 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "signals": {
-        "stars": 7947,
-        "starDelta7d": 662,
-        "relativeVelocity": 0.0833,
-        "ageDays": 84,
-        "pushedAgeDays": 2,
+        "stars": 13399,
+        "starDelta7d": 1054,
+        "relativeVelocity": 0.0787,
+        "ageDays": 89,
+        "pushedAgeDays": 7,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 15.9662
+        "score": 14.8039
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +662/7d"
+      "sourceBadge": "Breakout +1.1k/7d"
     },
     {
       "id": "gh-goodnight000-api-anything-da43774c",
@@ -470,138 +550,58 @@
       "url": "https://github.com/goodnight000/api-anything",
       "summary": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
       "signals": {
-        "stars": 4597,
-        "starDelta7d": 379,
-        "relativeVelocity": 0.0824,
-        "ageDays": 85,
-        "pushedAgeDays": 0,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 15.7447
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +379/7d"
-    },
-    {
-      "id": "gh-kaankiziltug-logo-design-skill-c09c45e7",
-      "name": "logo-design-skill",
-      "category": "skills",
-      "url": "https://github.com/kaankiziltug/logo-design-skill",
-      "summary": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-      "signals": {
-        "stars": 9753,
-        "starDelta7d": 794,
-        "relativeVelocity": 0.0814,
-        "ageDays": 86,
-        "pushedAgeDays": 14,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 14.2514
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +794/7d"
-    },
-    {
-      "id": "gh-google-elephant-goldfish-model-47441e46",
-      "name": "elephant-goldfish-model",
-      "category": "skills",
-      "url": "https://github.com/google/elephant-goldfish-model",
-      "summary": "Open-source plugin for designing and reviewing software with agents",
-      "signals": {
-        "stars": 27799,
-        "starDelta7d": 1966,
-        "relativeVelocity": 0.0707,
-        "ageDays": 99,
+        "stars": 4709,
+        "starDelta7d": 366,
+        "relativeVelocity": 0.0777,
+        "ageDays": 90,
         "pushedAgeDays": 1,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 12.8184
+        "score": 14.5732
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +2k/7d"
+      "sourceBadge": "Breakout +366/7d"
     },
     {
-      "id": "gh-lemomo-ai-lemo-opuscar-c8a90212",
-      "name": "lemo-opuscar",
-      "category": "skills",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "summary": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具",
+      "id": "gh-oxstyle-oxstyle-f42a2d9a",
+      "name": "oxstyle",
+      "category": "lsps",
+      "url": "https://github.com/oxstyle/oxstyle",
+      "summary": "The CSS linter written in Rust",
       "signals": {
-        "stars": 31514,
-        "starDelta7d": 2565,
-        "relativeVelocity": 0.0814,
-        "ageDays": 86,
-        "pushedAgeDays": 25,
+        "stars": 32,
+        "starDelta7d": 6,
+        "relativeVelocity": 0.06,
+        "ageDays": 37,
+        "pushedAgeDays": 3,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 12.3897
+        "score": 13.4583
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +2.6k/7d"
+      "sourceBadge": "Breakout +6/7d"
     },
     {
-      "id": "gh-kajisho5-ffmpeg-skill-2f88b9b5",
-      "name": "ffmpeg-skill",
+      "id": "gh-alex09x-prod-code-85cd3c00",
+      "name": "prod-code",
       "category": "mcps",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "url": "https://github.com/alex09x/prod-code",
+      "summary": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote nodes.",
       "signals": {
-        "stars": 18274,
-        "starDelta7d": 1174,
-        "relativeVelocity": 0.0642,
-        "ageDays": 109,
-        "pushedAgeDays": 2,
+        "stars": 212,
+        "starDelta7d": 15,
+        "relativeVelocity": 0.0708,
+        "ageDays": 98,
+        "pushedAgeDays": 0,
         "releases90d": 0,
         "contributors": 0,
         "estimatedDelta": true,
-        "score": 11.1981
+        "score": 12.8734
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Breakout +1.2k/7d"
-    },
-    {
-      "id": "gh-oldcircle-geo-sleuth-6ffd1e4f",
-      "name": "geo-sleuth",
-      "category": "skills",
-      "url": "https://github.com/Oldcircle/geo-sleuth",
-      "summary": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitH",
-      "signals": {
-        "stars": 8799,
-        "starDelta7d": 655,
-        "relativeVelocity": 0.0744,
-        "ageDays": 94,
-        "pushedAgeDays": 19,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 11.0006
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +655/7d"
-    },
-    {
-      "id": "gh-ahmadhassan-bted-jantt-c68ee6c0",
-      "name": "Jantt",
-      "category": "mcps",
-      "url": "https://github.com/AhmadHassan-BTed/Jantt",
-      "summary": "Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or embed in React, Vu",
-      "signals": {
-        "stars": 6221,
-        "starDelta7d": 379,
-        "relativeVelocity": 0.0609,
-        "ageDays": 115,
-        "pushedAgeDays": 5,
-        "releases90d": 0,
-        "contributors": 0,
-        "estimatedDelta": true,
-        "score": 10.3653
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Breakout +379/7d"
+      "sourceBadge": "Breakout +15/7d"
     }
   ]
 }

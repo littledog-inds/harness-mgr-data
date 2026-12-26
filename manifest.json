@@ -1,50 +1,50 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.21.1",
-  "updatedAt": "2026-12-21T12:44:49Z",
+  "dataVersion": "2026.12.26.1",
+  "updatedAt": "2026-12-26T13:30:46Z",
   "minHmVersion": "3.0.0",
   "files": {
     "feeds/github-breakouts.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T12:18:14Z",
-      "bytes": 21409,
-      "sha256": "f9280d0c67eac9b7814136e35e4f3ea8de306dd57fdda5434cb848532c11c074"
+      "dataVersion": "2026.12.26.1",
+      "updatedAt": "2026-12-26T13:30:38Z",
+      "bytes": 20935,
+      "sha256": "c94eebfa292a58046f28259a7a47b81b6085b87847e58293e6a52eb443469f36"
     },
     "feeds/hackernews.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T12:18:14Z",
-      "bytes": 4688,
-      "sha256": "fc8e8df493aea0ec71c1b9de30ecb2962f1dde5769d0e933cec0b7305d5dd21b"
+      "dataVersion": "2026.12.26.1",
+      "updatedAt": "2026-12-26T13:30:38Z",
+      "bytes": 4673,
+      "sha256": "b25c4a67178c9fb31c55b992085e595be82e21ae1b744dfeb1cb4d6c6ab05156"
     },
     "feeds/lobsters.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T12:18:14Z",
-      "bytes": 5340,
-      "sha256": "ee9b44783037c238a728e17008c82b70041c2625510c4f6c9ed917504357c788"
+      "dataVersion": "2026.12.26.1",
+      "updatedAt": "2026-12-26T13:30:38Z",
+      "bytes": 13182,
+      "sha256": "7f73f276e0ba0b8cf105c51317850b6d835536a0bb96b224b582991ee5ab71c8"
     },
     "feeds/mcp-skills-registries.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T12:18:14Z",
+      "dataVersion": "2026.12.26.1",
+      "updatedAt": "2026-12-26T13:30:38Z",
       "bytes": 19707,
-      "sha256": "f06640cfd37176e20bfed59abf6554f09e5474c5ee748dc79cf3fd89c7eea0f5"
+      "sha256": "74404f58cd4a60f240abd9182ecb9ff053184f7361eeadcde51013821b6cfbd7"
     },
     "feeds/npm-brew-movers.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T12:18:14Z",
-      "bytes": 14442,
-      "sha256": "759ea5e2af409744cf1cd9beab00a8bb5f0b632ade05404e2f9efc444079cbd9"
+      "dataVersion": "2026.12.26.1",
+      "updatedAt": "2026-12-26T13:30:38Z",
+      "bytes": 14629,
+      "sha256": "3de98813b73a801f2446af7a48e2299baa9dbcc184617bdcda4d728bc0aa216c"
     },
     "feeds/trusted-orgs.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T12:18:14Z",
-      "bytes": 17324,
-      "sha256": "a803bb2b8a301fd37c911738b283edbe2f68a49e9dfa87622d1aa4b5ff582b26"
+      "dataVersion": "2026.12.26.1",
+      "updatedAt": "2026-12-26T13:30:38Z",
+      "bytes": 16957,
+      "sha256": "1d36a1db04bd2ee4aa1247c962b9e2dcb192a1af44bd77865ab18c9dd2c7f952"
     },
     "history.json": {
       "schemaVersion": 1,

@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "feedId": "hackernews",
-  "updatedAt": "2026-12-21T12:18:14Z",
+  "updatedAt": "2026-12-26T13:30:38Z",
   "items": [
     {
-      "id": "hn-50986668",
-      "name": "Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
+      "id": "hn-51059526",
+      "name": "Touch screens for Home Assistant – esphome / lvgl",
       "category": "utilities",
-      "url": "https://github.com/SouKot/HERMES-Studio",
-      "summary": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator) (6 points, 0 comments on Hacker News).",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "Show HN: Touch screens for Home Assistant – esphome / lvgl (92 points, 17 comments on Hacker News).",
       "signals": {
-        "points": 6,
-        "comments": 0,
-        "velocity": 0.6476,
+        "points": 92,
+        "comments": 17,
+        "velocity": 20.927,
         "showHn": true,
-        "hnUrl": "https://news.ycombinator.com/item?id=50986668"
+        "hnUrl": "https://news.ycombinator.com/item?id=51059526"
       },
       "vettedCatalogId": null,
-      "sourceBadge": "HN 6pts"
+      "sourceBadge": "HN 92pts"
     },
     {
       "id": "hn-47890841",
@@ -28,7 +28,7 @@
       "signals": {
         "points": 134,
         "comments": 66,
-        "velocity": 0.0089,
+        "velocity": 0.0087,
         "showHn": true,
         "hnUrl": "https://news.ycombinator.com/item?id=47890841"
       },

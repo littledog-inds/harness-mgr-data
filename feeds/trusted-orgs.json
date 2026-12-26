@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "feedId": "trusted-orgs",
-  "updatedAt": "2026-12-21T12:18:14Z",
+  "updatedAt": "2026-12-26T13:30:38Z",
   "items": [
     {
-      "id": "org-anthropics-anthropic-sdk-rust-b653c8e8",
-      "name": "anthropic-sdk-rust",
-      "category": "utilities",
-      "url": "https://github.com/anthropics/anthropic-sdk-rust",
-      "summary": "Anthropic's client library for the Claude API (public beta) (release v0.3.0)",
+      "id": "org-openai-codex-d9cc1fa8",
+      "name": "codex",
+      "category": "harnesses",
+      "url": "https://github.com/openai/codex",
+      "summary": "Coding agent that runs in your terminal (release rust-v0.180.0)",
       "signals": {
-        "org": "anthropics",
-        "stars": 236,
-        "pushedAgeDays": 2,
-        "isNewRepo": true,
-        "latestTag": "v0.3.0",
-        "score": 126.747
+        "org": "openai",
+        "stars": 140125,
+        "pushedAgeDays": 0,
+        "isNewRepo": false,
+        "latestTag": "rust-v0.180.0",
+        "score": 116.465
       },
       "vettedCatalogId": null,
-      "sourceBadge": "anthropics v0.3.0"
+      "sourceBadge": "openai rust-v0.180.0"
     },
     {
       "id": "org-anthropics-claude-code-48179362",
@@ -28,31 +28,14 @@
       "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natura",
       "signals": {
         "org": "anthropics",
-        "stars": 159972,
-        "pushedAgeDays": 0,
+        "stars": 160523,
+        "pushedAgeDays": 1,
         "isNewRepo": false,
-        "latestTag": "v2.1.353",
-        "score": 117.04
+        "latestTag": "v2.1.358",
+        "score": 116.055
       },
       "vettedCatalogId": null,
-      "sourceBadge": "anthropics v2.1.353"
-    },
-    {
-      "id": "org-openai-codex-d9cc1fa8",
-      "name": "codex",
-      "category": "harnesses",
-      "url": "https://github.com/openai/codex",
-      "summary": "Coding agent that runs in your terminal (release rust-v0.179.0)",
-      "signals": {
-        "org": "openai",
-        "stars": 139470,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "rust-v0.179.0",
-        "score": 116.445
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "openai rust-v0.179.0"
+      "sourceBadge": "anthropics v2.1.358"
     },
     {
       "id": "org-zed-industries-zed-8716078a",
@@ -62,14 +45,31 @@
       "summary": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. (release v1.33.0)",
       "signals": {
         "org": "zed-industries",
-        "stars": 97347,
+        "stars": 97653,
         "pushedAgeDays": 0,
         "isNewRepo": false,
         "latestTag": "v1.33.0",
-        "score": 114.883
+        "score": 114.897
       },
       "vettedCatalogId": null,
       "sourceBadge": "zed-industries v1.33.0"
+    },
+    {
+      "id": "org-modelcontextprotocol-servers-7a7ca6a1",
+      "name": "servers",
+      "category": "mcps",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "summary": "Model Context Protocol Reference Servers (release v2.10.0)",
+      "signals": {
+        "org": "modelcontextprotocol",
+        "stars": 93192,
+        "pushedAgeDays": 0,
+        "isNewRepo": false,
+        "latestTag": "v2.10.0",
+        "score": 114.694
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "modelcontextprotocol v2.10.0"
     },
     {
       "id": "org-astral-sh-uv-c021a8e8",
@@ -79,11 +79,11 @@
       "summary": "An extremely fast Python package and project manager, written in Rust. (release 0.14.0)",
       "signals": {
         "org": "astral-sh",
-        "stars": 93571,
-        "pushedAgeDays": 0,
+        "stars": 93861,
+        "pushedAgeDays": 2,
         "isNewRepo": false,
         "latestTag": "0.14.0",
-        "score": 114.711
+        "score": 112.725
       },
       "vettedCatalogId": "util-uv",
       "sourceBadge": "astral-sh 0.14.0"
@@ -96,11 +96,11 @@
       "summary": "An extremely fast Python linter and code formatter, written in Rust. (release 0.17.8)",
       "signals": {
         "org": "astral-sh",
-        "stars": 52103,
+        "stars": 52189,
         "pushedAgeDays": 0,
         "isNewRepo": false,
         "latestTag": "0.17.8",
-        "score": 112.169
+        "score": 112.176
       },
       "vettedCatalogId": null,
       "sourceBadge": "astral-sh 0.17.8"
@@ -110,85 +110,85 @@
       "name": "openai-python",
       "category": "utilities",
       "url": "https://github.com/openai/openai-python",
-      "summary": "The official Python library for the OpenAI API (release v3.74.1)",
+      "summary": "The official Python library for the OpenAI API (release v3.76.1)",
       "signals": {
         "org": "openai",
-        "stars": 32428,
+        "stars": 32451,
         "pushedAgeDays": 0,
         "isNewRepo": false,
-        "latestTag": "v3.74.1",
-        "score": 110.109
+        "latestTag": "v3.76.1",
+        "score": 110.112
       },
       "vettedCatalogId": null,
-      "sourceBadge": "openai v3.74.1"
+      "sourceBadge": "openai v3.76.1"
     },
     {
       "id": "org-openai-openai-agents-python-606182a5",
       "name": "openai-agents-python",
       "category": "utilities",
       "url": "https://github.com/openai/openai-agents-python",
-      "summary": "A lightweight, powerful framework for multi-agent workflows (release v0.28.0)",
+      "summary": "A lightweight, powerful framework for multi-agent workflows (release v0.30.0)",
       "signals": {
         "org": "openai",
-        "stars": 31450,
+        "stars": 31579,
         "pushedAgeDays": 0,
         "isNewRepo": false,
-        "latestTag": "v0.28.0",
-        "score": 109.976
+        "latestTag": "v0.30.0",
+        "score": 109.994
       },
       "vettedCatalogId": null,
-      "sourceBadge": "openai v0.28.0"
-    },
-    {
-      "id": "org-modelcontextprotocol-python-sdk-5244cd4b",
-      "name": "python-sdk",
-      "category": "mcps",
-      "url": "https://github.com/modelcontextprotocol/python-sdk",
-      "summary": "The official Python SDK for Model Context Protocol servers and clients (release v2.4.0)",
-      "signals": {
-        "org": "modelcontextprotocol",
-        "stars": 25212,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "v2.4.0",
-        "score": 109.016
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "modelcontextprotocol v2.4.0"
+      "sourceBadge": "openai v0.30.0"
     },
     {
       "id": "org-openai-codex-security-d038df16",
       "name": "codex-security",
       "category": "harnesses",
       "url": "https://github.com/openai/codex-security",
-      "summary": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security (release action-v0.15.0)",
+      "summary": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security (release action-v0.17.0)",
       "signals": {
         "org": "openai",
-        "stars": 14831,
+        "stars": 14899,
         "pushedAgeDays": 0,
         "isNewRepo": false,
-        "latestTag": "action-v0.15.0",
-        "score": 106.712
+        "latestTag": "action-v0.17.0",
+        "score": 106.732
       },
       "vettedCatalogId": null,
-      "sourceBadge": "openai action-v0.15.0"
+      "sourceBadge": "openai action-v0.17.0"
     },
     {
       "id": "org-modelcontextprotocol-inspector-80ace4b5",
       "name": "inspector",
       "category": "mcps",
       "url": "https://github.com/modelcontextprotocol/inspector",
-      "summary": "Deterministic testing tools for MCP servers (release 2.20.0)",
+      "summary": "Deterministic testing tools for MCP servers (release 2.21.0)",
       "signals": {
         "org": "modelcontextprotocol",
-        "stars": 11531,
+        "stars": 11567,
         "pushedAgeDays": 0,
         "isNewRepo": false,
-        "latestTag": "2.20.0",
-        "score": 105.619
+        "latestTag": "2.21.0",
+        "score": 105.633
       },
       "vettedCatalogId": "util-mcp-inspector",
-      "sourceBadge": "modelcontextprotocol 2.20.0"
+      "sourceBadge": "modelcontextprotocol 2.21.0"
+    },
+    {
+      "id": "org-openai-openai-node-87ca2fff",
+      "name": "openai-node",
+      "category": "utilities",
+      "url": "https://github.com/openai/openai-node",
+      "summary": "Official JavaScript / TypeScript library for the OpenAI API (release v7.82.1)",
+      "signals": {
+        "org": "openai",
+        "stars": 11337,
+        "pushedAgeDays": 0,
+        "isNewRepo": false,
+        "latestTag": "v7.82.1",
+        "score": 105.545
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "openai v7.82.1"
     },
     {
       "id": "org-zed-industries-gpui-7995597b",
@@ -198,14 +198,31 @@
       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 (release shaders-metal-d745e2f8fb7d)",
       "signals": {
         "org": "zed-industries",
-        "stars": 8259,
+        "stars": 8906,
         "pushedAgeDays": 0,
         "isNewRepo": false,
         "latestTag": "shaders-metal-d745e2f8fb7d",
-        "score": 104.17
+        "score": 104.497
       },
       "vettedCatalogId": null,
       "sourceBadge": "zed-industries shaders-metal-d745e2f8fb7"
+    },
+    {
+      "id": "org-modelcontextprotocol-registry-68ae19f9",
+      "name": "registry",
+      "category": "mcps",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "summary": "A community driven registry service for Model Context Protocol (MCP) servers. (release v1.8.43)",
+      "signals": {
+        "org": "modelcontextprotocol",
+        "stars": 7603,
+        "pushedAgeDays": 0,
+        "isNewRepo": false,
+        "latestTag": "v1.8.43",
+        "score": 103.81
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "modelcontextprotocol v1.8.43"
     },
     {
       "id": "org-anthropics-oss-scanner-ed692480",
@@ -215,13 +232,47 @@
       "summary": "anthropics/oss-scanner",
       "signals": {
         "org": "anthropics",
-        "stars": 2027,
+        "stars": 2157,
         "pushedAgeDays": 0,
         "isNewRepo": true,
-        "score": 103.071
+        "score": 103.341
       },
       "vettedCatalogId": null,
       "sourceBadge": "Org: anthropics"
+    },
+    {
+      "id": "org-anthropics-claude-agent-sdk-python-35669dd6",
+      "name": "claude-agent-sdk-python",
+      "category": "utilities",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python",
+      "summary": "anthropics/claude-agent-sdk-python (release v0.2.205)",
+      "signals": {
+        "org": "anthropics",
+        "stars": 8868,
+        "pushedAgeDays": 2,
+        "isNewRepo": false,
+        "latestTag": "v0.2.205",
+        "score": 102.479
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "anthropics v0.2.205"
+    },
+    {
+      "id": "org-openai-openai-agents-js-592c1816",
+      "name": "openai-agents-js",
+      "category": "utilities",
+      "url": "https://github.com/openai/openai-agents-js",
+      "summary": "A lightweight, powerful framework for multi-agent workflows and voice agents (release @openai/agents-extensions@0.25.0)",
+      "signals": {
+        "org": "openai",
+        "stars": 4168,
+        "pushedAgeDays": 0,
+        "isNewRepo": false,
+        "latestTag": "@openai/agents-extensions@0.25.0",
+        "score": 101.2
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "openai @openai/agents-extensions@0.25.0"
     },
     {
       "id": "org-modelcontextprotocol-csharp-sdk-99f4252c",
@@ -231,150 +282,148 @@
       "summary": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft. (release v2.5.0)",
       "signals": {
         "org": "modelcontextprotocol",
-        "stars": 4703,
-        "pushedAgeDays": 0,
+        "stars": 4711,
+        "pushedAgeDays": 2,
         "isNewRepo": false,
         "latestTag": "v2.5.0",
-        "score": 101.725
+        "score": 99.732
       },
       "vettedCatalogId": null,
       "sourceBadge": "modelcontextprotocol v2.5.0"
     },
     {
-      "id": "org-openai-openai-agents-js-592c1816",
-      "name": "openai-agents-js",
-      "category": "utilities",
-      "url": "https://github.com/openai/openai-agents-js",
-      "summary": "A lightweight, powerful framework for multi-agent workflows and voice agents (release @openai/agents-extensions@0.24.0)",
+      "id": "org-modelcontextprotocol-rust-sdk-6b99e277",
+      "name": "rust-sdk",
+      "category": "mcps",
+      "url": "https://github.com/modelcontextprotocol/rust-sdk",
+      "summary": "The official Rust SDK for the Model Context Protocol (release rmcp-v3.17.0)",
       "signals": {
-        "org": "openai",
-        "stars": 4141,
-        "pushedAgeDays": 0,
+        "org": "modelcontextprotocol",
+        "stars": 4278,
+        "pushedAgeDays": 2,
         "isNewRepo": false,
-        "latestTag": "@openai/agents-extensions@0.24.0",
-        "score": 101.172
+        "latestTag": "rmcp-v3.17.0",
+        "score": 99.313
       },
       "vettedCatalogId": null,
-      "sourceBadge": "openai @openai/agents-extensions@0.24.0"
+      "sourceBadge": "modelcontextprotocol rmcp-v3.17.0"
     },
     {
-      "id": "org-anthropics-sandbox-runtime-53fdc293",
-      "name": "sandbox-runtime",
+      "id": "org-openai-openai-live-esp32-40e60279",
+      "name": "openai-live-esp32",
       "category": "utilities",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. (release v0.0.84)",
+      "url": "https://github.com/openai/openai-live-esp32",
+      "summary": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+      "signals": {
+        "org": "openai",
+        "stars": 653,
+        "pushedAgeDays": 0,
+        "isNewRepo": true,
+        "score": 98.156
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Org: openai"
+    },
+    {
+      "id": "org-openai-openai-java-bce8144d",
+      "name": "openai-java",
+      "category": "utilities",
+      "url": "https://github.com/openai/openai-java",
+      "summary": "The official Java library for the OpenAI API (release v5.12.1)",
+      "signals": {
+        "org": "openai",
+        "stars": 1589,
+        "pushedAgeDays": 0,
+        "isNewRepo": false,
+        "latestTag": "v5.12.1",
+        "score": 97.014
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "openai v5.12.1"
+    },
+    {
+      "id": "org-anthropics-buffa-f621c2f1",
+      "name": "buffa",
+      "category": "utilities",
+      "url": "https://github.com/anthropics/buffa",
+      "summary": "Rust implementation of protobuf with editions support, JSON serialization, and zero-copy views (release v0.10.0)",
       "signals": {
         "org": "anthropics",
-        "stars": 7621,
-        "pushedAgeDays": 3,
+        "stars": 993,
+        "pushedAgeDays": 0,
         "isNewRepo": false,
-        "latestTag": "v0.0.84",
-        "score": 100.821
+        "latestTag": "v0.10.0",
+        "score": 94.974
       },
-      "vettedCatalogId": "util-srt",
-      "sourceBadge": "anthropics v0.0.84"
+      "vettedCatalogId": null,
+      "sourceBadge": "anthropics v0.10.0"
     },
     {
-      "id": "org-modelcontextprotocol-java-sdk-3f60b11b",
-      "name": "java-sdk",
+      "id": "org-modelcontextprotocol-ruby-sdk-0c9e995a",
+      "name": "ruby-sdk",
       "category": "mcps",
-      "url": "https://github.com/modelcontextprotocol/java-sdk",
-      "summary": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI (release v2.2.1)",
+      "url": "https://github.com/modelcontextprotocol/ruby-sdk",
+      "summary": "The official Ruby SDK for the Model Context Protocol servers and clients. (release v1.15.0)",
       "signals": {
         "org": "modelcontextprotocol",
-        "stars": 3783,
+        "stars": 984,
         "pushedAgeDays": 0,
         "isNewRepo": false,
-        "latestTag": "v2.2.1",
-        "score": 100.78
+        "latestTag": "v1.15.0",
+        "score": 94.934
       },
       "vettedCatalogId": null,
-      "sourceBadge": "modelcontextprotocol v2.2.1"
+      "sourceBadge": "modelcontextprotocol v1.15.0"
     },
     {
-      "id": "org-modelcontextprotocol-swift-sdk-bb80957e",
-      "name": "swift-sdk",
-      "category": "mcps",
-      "url": "https://github.com/modelcontextprotocol/swift-sdk",
-      "summary": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple (release 1.0.0)",
-      "signals": {
-        "org": "modelcontextprotocol",
-        "stars": 1665,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "1.0.0",
-        "score": 97.217
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "modelcontextprotocol 1.0.0"
-    },
-    {
-      "id": "org-openai-openai-cli-11d1fac7",
-      "name": "openai-cli",
+      "id": "org-astral-sh-setup-uv-add1108b",
+      "name": "setup-uv",
       "category": "utilities",
-      "url": "https://github.com/openai/openai-cli",
-      "summary": "Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows. (release v1.66.1)",
-      "signals": {
-        "org": "openai",
-        "stars": 1215,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "v1.66.1",
-        "score": 95.849
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "openai v1.66.1"
-    },
-    {
-      "id": "org-astral-sh-ty-vscode-4b522609",
-      "name": "ty-vscode",
-      "category": "utilities",
-      "url": "https://github.com/astral-sh/ty-vscode",
-      "summary": "A Visual Studio Code extension for ty. (release 2026.136.0)",
+      "url": "https://github.com/astral-sh/setup-uv",
+      "summary": "Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/ (release v10.4.2)",
       "signals": {
         "org": "astral-sh",
-        "stars": 390,
-        "pushedAgeDays": 0,
+        "stars": 941,
+        "pushedAgeDays": 2,
         "isNewRepo": false,
-        "latestTag": "2026.136.0",
-        "score": 90.922
+        "latestTag": "v10.4.2",
+        "score": 92.741
       },
       "vettedCatalogId": null,
-      "sourceBadge": "astral-sh 2026.136.0"
+      "sourceBadge": "astral-sh v10.4.2"
     },
     {
-      "id": "org-modelcontextprotocol-conformance-e86a15b2",
-      "name": "conformance",
-      "category": "mcps",
-      "url": "https://github.com/modelcontextprotocol/conformance",
-      "summary": "Conformance Tests for MCP (release v0.2.0)",
-      "signals": {
-        "org": "modelcontextprotocol",
-        "stars": 162,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "v0.2.0",
-        "score": 87.122
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "modelcontextprotocol v0.2.0"
-    },
-    {
-      "id": "org-openai-terraform-provider-openai-4ba56a96",
-      "name": "terraform-provider-openai",
+      "id": "org-astral-sh-astral-codec-f895ca5c",
+      "name": "astral-codec",
       "category": "utilities",
-      "url": "https://github.com/openai/terraform-provider-openai",
-      "summary": "The official Terraform provider for OpenAI. (release v2.4.0)",
+      "url": "https://github.com/astral-sh/astral-codec",
+      "summary": "Fast, async format encoder/decoders for Rust (release v0.0.22)",
       "signals": {
-        "org": "openai",
-        "stars": 48,
-        "pushedAgeDays": 0,
+        "org": "astral-sh",
+        "stars": 88,
+        "pushedAgeDays": 2,
         "isNewRepo": false,
-        "latestTag": "v2.4.0",
-        "score": 81.902
+        "latestTag": "v0.0.22",
+        "score": 82.494
       },
       "vettedCatalogId": null,
-      "sourceBadge": "openai v2.4.0"
+      "sourceBadge": "astral-sh v0.0.22"
+    },
+    {
+      "id": "org-anthropics-claude-plugins-official-3e90fac1",
+      "name": "claude-plugins-official",
+      "category": "harnesses",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "summary": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "signals": {
+        "org": "anthropics",
+        "stars": 50646,
+        "pushedAgeDays": 1,
+        "isNewRepo": false,
+        "score": 76.046
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Org: anthropics"
     },
     {
       "id": "org-zed-industries-delta-plugins-7ff55029",
@@ -384,13 +433,30 @@
       "summary": "Plugins that connect coding agents to Delta so teammates can share sessions, review edits, and collaborate in real time.",
       "signals": {
         "org": "zed-industries",
-        "stars": 7,
+        "stars": 8,
         "pushedAgeDays": 4,
         "isNewRepo": true,
-        "score": 75.031
+        "score": 75.542
       },
       "vettedCatalogId": null,
       "sourceBadge": "Org: zed-industries"
+    },
+    {
+      "id": "org-astral-sh-astral-yaml-f95b3b49",
+      "name": "astral-yaml",
+      "category": "utilities",
+      "url": "https://github.com/astral-sh/astral-yaml",
+      "summary": "A fast, safe YAML 1.2 parser (release v0.0.11)",
+      "signals": {
+        "org": "astral-sh",
+        "stars": 9,
+        "pushedAgeDays": 1,
+        "isNewRepo": false,
+        "latestTag": "v0.0.11",
+        "score": 74
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "astral-sh v0.0.11"
     },
     {
       "id": "org-modelcontextprotocol-modelcontextprotocol-683ef63e",
@@ -400,11 +466,11 @@
       "summary": "Specification and documentation for the Model Context Protocol",
       "signals": {
         "org": "modelcontextprotocol",
-        "stars": 9982,
+        "stars": 10012,
         "pushedAgeDays": 0,
         "isNewRepo": false,
         "latestTag": "2026-07-28",
-        "score": 69.993
+        "score": 70.006
       },
       "vettedCatalogId": null,
       "sourceBadge": "Org: modelcontextprotocol"
@@ -417,47 +483,14 @@
       "summary": "anthropics/claude-code-action",
       "signals": {
         "org": "anthropics",
-        "stars": 10398,
-        "pushedAgeDays": 3,
+        "stars": 10867,
+        "pushedAgeDays": 2,
         "isNewRepo": false,
         "latestTag": "v1",
-        "score": 67.17
+        "score": 68.361
       },
       "vettedCatalogId": null,
       "sourceBadge": "Org: anthropics"
-    },
-    {
-      "id": "org-modelcontextprotocol-kotlin-sdk-cf290c30",
-      "name": "kotlin-sdk",
-      "category": "mcps",
-      "url": "https://github.com/modelcontextprotocol/kotlin-sdk",
-      "summary": "The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains",
-      "signals": {
-        "org": "modelcontextprotocol",
-        "stars": 1509,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "0.16.0",
-        "score": 61.79
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Org: modelcontextprotocol"
-    },
-    {
-      "id": "org-zed-industries-extensions-78dd934f",
-      "name": "extensions",
-      "category": "apps",
-      "url": "https://github.com/zed-industries/extensions",
-      "summary": "Extensions for the Zed editor",
-      "signals": {
-        "org": "zed-industries",
-        "stars": 2015,
-        "pushedAgeDays": 2,
-        "isNewRepo": false,
-        "score": 61.045
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Org: zed-industries"
     },
     {
       "id": "org-zed-industries-awesome-gpui-ece2941c",
@@ -467,47 +500,13 @@
       "summary": "Awesome projects, built with or for GPUI!",
       "signals": {
         "org": "zed-industries",
-        "stars": 2188,
-        "pushedAgeDays": 3,
+        "stars": 2219,
+        "pushedAgeDays": 0,
         "isNewRepo": false,
-        "score": 60.402
+        "score": 63.464
       },
       "vettedCatalogId": null,
       "sourceBadge": "Org: zed-industries"
-    },
-    {
-      "id": "org-anthropics-buffa-f621c2f1",
-      "name": "buffa",
-      "category": "utilities",
-      "url": "https://github.com/anthropics/buffa",
-      "summary": "Rust implementation of protobuf with editions support, JSON serialization, and zero-copy views",
-      "signals": {
-        "org": "anthropics",
-        "stars": 980,
-        "pushedAgeDays": 1,
-        "isNewRepo": false,
-        "latestTag": "v0.9.2",
-        "score": 58.917
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Org: anthropics"
-    },
-    {
-      "id": "org-anthropics-life-sciences-e7c89d67",
-      "name": "life-sciences",
-      "category": "mcps",
-      "url": "https://github.com/anthropics/life-sciences",
-      "summary": "Repo for the Claude Code Marketplace to use with the Claude for Life Sciences Launch. This will continue to host the marketplace.json long-term, but not the actual MCP servers.",
-      "signals": {
-        "org": "anthropics",
-        "stars": 695,
-        "pushedAgeDays": 0,
-        "isNewRepo": false,
-        "latestTag": "v1.1.1",
-        "score": 58.426
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "Org: anthropics"
     }
   ]
 }
