@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.21.1",
-  "updatedAt": "2026-12-21T12:44:49Z",
+  "dataVersion": "2026.12.28.1",
+  "updatedAt": "2026-12-28T16:57:17Z",
   "minHmVersion": "3.0.0",
   "files": {
     "feeds/github-breakouts.json": {
@@ -48,10 +48,10 @@
     },
     "history.json": {
       "schemaVersion": 1,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-21T00:00:00Z",
-      "bytes": 3021,
-      "sha256": "9a35e1602f9d453afca9d162b4d400618764275cd3bd4c9bb56fa64b034013e0"
+      "dataVersion": "2026.12.28.1",
+      "updatedAt": "2026-12-28T16:56:37Z",
+      "bytes": 7188,
+      "sha256": "eeeb4e394ebc6bffcfa180de6ca02d004ecfa641664f02522ed272e72c41e6b1"
     },
     "knowledge.json": {
       "schemaVersion": 1,
@@ -62,10 +62,10 @@
     },
     "registry.json": {
       "schemaVersion": 2,
-      "dataVersion": "2026.12.21.1",
-      "updatedAt": "2026-12-14",
-      "bytes": 166433,
-      "sha256": "905067cf2faaba477ee066cacf887e503fcf1f2b7c0fe377c6ff5faa706219bc"
+      "dataVersion": "2026.12.28.1",
+      "updatedAt": "2026-12-28",
+      "bytes": 170191,
+      "sha256": "46fdd16b058fb6eabc49862d6fb229573dc4eec26b8cff0ec94567d2ef225808"
     }
   }
 }
