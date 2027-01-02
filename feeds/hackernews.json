@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
   "feedId": "hackernews",
-  "updatedAt": "2026-12-21T12:18:14Z",
+  "updatedAt": "2027-01-02T18:38:17Z",
   "items": [
     {
-      "id": "hn-50986668",
-      "name": "Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
+      "id": "hn-51162677",
+      "name": "Magpie, SQLite for AI agent traces, written in Rust",
       "category": "utilities",
-      "url": "https://github.com/SouKot/HERMES-Studio",
-      "summary": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator) (6 points, 0 comments on Hacker News).",
+      "url": "https://github.com/magpiedb/magpie",
+      "summary": "Show HN: Magpie, SQLite for AI agent traces, written in Rust (5 points, 1 comments on Hacker News).",
       "signals": {
-        "points": 6,
-        "comments": 0,
-        "velocity": 0.6476,
+        "points": 5,
+        "comments": 1,
+        "velocity": 2.1741,
         "showHn": true,
-        "hnUrl": "https://news.ycombinator.com/item?id=50986668"
+        "hnUrl": "https://news.ycombinator.com/item?id=51162677"
       },
       "vettedCatalogId": null,
-      "sourceBadge": "HN 6pts"
+      "sourceBadge": "HN 5pts"
+    },
+    {
+      "id": "hn-51162753",
+      "name": "Oneshotscan; Good Photo Scanner",
+      "category": "utilities",
+      "url": "https://github.com/lklehnert/oneshotscan",
+      "summary": "Show HN: Oneshotscan; Good Photo Scanner (5 points, 0 comments on Hacker News).",
+      "signals": {
+        "points": 5,
+        "comments": 0,
+        "velocity": 1.6724,
+        "showHn": true,
+        "hnUrl": "https://news.ycombinator.com/item?id=51162753"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "HN 5pts"
     },
     {
       "id": "hn-47890841",
@@ -28,7 +44,7 @@
       "signals": {
         "points": 134,
         "comments": 66,
-        "velocity": 0.0089,
+        "velocity": 0.0084,
         "showHn": true,
         "hnUrl": "https://news.ycombinator.com/item?id=47890841"
       },
@@ -44,28 +60,12 @@
       "signals": {
         "points": 12,
         "comments": 3,
-        "velocity": 0.0007,
+        "velocity": 0.0006,
         "showHn": true,
         "hnUrl": "https://news.ycombinator.com/item?id=48095686"
       },
       "vettedCatalogId": null,
       "sourceBadge": "HN 12pts"
-    },
-    {
-      "id": "hn-48727140",
-      "name": "AMA2, messenger built for AI agent",
-      "category": "utilities",
-      "url": "https://news.ycombinator.com/item?id=48727140",
-      "summary": "Show HN: AMA2, messenger built for AI agent (5 points, 1 comments on Hacker News).",
-      "signals": {
-        "points": 5,
-        "comments": 1,
-        "velocity": 0.0004,
-        "showHn": true,
-        "hnUrl": "https://news.ycombinator.com/item?id=48727140"
-      },
-      "vettedCatalogId": null,
-      "sourceBadge": "HN 5pts"
     },
     {
       "id": "hn-47910885",
@@ -82,6 +82,22 @@
       },
       "vettedCatalogId": null,
       "sourceBadge": "HN 7pts"
+    },
+    {
+      "id": "hn-48727140",
+      "name": "AMA2, messenger built for AI agent",
+      "category": "utilities",
+      "url": "https://news.ycombinator.com/item?id=48727140",
+      "summary": "Show HN: AMA2, messenger built for AI agent (5 points, 1 comments on Hacker News).",
+      "signals": {
+        "points": 5,
+        "comments": 1,
+        "velocity": 0.0003,
+        "showHn": true,
+        "hnUrl": "https://news.ycombinator.com/item?id=48727140"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "HN 5pts"
     },
     {
       "id": "hn-47682217",

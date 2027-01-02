@@ -1,23 +1,103 @@
 {
   "schemaVersion": 1,
   "feedId": "lobsters",
-  "updatedAt": "2026-12-21T12:18:14Z",
+  "updatedAt": "2027-01-02T18:38:17Z",
   "items": [
     {
-      "id": "lobsters-4ipnyn",
-      "name": "Is this a pigeon? (×300)",
+      "id": "lobsters-y8xygr",
+      "name": "Agents Don’t Hallucinate",
       "category": "utilities",
-      "url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
-      "summary": "Is this a pigeon? (×300) [ai, mobile] (29 points, 1 comments on Lobste.rs).",
+      "url": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate",
+      "summary": "Agents Don’t Hallucinate [ai] (92 points, 81 comments on Lobste.rs).",
       "signals": {
-        "scorePoints": 29,
-        "comments": 1,
-        "velocity": 0.5959,
-        "tags": "ai,mobile",
-        "commentsUrl": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300"
+        "scorePoints": 92,
+        "comments": 81,
+        "velocity": 5.2048,
+        "tags": "ai",
+        "commentsUrl": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate"
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Lobsters 29pts"
+      "sourceBadge": "Lobsters 92pts"
+    },
+    {
+      "id": "lobsters-uhjlwk",
+      "name": "Doing more with less in the age of AI",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai",
+      "summary": "Doing more with less in the age of AI [ai, programming] (17 points, 5 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 17,
+        "comments": 5,
+        "velocity": 0.6717,
+        "tags": "ai,programming",
+        "commentsUrl": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 17pts"
+    },
+    {
+      "id": "lobsters-uxh33q",
+      "name": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+      "summary": "The Grug Brained AI-Developer: An LLM appendix (2025) [ai, programming] (59 points, 39 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 59,
+        "comments": 39,
+        "velocity": 0.3507,
+        "tags": "ai,programming",
+        "commentsUrl": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendi"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 59pts"
+    },
+    {
+      "id": "lobsters-dfykch",
+      "name": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthe",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually",
+      "summary": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett [ai, video] (17 points, 4 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 17,
+        "comments": 4,
+        "velocity": 0.3001,
+        "tags": "ai,video",
+        "commentsUrl": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 17pts"
+    },
+    {
+      "id": "lobsters-azcrgi",
+      "name": "AI in programming languages theory: a position paper",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
+      "summary": "AI in programming languages theory: a position paper [ai, pdf, plt] (61 points, 36 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 61,
+        "comments": 36,
+        "velocity": 0.2398,
+        "tags": "ai,pdf,plt",
+        "commentsUrl": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 61pts"
+    },
+    {
+      "id": "lobsters-efuanp",
+      "name": "Investigating Pangram's false positives and building my own AI detector",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
+      "summary": "Investigating Pangram's false positives and building my own AI detector [ai] (54 points, 12 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 54,
+        "comments": 12,
+        "velocity": 0.1497,
+        "tags": "ai",
+        "commentsUrl": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positiv"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 54pts"
     },
     {
       "id": "lobsters-byrvks",
@@ -28,7 +108,7 @@
       "signals": {
         "scorePoints": 77,
         "comments": 19,
-        "velocity": 0.3575,
+        "velocity": 0.1212,
         "tags": "ai",
         "commentsUrl": "https://lobste.rs/s/byrvks/language_for_nobody"
       },
@@ -40,32 +120,64 @@
       "name": "horb of the mivvel",
       "category": "utilities",
       "url": "https://lobste.rs/s/bbxemn/horb_mivvel",
-      "summary": "horb of the mivvel [ai] (56 points, 7 comments on Lobste.rs).",
+      "summary": "horb of the mivvel [ai] (57 points, 7 comments on Lobste.rs).",
       "signals": {
-        "scorePoints": 56,
+        "scorePoints": 57,
         "comments": 7,
-        "velocity": 0.2303,
+        "velocity": 0.0782,
         "tags": "ai",
         "commentsUrl": "https://lobste.rs/s/bbxemn/horb_mivvel"
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Lobsters 56pts"
+      "sourceBadge": "Lobsters 57pts"
     },
     {
-      "id": "lobsters-qtl2h5",
-      "name": "A Statement from Cryptography Researchers",
+      "id": "lobsters-4ipnyn",
+      "name": "Is this a pigeon? (×300)",
       "category": "utilities",
-      "url": "https://lobste.rs/s/qtl2h5/statement_from_cryptography",
-      "summary": "A Statement from Cryptography Researchers [ai, cryptography] (49 points, 4 comments on Lobste.rs).",
+      "url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+      "summary": "Is this a pigeon? (×300) [ai, mobile] (38 points, 1 comments on Lobste.rs).",
       "signals": {
-        "scorePoints": 49,
-        "comments": 4,
-        "velocity": 0.1342,
-        "tags": "ai,cryptography",
-        "commentsUrl": "https://lobste.rs/s/qtl2h5/statement_from_cryptography"
+        "scorePoints": 38,
+        "comments": 1,
+        "velocity": 0.067,
+        "tags": "ai,mobile",
+        "commentsUrl": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300"
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Lobsters 49pts"
+      "sourceBadge": "Lobsters 38pts"
+    },
+    {
+      "id": "lobsters-edkzvc",
+      "name": "Small, quirky, needy: building language models from scratch (CCC talk)",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/edkzvc/small_quirky_needy_building_language",
+      "summary": "Small, quirky, needy: building language models from scratch (CCC talk) [ai, video] (5 points, 0 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 5,
+        "comments": 0,
+        "velocity": 0.0322,
+        "tags": "ai,video",
+        "commentsUrl": "https://lobste.rs/s/edkzvc/small_quirky_needy_building_language"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 5pts"
+    },
+    {
+      "id": "lobsters-qxr6vd",
+      "name": "Anthropic's hidden tracking tool in Claude",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude",
+      "summary": "Anthropic's hidden tracking tool in Claude [ai] (4 points, 0 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 4,
+        "comments": 0,
+        "velocity": 0.0304,
+        "tags": "ai",
+        "commentsUrl": "https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_clau"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 4pts"
     },
     {
       "id": "lobsters-e4plbx",
@@ -76,12 +188,76 @@
       "signals": {
         "scorePoints": 15,
         "comments": 5,
-        "velocity": 0.114,
+        "velocity": 0.0296,
         "tags": "ai,cryptography,math",
         "commentsUrl": "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic"
       },
       "vettedCatalogId": null,
       "sourceBadge": "Lobsters 15pts"
+    },
+    {
+      "id": "lobsters-vvmqgf",
+      "name": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes",
+      "summary": "tufazip: Learning to Compress a Billion Bytes of Wikipedia [ai, compsci] (4 points, 2 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 4,
+        "comments": 2,
+        "velocity": 0.0153,
+        "tags": "ai,compsci",
+        "commentsUrl": "https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_byt"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 4pts"
+    },
+    {
+      "id": "lobsters-rxkhqz",
+      "name": "Handwritten Digit Recognition",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/rxkhqz/handwritten_digit_recognition",
+      "summary": "Handwritten Digit Recognition [ai, apl] (3 points, 1 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 3,
+        "comments": 1,
+        "velocity": 0.0145,
+        "tags": "ai,apl",
+        "commentsUrl": "https://lobste.rs/s/rxkhqz/handwritten_digit_recognition"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 3pts"
+    },
+    {
+      "id": "lobsters-7ueqq7",
+      "name": "Proofs and Prompts",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/7ueqq7/proofs_prompts",
+      "summary": "Proofs and Prompts [ai, math] (5 points, 1 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 5,
+        "comments": 1,
+        "velocity": 0.0139,
+        "tags": "ai,math",
+        "commentsUrl": "https://lobste.rs/s/7ueqq7/proofs_prompts"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 5pts"
+    },
+    {
+      "id": "lobsters-4tosum",
+      "name": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "category": "utilities",
+      "url": "https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai",
+      "summary": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong [ai, security] (2 points, 0 comments on Lobste.rs).",
+      "signals": {
+        "scorePoints": 2,
+        "comments": 0,
+        "velocity": 0.0128,
+        "tags": "ai,security",
+        "commentsUrl": "https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai"
+      },
+      "vettedCatalogId": null,
+      "sourceBadge": "Lobsters 2pts"
     },
     {
       "id": "lobsters-rwmfbm",
@@ -92,7 +268,7 @@
       "signals": {
         "scorePoints": 4,
         "comments": 2,
-        "velocity": 0.0774,
+        "velocity": 0.011,
         "tags": "ai",
         "commentsUrl": "https://lobste.rs/s/rwmfbm/what_was_alphafold"
       },
@@ -108,7 +284,7 @@
       "signals": {
         "scorePoints": 2,
         "comments": 2,
-        "velocity": 0.0746,
+        "velocity": 0.0082,
         "tags": "ai,culture,video",
         "commentsUrl": "https://lobste.rs/s/ch8s9i/la_faute_l_algo"
       },
@@ -124,7 +300,7 @@
       "signals": {
         "scorePoints": 5,
         "comments": 0,
-        "velocity": 0.0224,
+        "velocity": 0.0063,
         "tags": "ai,philosophy",
         "commentsUrl": "https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_train"
       },
@@ -132,20 +308,20 @@
       "sourceBadge": "Lobsters 5pts"
     },
     {
-      "id": "lobsters-yeiued",
-      "name": "The Riemann Hypothesis for humans",
+      "id": "lobsters-apni1v",
+      "name": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
       "category": "utilities",
-      "url": "https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans",
-      "summary": "The Riemann Hypothesis for humans [ai, math] (5 points, 1 comments on Lobste.rs).",
+      "url": "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine",
+      "summary": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning [ai] (3 points, 0 comments on Lobste.rs).",
       "signals": {
-        "scorePoints": 5,
-        "comments": 1,
-        "velocity": 0.0083,
-        "tags": "ai,math",
-        "commentsUrl": "https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans"
+        "scorePoints": 3,
+        "comments": 0,
+        "velocity": 0.0031,
+        "tags": "ai",
+        "commentsUrl": "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fin"
       },
       "vettedCatalogId": null,
-      "sourceBadge": "Lobsters 5pts"
+      "sourceBadge": "Lobsters 3pts"
     }
   ]
 }
